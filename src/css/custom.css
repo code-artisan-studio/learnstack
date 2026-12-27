@@ -2,7 +2,7 @@
  * Learnstack theme: "Study notebook"
  * Navy ballpoint ink on cool paper. Highlighter yellow is only ever a
  * background behind text (active nav item, <mark>), never a text color.
- * Bricolage Grotesque for UI and headings, Literata for reading.
+ * IBM Plex Sans throughout, narrowed for large headings. IBM Plex Mono for code.
  */
 
 :root {
@@ -16,8 +16,8 @@
   --ls-red-pen: #c8322b;
   --ls-bar: #1e2a47;
 
-  --ls-font-ui: "Bricolage Grotesque", system-ui, sans-serif;
-  --ls-font-read: "Literata", Georgia, serif;
+  --ls-font-ui: "IBM Plex Sans", system-ui, sans-serif;
+  --ls-font-read: var(--ls-font-ui);
 
   --ifm-color-primary: #2f55b8;
   --ifm-color-primary-dark: #2a4da6;
@@ -37,7 +37,7 @@
 
   --ifm-font-family-base: var(--ls-font-ui);
   --ifm-heading-font-family: var(--ls-font-ui);
-  --ifm-font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+  --ifm-font-family-monospace: "IBM Plex Mono", SFMono-Regular, Menlo, monospace;
   --ifm-heading-font-weight: 700;
   --ifm-code-font-size: 88%;
 
@@ -121,7 +121,7 @@ mark {
   font-size: 0.95em;
 }
 
-/* Reading column: serif body at a comfortable measure. */
+/* Reading column: a comfortable measure. */
 .markdown {
   max-width: 72ch;
   font-family: var(--ls-font-read);
@@ -142,7 +142,7 @@ mark {
 
 .markdown h1 {
   font-size: 2.25rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   font-variation-settings: "wdth" 85;
   line-height: 1.1;
@@ -159,6 +159,7 @@ mark {
 }
 
 .markdown code {
+  vertical-align: baseline;
   border: none;
   background: var(--ifm-color-emphasis-100);
 }
@@ -187,6 +188,11 @@ div[class^="codeBlockContainer"] {
 .markdown table thead tr {
   background: none;
   border-bottom: 2px solid var(--ls-ink);
+}
+
+/* Headers line up with the text below them, unless a column sets its own alignment. */
+.markdown table th:not([align]):not([style]) {
+  text-align: left;
 }
 
 .markdown table tr:nth-child(2n) {
