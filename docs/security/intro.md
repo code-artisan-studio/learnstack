@@ -25,7 +25,7 @@ Security for software engineers: how to design, build and run services that prot
 | Topic                      | What you will learn                                          | Interview question                                         |
 | -------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------- |
 | **Multi-tenant isolation** | Separating data, compute and keys between customers          | How do you prove one tenant cannot read another's data?    |
-| **Audit and detection**    | Tamper-resistant logs, alerts and reducing false alarms      | Design a pipeline that detects suspicious sign-ins         |
+| **[Audit and detection](../system-design/Design%20Problems/Security%20Log%20Pipeline.md)** | Tamper-resistant logs, alerts and reducing false alarms      | Design a pipeline that detects suspicious sign-ins         |
 | **Supply chain security**  | Dependencies, signed builds and pipeline permissions         | How would you respond to a compromised package?            |
 | **Incident response**      | Containing, investigating, recovering and learning           | Walk through your first hour after a key leaks             |
 | **[AI and agent security](./ai-agent-security.md)** | Prompt injection, output validation and limiting tool access | How would you secure an agent that can call internal APIs? |
