@@ -173,4 +173,4 @@ Note the conflict: the 30-second promise means that changes made during a databa
 
 "The data is small, but there are 2,000 reads for each write, so checks run from regional replicas with short caches. The maximum delay for removing access is the sum of those cache times, which is 30 seconds. Sensitive actions skip the caches, and versions prevent old answers after a change. If there is no answer, we refuse."
 
-Previous: [Security Log Pipeline](./Security%20Log%20Pipeline.md) · Back to [System Design](../intro.md)
+Previous: [Security Log Pipeline](./Security%20Log%20Pipeline.md) · Next: [Secrets Storage and Rotation](./Secrets%20Storage.md)
