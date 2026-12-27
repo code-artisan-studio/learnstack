@@ -13,13 +13,13 @@ Learn these first. They cover the patterns you are most likely to need in a codi
 
 | Topic | What you will learn | Practice questions |
 |---|---|---|
-| **Recursion** | Base cases, call stack depth and recursion trees | Pow(x, n); Climbing Stairs |
-| **Backtracking** | Choose, explore and undo, with pruning and duplicate handling | Subsets; Permutations; Combination Sum; Word Search |
-| **Memoization and tabulation** | Defining the state, transition, base case and order | Climbing Stairs; Min Cost Climbing Stairs |
-| **One-dimensional DP** | Making the best decision at each position | House Robber; Decode Ways; Word Break |
-| **Grid DP** | Counting paths and finding the cheapest one | Unique Paths; Minimum Path Sum |
-| **Knapsack** | Using each item once or many times | Partition Equal Subset Sum; Coin Change; Target Sum |
-| **Subsequences** | Comparing two strings, and increasing subsequences | Longest Common Subsequence; Edit Distance; Longest Increasing Subsequence |
+| **[Recursion](./recursion-and-backtracking.md)** | Base cases, call stack depth and recursion trees | Pow(x, n); Climbing Stairs |
+| **[Backtracking](./recursion-and-backtracking.md)** | Choose, explore and undo, with pruning and duplicate handling | Subsets; Permutations; Combination Sum; Word Search |
+| **[Memoization and tabulation](./dp-fundamentals.md)** | Defining the state, transition, base case and order | Climbing Stairs; Min Cost Climbing Stairs |
+| **[One-dimensional DP](./dp-fundamentals.md)** | Making the best decision at each position | House Robber; Decode Ways; Word Break |
+| **[Grid DP](./grids-and-strings.md)** | Counting paths and finding the cheapest one | Unique Paths; Minimum Path Sum |
+| **[Knapsack](./knapsack-and-states.md)** | Using each item once or many times | Partition Equal Subset Sum; Coin Change; Target Sum |
+| **[Subsequences](./knapsack-and-states.md)** | Comparing two strings, and increasing subsequences | Longest Common Subsequence; Edit Distance; Longest Increasing Subsequence |
 | **Divide and conquer** | Splitting a problem into independent parts and combining the results | Different Ways to Add Parentheses; Majority Element |
 
 ## Advanced topics
@@ -28,13 +28,13 @@ Move on to these once the core topics feel routine, or when preparing for harder
 
 | Topic | What you will learn | Practice questions |
 |---|---|---|
-| **Space optimization** | Keeping only the rows that the transition needs | Unique Paths in one row |
-| **State machine DP** | Modeling modes such as holding, sold and resting | Best Time to Buy and Sell Stock with Cooldown |
+| **[Space optimization](./dp-fundamentals.md)** | Keeping only the rows that the transition needs | Unique Paths in one row |
+| **[State machine DP](./knapsack-and-states.md)** | Modeling modes such as holding, sold and resting | Best Time to Buy and Sell Stock with Cooldown |
 | **Interval DP** | Building answers from shorter ranges | Burst Balloons; Palindrome Partitioning II |
-| **Tree DP** | Returning several states from each node | House Robber III |
+| **[Tree DP](./knapsack-and-states.md)** | Returning several states from each node | House Robber III |
 | **Bitmask DP** | Representing a small set as an integer | Partition to K Equal Sum Subsets |
-| **Constraint search** | Pruning a large search space | N-Queens; Sudoku Solver |
-| **String matching DP** | Handling wildcards and repeated characters | Regular Expression Matching; Wildcard Matching; Distinct Subsequences |
+| **[Constraint search](./recursion-and-backtracking.md)** | Pruning a large search space | N-Queens; Sudoku Solver |
+| **[String matching DP](./grids-and-strings.md)** | Handling wildcards and repeated characters | Regular Expression Matching; Wildcard Matching; Distinct Subsequences |
 | **Game theory** | Modeling two players who both play optimally | Stone Game; Predict the Winner |
 | **Digit DP** | Counting numbers that satisfy a rule | Numbers At Most N Given Digit Set |
 | **NP-complete problems** | Recognizing problems such as traveling salesman and knapsack, and choosing a practical approach | Find the Shortest Superstring |
