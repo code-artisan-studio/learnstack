@@ -28,11 +28,11 @@ Move on to these once the core topics feel routine, or when preparing for harder
 
 | Topic | What you will learn | Practice questions |
 |---|---|---|
-| **Difference arrays** | Applying many range updates in linear time | Corporate Flight Bookings; Car Pooling |
-| **Cyclic placement** | Using the array itself as an index to save space | First Missing Positive |
+| **[Difference arrays](./advanced-techniques.md)** | Applying many range updates in linear time | Corporate Flight Bookings; Car Pooling |
+| **[Cyclic placement](./advanced-techniques.md)** | Using the array itself as an index to save space | First Missing Positive |
 | **String matching** | KMP prefix function and Rabin-Karp rolling hash | Find the Index of the First Occurrence in a String |
-| **2D prefix sums** | Constant-time sums over a rectangle | Range Sum Query 2D - Immutable |
-| **Majority voting** | Finding a dominant value in constant space | Majority Element; Majority Element II |
+| **[2D prefix sums](./advanced-techniques.md)** | Constant-time sums over a rectangle | Range Sum Query 2D - Immutable |
+| **[Majority voting](./advanced-techniques.md)** | Finding a dominant value in constant space | Majority Element; Majority Element II |
 | **Memory copy routines** | Overlapping buffers, copy direction and alignment | Implement memcpy and memmove |
 | **Text layout** | Careful simulation with many edge cases | Text Justification; Zigzag Conversion |
 

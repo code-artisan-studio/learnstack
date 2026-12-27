@@ -186,4 +186,4 @@ This method is called **run-length encoding**. It works well on data with long r
 | Encode and Decode TinyURL | Medium | Mapping to short keys |
 | Serialize and Deserialize Binary Tree | Hard | Encoding structure as well as values |
 
-Previous: [Palindromes and String Parsing](./palindromes-and-parsing.md) · Back to [Arrays and Strings](./index.md)
+Previous: [Palindromes and String Parsing](./palindromes-and-parsing.md) · Next: [Advanced Array Techniques](./advanced-techniques.md)
