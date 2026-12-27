@@ -12,13 +12,13 @@ Low-level design, also called object-oriented design, asks you to turn a short d
 
 | Topic                          | What you will learn                                                                 |
 | ------------------------------ | ----------------------------------------------------------------------------------- |
-| **Requirements to classes**    | Finding the entities, actions and rules in a short description                      |
-| **Interfaces and composition** | Hiding details, and combining small parts instead of deep inheritance               |
-| **SOLID in practice**          | Using each principle to solve a real problem, and noticing when it adds clutter     |
-| **Design patterns**            | Strategy, factory, observer, state, decorator and command, and when not to use them |
-| **Concurrency**                | Locks, race conditions, deadlock and thread-safe collections                        |
-| **Testable code**              | Passing in dependencies, controlling time, and testing behavior                     |
-| **Errors and validation**      | Exceptions compared with result values, and protecting an object's rules            |
+| **[Requirements to classes](./approach.md)** | Finding the entities, actions and rules in a short description                      |
+| **[Interfaces and composition](./approach.md)** | Hiding details, and combining small parts instead of deep inheritance               |
+| **[SOLID in practice](./approach.md)** | Using each principle to solve a real problem, and noticing when it adds clutter     |
+| **[Design patterns](./approach.md)** | Strategy, factory, observer, state, decorator and command, and when not to use them |
+| **[Concurrency](./concurrency.md)** | Locks, race conditions, deadlock and thread-safe collections                        |
+| **[Testable code](./approach.md)** | Passing in dependencies, controlling time, and testing behavior                     |
+| **[Errors and validation](./approach.md)** | Exceptions compared with result values, and protecting an object's rules            |
 
 ## Design problems
 
@@ -26,10 +26,10 @@ Work through these in order. Each one adds a new skill.
 
 | Problem                       | Main skill                                               |
 | ----------------------------- | -------------------------------------------------------- |
-| **Parking lot**               | Modeling entities, and pricing with the strategy pattern |
-| **LRU cache with expiry**     | Combining data structures, and controlling time in tests |
-| **Rate limiter**              | Token bucket and sliding window, and thread safety       |
-| **Role-based access control** | Modeling permissions, inheritance and default deny       |
+| **[Parking lot](./parking-lot.md)** | Modeling entities, and pricing with the strategy pattern |
+| **[LRU cache with expiry](./cache-with-expiry.md)** | Combining data structures, and controlling time in tests |
+| **[Rate limiter](./rate-limiter.md)** | Token bucket and sliding window, and thread safety       |
+| **[Role-based access control](./access-control.md)** | Modeling permissions, inheritance and default deny       |
 | **Logger**                    | Levels, multiple outputs and asynchronous writing        |
 | **Elevator**                  | State machines and scheduling                            |
 | **Vending machine**           | The state pattern, and handling invalid actions          |
