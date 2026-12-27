@@ -11,8 +11,8 @@
 
 .title {
   font-size: clamp(2.25rem, 5vw, 3.75rem);
-  font-weight: 800;
-  font-variation-settings: "wdth" 78;
+  font-weight: 700;
+  font-variation-settings: "wdth" 85;
   line-height: 1.02;
   letter-spacing: -0.025em;
   margin-bottom: 1.25rem;
@@ -67,8 +67,8 @@
 
 .roleName {
   font-size: 2.25rem;
-  font-weight: 800;
-  font-variation-settings: "wdth" 80;
+  font-weight: 700;
+  font-variation-settings: "wdth" 85;
   letter-spacing: -0.02em;
   margin-bottom: 0.75rem;
 }
