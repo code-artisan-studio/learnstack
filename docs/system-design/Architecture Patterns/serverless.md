@@ -1,7 +1,7 @@
 ---
 title: Serverless Software Architecture
 sidebar_label: Serverless
-sidebar_position: 1
+sidebar_position: 15
 ---
 
 Serverless software architecture is a cloud execution model where you **deploy code without managing servers**, and the cloud provider handles provisioning, scaling, patching, and runtime management for you.[1][2][3][4][5]
@@ -141,22 +141,20 @@ You can build microservices on serverless platforms, but you can also use server
 
 Serverless architecture is a cloud model where developers deploy code without managing the underlying servers, scaling, or runtime infrastructure. Applications are usually built from small functions that run in response to events like HTTP requests, queue messages, or file uploads. The cloud provider handles provisioning, autoscaling, and maintenance, and you typically pay only when code runs. The trade-off is more reliance on managed services, possible cold starts, and more complexity around state, observability, and vendor lock-in.[1][2][3][4][5][7][8][12]
 
-Would you like the next topic to be **serverless vs microservices** or **cold starts and how to mitigate them**?
-
 ## Sources
 
-[1] What is Serverless Architecture? https://www.datadoghq.com/knowledge-center/serverless-architecture/
-[2] Serverless Architecture https://www.geeksforgeeks.org/system-design/serverless-architectures/
-[3] Building Applications with Serverless Architectures https://aws.amazon.com/lambda/serverless-architectures-learn-more/
-[4] What is Serverless Architecture? https://cloud.google.com/discover/what-is-serverless-architecture
-[5] What is Serverless Architecture? https://www.twilio.com/docs/glossary/what-is-serverless-architecture
-[6] What Is Function as a Service (FaaS)? https://www.cloudflare.com/learning/serverless/glossary/function-as-a-service-faas/
-[7] Serverless Architecture | The Art of System Design https://www.youtube.com/watch?v=s8wq3YWWVmk
-[8] Serverless vs. Microservices: 4 Differences and Potential ... https://www.dash0.com/knowledge/serverless-vs-microservices-4-differences-and-potential-synergies
-[9] What are Serverless Microservices? https://www.datadoghq.com/knowledge-center/serverless-architecture/serverless-microservices/
-[10] Difference Microservices vs. Lambda vs. Serverless-Functions https://stackoverflow.com/questions/66070926/difference-microservices-vs-lambda-vs-serverless-functions
-[11] Serverless vs Microservices: Know the Real Difference https://www.youtube.com/watch?v=pWDkxrnDk6Q
-[12] Serverless Architecture & Computing: Pros, Cons, Best Fits ... https://www.splunk.com/en_us/blog/learn/serverless-architecture.html
-[13] Software Architecture Design of a Serverless System https://dl.acm.org/doi/10.1145/3593434.3593471
-[14] Serverless and microservices: A tale of two architectures https://www.contentful.com/blog/serverless-vs-microservices/
-[15] Serverless vs. microservices: Which architecture is best for ... https://www.ibm.com/think/topics/serverless-vs-microservices
+1. [What is Serverless Architecture?](https://www.datadoghq.com/knowledge-center/serverless-architecture/)
+2. [Serverless Architecture](https://www.geeksforgeeks.org/system-design/serverless-architectures/)
+3. [Building Applications with Serverless Architectures](https://aws.amazon.com/lambda/serverless-architectures-learn-more/)
+4. [What is Serverless Architecture?](https://cloud.google.com/discover/what-is-serverless-architecture)
+5. [What is Serverless Architecture?](https://www.twilio.com/docs/glossary/what-is-serverless-architecture)
+6. [What Is Function as a Service (FaaS)?](https://www.cloudflare.com/learning/serverless/glossary/function-as-a-service-faas/)
+7. [Serverless Architecture | The Art of System Design](https://www.youtube.com/watch?v=s8wq3YWWVmk)
+8. [Serverless vs. Microservices: 4 Differences and Potential ...](https://www.dash0.com/knowledge/serverless-vs-microservices-4-differences-and-potential-synergies)
+9. [What are Serverless Microservices?](https://www.datadoghq.com/knowledge-center/serverless-architecture/serverless-microservices/)
+10. [Difference Microservices vs. Lambda vs. Serverless-Functions](https://stackoverflow.com/questions/66070926/difference-microservices-vs-lambda-vs-serverless-functions)
+11. [Serverless vs Microservices: Know the Real Difference](https://www.youtube.com/watch?v=pWDkxrnDk6Q)
+12. [Serverless Architecture & Computing: Pros, Cons, Best Fits ...](https://www.splunk.com/en_us/blog/learn/serverless-architecture.html)
+13. [Software Architecture Design of a Serverless System](https://dl.acm.org/doi/10.1145/3593434.3593471)
+14. [Serverless and microservices: A tale of two architectures](https://www.contentful.com/blog/serverless-vs-microservices/)
+15. [Serverless vs. microservices: Which architecture is best for ...](https://www.ibm.com/think/topics/serverless-vs-microservices)

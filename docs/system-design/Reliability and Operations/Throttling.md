@@ -1,7 +1,8 @@
 ---
 title: Throttling
 sidebar_label: Throttling
-sidebar_position: 3
+sidebar_position: 1
+slug: "/system-design/Throttling"
 ---
 
 ---
@@ -268,18 +269,16 @@ Architecturally, I use throttling when I want to preserve fairness and protect t
 - “Where do you enforce it?”  
   → Usually at the gateway, edge, or API layer first.
 
-Would you like the next topic to be **throttling vs rate limiting**, **token bucket algorithm**, or **circuit breaker**?
-
 ### 13. Sources
 
-[1] API Throttling Vs API Rate Limiting - System Design https://www.geeksforgeeks.org/system-design/api-throttling-vs-api-rate-limiting-system-design/
-[2] Rate Limiting in System Design https://www.geeksforgeeks.org/system-design/rate-limiting-in-system-design/
-[3] Throttling in Distributed Systems https://www.geeksforgeeks.org/system-design/throttling-in-distributed-systems/
-[4] Throttling and Rate Limiting https://www.enjoyalgorithms.com/blog/throttling-and-rate-limiting/
-[5] Rate limiting and Throttling - System Design (Explained) https://dev.to/dalelantowork/rate-limiting-and-throttling-system-design-indepth-explained-3jpo
-[6] Design A Rate Limiter https://bytebytego.com/courses/system-design-interview/design-a-rate-limiter
-[7] Design a Distributed Rate Limiter w/ a Ex-Meta Staff Engineer ... https://www.youtube.com/watch?v=MIJFyUPG4Z4
-[8] Design a Distributed Rate Limiter https://systemdesignschool.io/problems/rate-limiter/solution
-[9] Rate Limiting System Design: Algorithms, Trade-offs and ... https://www.reddit.com/r/softwarearchitecture/comments/1s7i2pr/rate_limiting_system_design_algorithms_tradeoffs/
-[10] Design a Distributed Rate Limiter https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter
-[11] THROTTLING Deep Dive (System Design for Beginners ... https://www.youtube.com/watch?v=j3QxVO91tBc&vl=en
+1. [API Throttling Vs API Rate Limiting - System Design](https://www.geeksforgeeks.org/system-design/api-throttling-vs-api-rate-limiting-system-design/)
+2. [Rate Limiting in System Design](https://www.geeksforgeeks.org/system-design/rate-limiting-in-system-design/)
+3. [Throttling in Distributed Systems](https://www.geeksforgeeks.org/system-design/throttling-in-distributed-systems/)
+4. [Throttling and Rate Limiting](https://www.enjoyalgorithms.com/blog/throttling-and-rate-limiting/)
+5. [Rate limiting and Throttling - System Design (Explained)](https://dev.to/dalelantowork/rate-limiting-and-throttling-system-design-indepth-explained-3jpo)
+6. [Design A Rate Limiter](https://bytebytego.com/courses/system-design-interview/design-a-rate-limiter)
+7. [Design a Distributed Rate Limiter w/ a Ex-Meta Staff Engineer ...](https://www.youtube.com/watch?v=MIJFyUPG4Z4)
+8. [Design a Distributed Rate Limiter](https://systemdesignschool.io/problems/rate-limiter/solution)
+9. [Rate Limiting System Design: Algorithms, Trade-offs and ...](https://www.reddit.com/r/softwarearchitecture/comments/1s7i2pr/rate_limiting_system_design_algorithms_tradeoffs/)
+10. [Design a Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter)
+11. [THROTTLING Deep Dive (System Design for Beginners ...](https://www.youtube.com/watch?v=j3QxVO91tBc&vl=en)

@@ -1,7 +1,7 @@
 ---
 title: CQRS Software Architecture
 sidebar_label: CQRS
-sidebar_position: 1
+sidebar_position: 10
 ---
 
 CQRS (Command Query Responsibility Segregation) is an architecture pattern where **writes (commands)** and **reads (queries)** use different models, and often different services/storage, instead of sharing one unified model.[1][2][3][4][5]
@@ -139,16 +139,16 @@ Are you more interested in CQRS **with event sourcing**, or in how CQRS compares
 
 ### Sources
 
-[1] CQRS https://martinfowler.com/bliki/CQRS.html
-[2] Command Query Responsibility Segregation https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation
-[3] The CQRS Pattern https://systemdesignschool.io/blog/cqrs-pattern
-[4] Command Query Responsibility Segregation Design Pattern https://www.geeksforgeeks.org/system-design/cqrs-command-query-responsibility-segregation/
-[5] Command Query Responsibility Segregation (CQRS) https://www.confluent.io/learn/cqrs/
-[6] CQRS Pattern - Azure Architecture Center https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs
-[7] CQRS Pattern and Event Sourcing System Design https://dev.to/abirk/cqrs-pattern-and-event-sourcing-system-design-leb
-[8] CQRS pattern - AWS Prescriptive Guidance https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/cqrs-pattern.html
-[9] CQRS Architecture: Separating Write and Read Operations https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7411805312481161216-cfwk
-[10] What is CQRS Design Pattern in Microservices? https://www.reddit.com/r/microservices/comments/1d1tt1p/what_is_cqrs_design_pattern_in_microservices/
-[11] CQRS Pattern - How are command and query separated ? How to ... https://discuss.axoniq.io/t/cqrs-pattern-how-are-command-and-query-separated-how-to-correctly-implement-cqrs/4456
-[12] What is Command Query Responsibility Segregation ... https://www.reddit.com/r/programming/comments/1j127f9/what_is_command_query_responsibility_segregation/
-[13] What is CQRS? Command Query Responsibility Segregation ... https://www.youtube.com/shorts/q07BGZBDo7g
+1. [CQRS](https://martinfowler.com/bliki/CQRS.html)
+2. [Command Query Responsibility Segregation](https://en.wikipedia.org/wiki/Command_Query_Responsibility_Segregation)
+3. [The CQRS Pattern](https://systemdesignschool.io/blog/cqrs-pattern)
+4. [Command Query Responsibility Segregation Design Pattern](https://www.geeksforgeeks.org/system-design/cqrs-command-query-responsibility-segregation/)
+5. [Command Query Responsibility Segregation (CQRS)](https://www.confluent.io/learn/cqrs/)
+6. [CQRS Pattern - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+7. [CQRS Pattern and Event Sourcing System Design](https://dev.to/abirk/cqrs-pattern-and-event-sourcing-system-design-leb)
+8. [CQRS pattern - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/cqrs-pattern.html)
+9. [CQRS Architecture: Separating Write and Read Operations](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7411805312481161216-cfwk)
+10. [What is CQRS Design Pattern in Microservices?](https://www.reddit.com/r/microservices/comments/1d1tt1p/what_is_cqrs_design_pattern_in_microservices/)
+11. [CQRS Pattern - How are command and query separated ? How to ...](https://discuss.axoniq.io/t/cqrs-pattern-how-are-command-and-query-separated-how-to-correctly-implement-cqrs/4456)
+12. [What is Command Query Responsibility Segregation ...](https://www.reddit.com/r/programming/comments/1j127f9/what_is_command_query_responsibility_segregation/)
+13. [What is CQRS? Command Query Responsibility Segregation ...](https://www.youtube.com/shorts/q07BGZBDo7g)

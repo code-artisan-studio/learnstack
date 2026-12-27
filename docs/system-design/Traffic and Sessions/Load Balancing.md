@@ -1,7 +1,8 @@
 ---
 title: Load Balancing
 sidebar_label: Load Balancing
-sidebar_position: 3
+sidebar_position: 1
+slug: "/system-design/Load Balancing"
 ---
 
 ---
@@ -270,18 +271,16 @@ Architecturally, I use load balancing whenever I need horizontal scaling and res
 - “How do you handle sticky sessions?”  
   → Use session affinity only when needed, or move session state to a shared store.
 
-Would you like the next topic to be **round robin vs least connections**, **Layer 4 vs Layer 7 load balancing**, or **sticky sessions**?
-
 ### 13. Sources
 
-[1] Design Load Balancer | System Design Interview https://algomaster.io/learn/system-design-interviews/design-load-balancer
-[2] Load Balancer https://www.geeksforgeeks.org/system-design/what-is-load-balancer-system-design/
-[3] Load Balancer - System Design Interview Question https://www.geeksforgeeks.org/system-design/load-balancer-system-design-interview-question/
-[4] Load Balancing Algorithm Explained - AWS - Amazon.com https://aws.amazon.com/what-is/load-balancing/
-[5] Load Balancers in System Design https://www.enjoyalgorithms.com/blog/load-balancers-in-system-design/
-[6] System design: Load Balancing https://dev.to/jayaprasanna_roddam/system-design-load-balancing-823
-[7] The Ultimate Guide to Load Balancers (System Design ... https://www.youtube.com/watch?v=xg7Dj2AXLyk
-[8] Types of load balancing algorithms https://www.cloudflare.com/learning/performance/types-of-load-balancing-algorithms/
-[9] System Design: Load Balancer https://towardsdatascience.com/system-design-load-balancer-9a3582176f9b/
-[10] Load Balancer in System Design – Part 2: Types of ... https://dev.to/zeeshanali0704/load-balancing-series-part-2-types-of-load-balancers-42jl
-[11] Types of Load Balancer https://www.geeksforgeeks.org/system-design/types-of-load-balancer/
+1. [Design Load Balancer | System Design Interview](https://algomaster.io/learn/system-design-interviews/design-load-balancer)
+2. [Load Balancer](https://www.geeksforgeeks.org/system-design/what-is-load-balancer-system-design/)
+3. [Load Balancer - System Design Interview Question](https://www.geeksforgeeks.org/system-design/load-balancer-system-design-interview-question/)
+4. [Load Balancing Algorithm Explained - AWS - Amazon.com](https://aws.amazon.com/what-is/load-balancing/)
+5. [Load Balancers in System Design](https://www.enjoyalgorithms.com/blog/load-balancers-in-system-design/)
+6. [System design: Load Balancing](https://dev.to/jayaprasanna_roddam/system-design-load-balancing-823)
+7. [The Ultimate Guide to Load Balancers (System Design ...](https://www.youtube.com/watch?v=xg7Dj2AXLyk)
+8. [Types of load balancing algorithms](https://www.cloudflare.com/learning/performance/types-of-load-balancing-algorithms/)
+9. [System Design: Load Balancer](https://towardsdatascience.com/system-design-load-balancer-9a3582176f9b/)
+10. [Load Balancer in System Design – Part 2: Types of ...](https://dev.to/zeeshanali0704/load-balancing-series-part-2-types-of-load-balancers-42jl)
+11. [Types of Load Balancer](https://www.geeksforgeeks.org/system-design/types-of-load-balancer/)

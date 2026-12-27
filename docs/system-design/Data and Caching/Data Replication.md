@@ -1,7 +1,8 @@
 ---
 title: Data Replication
 sidebar_label: Data Replication
-sidebar_position: 3
+sidebar_position: 2
+slug: "/system-design/Data Replication"
 ---
 
 ---
@@ -274,20 +275,18 @@ Architecturally, I use replication to improve availability, support disaster rec
 - “How do you handle failover?”  
   → Promote a replica, update routing, and verify consistency before resuming writes.
 
-Would you like the next topic to be **sharding**, **leader-follower replication**, or **synchronous vs asynchronous replication**?
-
 ### 13. Sources
 
-[1] Database Replication in System Design https://www.geeksforgeeks.org/system-design/database-replication-and-their-types-in-system-design/
-[2] Replication Strategies for System Design Interviews https://www.tryexponent.com/courses/system-design-interviews/replication
-[3] Data Replication: A Key Component for Building Large- ... https://blog.bytebytego.com/p/data-replication-a-key-component
-[4] Database Replication Introduction, Types and Advantages https://www.enjoyalgorithms.com/blog/introduction-to-database-replication-system-design/
-[5] Replication in System Design https://www.geeksforgeeks.org/system-design/replication-in-system-design/
-[6] What is Database Replication? 3 Main Types https://www.qlik.com/us/data-replication/database-replication
-[7] System Design: Database Replication https://dev.to/karanpratapsingh/system-design-database-replication-26ld
-[8] Database Replication | System Design https://www.karanpratapsingh.com/courses/system-design/database-replication
-[9] Replication system design https://www.ibm.com/docs/en/informix-servers/12.10.0?topic=replication-system-design
-[10] Replication and Sharding - System Design https://www.youtube.com/watch?v=oh8GvLf45t0
-[11] The What and How of System Design Concepts II - Dev Genius https://blog.devgenius.io/the-what-and-how-of-system-design-concepts-ii-data-replication-fbe79e38215e
-[12] What is Database Replication, and Why is it Important? https://aerospike.com/blog/what-is-database-replication/
-[13] Database Replication Explained | System Design Interview ... https://www.youtube.com/watch?v=WG6k74VSOOU
+1. [Database Replication in System Design](https://www.geeksforgeeks.org/system-design/database-replication-and-their-types-in-system-design/)
+2. [Replication Strategies for System Design Interviews](https://www.tryexponent.com/courses/system-design-interviews/replication)
+3. [Data Replication: A Key Component for Building Large- ...](https://blog.bytebytego.com/p/data-replication-a-key-component)
+4. [Database Replication Introduction, Types and Advantages](https://www.enjoyalgorithms.com/blog/introduction-to-database-replication-system-design/)
+5. [Replication in System Design](https://www.geeksforgeeks.org/system-design/replication-in-system-design/)
+6. [What is Database Replication? 3 Main Types](https://www.qlik.com/us/data-replication/database-replication)
+7. [System Design: Database Replication](https://dev.to/karanpratapsingh/system-design-database-replication-26ld)
+8. [Database Replication | System Design](https://www.karanpratapsingh.com/courses/system-design/database-replication)
+9. [Replication system design](https://www.ibm.com/docs/en/informix-servers/12.10.0?topic=replication-system-design)
+10. [Replication and Sharding - System Design](https://www.youtube.com/watch?v=oh8GvLf45t0)
+11. [The What and How of System Design Concepts II - Dev Genius](https://blog.devgenius.io/the-what-and-how-of-system-design-concepts-ii-data-replication-fbe79e38215e)
+12. [What is Database Replication, and Why is it Important?](https://aerospike.com/blog/what-is-database-replication/)
+13. [Database Replication Explained | System Design Interview ...](https://www.youtube.com/watch?v=WG6k74VSOOU)

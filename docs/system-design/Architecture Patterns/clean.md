@@ -1,7 +1,7 @@
 ---
 title: Clean Software Architecture
 sidebar_label: Clean
-sidebar_position: 1
+sidebar_position: 4
 ---
 
 Clean architecture is a way of structuring software so that **your business logic is independent of frameworks, databases, and UI**, organized into concentric layers where dependencies always point inward.[1][2][3][4][5]
@@ -126,18 +126,18 @@ Are you more interested in how to **structure a codebase** in clean architecture
 
 ### Sources
 
-[1] Clean Architecture - The Clean Code Blog - Uncle Bob https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
-[2] Clean Architecture: The Dependency Rule and Concentric ... https://bitloops.com/resources/software-architecture/clean-architecture
-[3] Building Software with a Clean Architecture https://softengbook.org/articles/clean-architecture
-[4] Clean architecture layers – what they are and the benefits https://www.transparity.com/app-innovation/clean-architecture-layers-what-they-are-and-the-benefits/
-[5] Clean Architecture: A Deep Dive into Structured Software ... https://www.spaceteams.de/en/insights/clean-architecture-a-deep-dive-into-structured-software-design
-[6] The Interface Adapter Layer in Clean Architecture. https://www.reddit.com/r/softwarearchitecture/comments/15mfbkb/the_interface_adapter_layer_in_clean_architecture/
-[7] How can Clean Architecture's interface adapters ... https://stackoverflow.com/questions/74035957/how-can-clean-architectures-interface-adapters-adapt-interfaces-if-they-cannot
-[8] Is Clean Architecture basically Layered Architecture + interfaces? https://www.reddit.com/r/golang/comments/18dmkxg/is_clean_architecture_basically_layered/
-[9] Is "Clean Architecture" by Bob Martin a rule of thumb for all ... https://softwareengineering.stackexchange.com/questions/371966/is-clean-architecture-by-bob-martin-a-rule-of-thumb-for-all-architectures-or-i
-[10] I summarized the book, which is essential for every ... https://www.reddit.com/r/softwarearchitecture/comments/f25ukp/i_summarized_the_book_which_is_essential_for/
-[11] Clean Architecture: A Craftsman's Guide to Software ... https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164
-[12] Clean architecture book, how many of you have read it? https://www.reddit.com/r/dotnet/comments/1bzw4vw/clean_architecture_book_how_many_of_you_have_read/
-[13] Clean Architecture – Robert (Uncle Bob) Martin https://www.youtube.com/watch?v=G08FxxwPjXE
-[14] Should I create interfaces for each entity, or should I use ... https://softwareengineering.stackexchange.com/questions/455597/should-i-create-interfaces-for-each-entity-or-should-i-use-plain-classes
-[15] Clean Coders - Professional Software Development Training https://cleancoders.com/
+1. [Clean Architecture - The Clean Code Blog - Uncle Bob](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+2. [Clean Architecture: The Dependency Rule and Concentric ...](https://bitloops.com/resources/software-architecture/clean-architecture)
+3. [Building Software with a Clean Architecture](https://softengbook.org/articles/clean-architecture)
+4. [Clean architecture layers – what they are and the benefits](https://www.transparity.com/app-innovation/clean-architecture-layers-what-they-are-and-the-benefits/)
+5. [Clean Architecture: A Deep Dive into Structured Software ...](https://www.spaceteams.de/en/insights/clean-architecture-a-deep-dive-into-structured-software-design)
+6. [The Interface Adapter Layer in Clean Architecture.](https://www.reddit.com/r/softwarearchitecture/comments/15mfbkb/the_interface_adapter_layer_in_clean_architecture/)
+7. [How can Clean Architecture's interface adapters ...](https://stackoverflow.com/questions/74035957/how-can-clean-architectures-interface-adapters-adapt-interfaces-if-they-cannot)
+8. [Is Clean Architecture basically Layered Architecture + interfaces?](https://www.reddit.com/r/golang/comments/18dmkxg/is_clean_architecture_basically_layered/)
+9. [Is "Clean Architecture" by Bob Martin a rule of thumb for all ...](https://softwareengineering.stackexchange.com/questions/371966/is-clean-architecture-by-bob-martin-a-rule-of-thumb-for-all-architectures-or-i)
+10. [I summarized the book, which is essential for every ...](https://www.reddit.com/r/softwarearchitecture/comments/f25ukp/i_summarized_the_book_which_is_essential_for/)
+11. [Clean Architecture: A Craftsman's Guide to Software ...](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164)
+12. [Clean architecture book, how many of you have read it?](https://www.reddit.com/r/dotnet/comments/1bzw4vw/clean_architecture_book_how_many_of_you_have_read/)
+13. [Clean Architecture – Robert (Uncle Bob) Martin](https://www.youtube.com/watch?v=G08FxxwPjXE)
+14. [Should I create interfaces for each entity, or should I use ...](https://softwareengineering.stackexchange.com/questions/455597/should-i-create-interfaces-for-each-entity-or-should-i-use-plain-classes)
+15. [Clean Coders - Professional Software Development Training](https://cleancoders.com/)

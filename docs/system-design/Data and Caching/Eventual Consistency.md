@@ -1,7 +1,8 @@
 ---
 title: Eventual Consistency
 sidebar_label: Eventual Consistency
-sidebar_position: 3
+sidebar_position: 4
+slug: "/system-design/Eventual Consistency"
 ---
 
 ---
@@ -249,17 +250,15 @@ Architecturally, I use eventual consistency for read-heavy, user-facing systems 
 - “Where have you seen it used?”  
   → Feeds, counters, caches, search indexes, and async event systems.
 
-Would you like the next topic to be **strong consistency**, **read-your-writes consistency**, or **CAP theorem**?
-
 ### 13. Sources
 
-[1] Eventual Consistency in Distributed Systems https://www.geeksforgeeks.org/system-design/eventual-consistency-in-distributive-systems-learn-system-design/
-[2] What is eventual consistency, and when should it be used ... https://milvus.io/ai-quick-reference/what-is-eventual-consistency-and-when-should-it-be-used-in-distributed-systems
-[3] Why Eventual Consistency is Preferred in Distributed ... https://arpitbhayani.me/blogs/eventual-consistency/
-[4] Eventual Consistency vs. Strong Eventual Consistency vs. ... https://www.baeldung.com/cs/eventual-consistency-vs-strong-eventual-consistency-vs-strong-consistency
-[5] Eventual consistency https://en.wikipedia.org/wiki/Eventual_consistency
-[6] Consistency Patterns - System Design https://systemdesign.one/consistency-patterns/
-[7] What is Eventual Consistency? | System Design https://www.youtube.com/watch?v=rpqsSkTIdAw
-[8] Top Eventual Consistency Patterns You Must Know https://bytebytego.com/guides/top-eventual-consistency-patterns-you-must-know/
-[9] What is eventual consistency? https://aerospike.com/glossary/eventual-consistency/
-[10] What is eventual consistency good for? : r/learnprogramming https://www.reddit.com/r/learnprogramming/comments/1di3tay/what_is_eventual_consistency_good_for/
+1. [Eventual Consistency in Distributed Systems](https://www.geeksforgeeks.org/system-design/eventual-consistency-in-distributive-systems-learn-system-design/)
+2. [What is eventual consistency, and when should it be used ...](https://milvus.io/ai-quick-reference/what-is-eventual-consistency-and-when-should-it-be-used-in-distributed-systems)
+3. [Why Eventual Consistency is Preferred in Distributed ...](https://arpitbhayani.me/blogs/eventual-consistency/)
+4. [Eventual Consistency vs. Strong Eventual Consistency vs. ...](https://www.baeldung.com/cs/eventual-consistency-vs-strong-eventual-consistency-vs-strong-consistency)
+5. [Eventual consistency](https://en.wikipedia.org/wiki/Eventual_consistency)
+6. [Consistency Patterns - System Design](https://systemdesign.one/consistency-patterns/)
+7. [What is Eventual Consistency? | System Design](https://www.youtube.com/watch?v=rpqsSkTIdAw)
+8. [Top Eventual Consistency Patterns You Must Know](https://bytebytego.com/guides/top-eventual-consistency-patterns-you-must-know/)
+9. [What is eventual consistency?](https://aerospike.com/glossary/eventual-consistency/)
+10. [What is eventual consistency good for? : r/learnprogramming](https://www.reddit.com/r/learnprogramming/comments/1di3tay/what_is_eventual_consistency_good_for/)

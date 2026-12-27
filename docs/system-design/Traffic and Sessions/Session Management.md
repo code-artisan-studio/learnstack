@@ -1,7 +1,8 @@
 ---
 title: Session Management
 sidebar_label: Session Management
-sidebar_position: 3
+sidebar_position: 5
+slug: "/system-design/Session Management"
 ---
 
 ---
@@ -275,22 +276,20 @@ Architecturally, I use session management when I need login persistence, persona
 - “How do you secure sessions?”  
   → Use secure, HttpOnly cookies, short expirations, rotation, and revocation support.
 
-Would you like the next topic to be **sticky sessions**, **JWT vs session cookies**, or **Redis-backed session storage**?
-
 ### 13. Sources
 
-[1] Session Management in Microservices https://www.geeksforgeeks.org/system-design/session-management-in-microservices/
-[2] Session Management at Scale - System Design Notes https://system-design.muthu.co/posts/scalability/session-management-at-scale/index.html
-[3] ASP.NET Session State Overview https://learn.microsoft.com/en-us/previous-versions/aspnet/ms178581(v=vs.100)
-[4] Session Management: Server-Side vs Client-Side https://bugfree.ai/knowledge-hub/session-management-server-side-vs-client-side
-[5] Session Management Architecture: Best Practices and Principles https://www.linkedin.com/advice/1/how-do-you-design-scalable-robust-session
-[6] State Server Session State in .NET Core 2 https://stackoverflow.com/questions/49516258/state-server-session-state-in-net-core-2
-[7] Scaling Stateful Applications: Managing Session States in ... https://www.linkedin.com/pulse/scaling-stateful-applications-managing-session-states-amit-jindal-k0dpf
-[8] Configure ASP.NET Session State for Web Farms https://www.alachisoft.com/blogs/asp-net-session-state-configuration-for-web-farms/
-[9] Let's talk about session state - Martina Welander https://mhwelander.net/blog/lets-talk-about-session-state/
-[10] Understanding ASP.NET Session State https://www.c-sharpcorner.com/article/Asp-Net-session-state/
-[11] How should session management be designed? https://stackoverflow.com/questions/5587547/how-should-session-management-be-designed
-[12] Global User Session Management: How to Design Scalable & Secure ... https://www.youtube.com/watch?v=y-0q9j-NUdA
-[13] session management https://dribbble.com/search/session-management
-[14] Global State of a Distributed System https://www.geeksforgeeks.org/system-design/what-is-the-global-state-of-a-distributed-system/
-[15] Scaling and configuring session state https://doc.sitecore.com/xp/en/developers/100/platform-administration-and-architecture/scaling-and-configuring-session-state.html
+1. [Session Management in Microservices](https://www.geeksforgeeks.org/system-design/session-management-in-microservices/)
+2. [Session Management at Scale - System Design Notes](https://system-design.muthu.co/posts/scalability/session-management-at-scale/index.html)
+3. [ASP.NET Session State Overview](https://learn.microsoft.com/en-us/previous-versions/aspnet/ms178581%28v=vs.100%29)
+4. [Session Management: Server-Side vs Client-Side](https://bugfree.ai/knowledge-hub/session-management-server-side-vs-client-side)
+5. [Session Management Architecture: Best Practices and Principles](https://www.linkedin.com/advice/1/how-do-you-design-scalable-robust-session)
+6. [State Server Session State in .NET Core 2](https://stackoverflow.com/questions/49516258/state-server-session-state-in-net-core-2)
+7. [Scaling Stateful Applications: Managing Session States in ...](https://www.linkedin.com/pulse/scaling-stateful-applications-managing-session-states-amit-jindal-k0dpf)
+8. [Configure ASP.NET Session State for Web Farms](https://www.alachisoft.com/blogs/asp-net-session-state-configuration-for-web-farms/)
+9. [Let's talk about session state - Martina Welander](https://mhwelander.net/blog/lets-talk-about-session-state/)
+10. [Understanding ASP.NET Session State](https://www.c-sharpcorner.com/article/Asp-Net-session-state/)
+11. [How should session management be designed?](https://stackoverflow.com/questions/5587547/how-should-session-management-be-designed)
+12. [Global User Session Management: How to Design Scalable & Secure ...](https://www.youtube.com/watch?v=y-0q9j-NUdA)
+13. [session management](https://dribbble.com/search/session-management)
+14. [Global State of a Distributed System](https://www.geeksforgeeks.org/system-design/what-is-the-global-state-of-a-distributed-system/)
+15. [Scaling and configuring session state](https://doc.sitecore.com/xp/en/developers/100/platform-administration-and-architecture/scaling-and-configuring-session-state.html)

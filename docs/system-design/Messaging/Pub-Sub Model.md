@@ -1,7 +1,8 @@
 ---
 title: Pub-Sub Model
 sidebar_label: Pub-Sub Model
-sidebar_position: 3
+sidebar_position: 1
+slug: "/system-design/Pub-Sub Model"
 ---
 
 ---
@@ -250,21 +251,19 @@ Architecturally, I use pub-sub when I want loose coupling, independent scaling, 
 - “What happens if a subscriber is down?”  
   → Depends on broker durability, retention, and replay features.
 
-Would you like the next topic to be **pub-sub vs message queue**, **Kafka vs RabbitMQ**, or **event-driven architecture**?
-
 ### 13. Sources
 
-[1] Pub/Sub Architecture https://www.geeksforgeeks.org/system-design/what-is-pub-sub/
-[2] Publish-Subscribe (Pub/Sub) - System Design https://algomaster.io/learn/system-design/pub-sub
-[3] Publish-subscribe (Pub/Sub) - GetStream.io https://getstream.io/glossary/publish-subscribe/
-[4] Publish–subscribe pattern https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern
-[5] What is Pub/Sub? The Publish/Subscribe model explained https://ably.com/topic/pub-sub
-[6] What is Pub/Sub Messaging? https://aws.amazon.com/what-is/pub-sub-messaging/
-[7] The publish-subscribe pattern: Everything you need to ... https://www.contentful.com/blog/publish-subscribe-pattern/
-[8] Understanding Pub/Sub in Distributed Systems by Austin ... https://cleancoders.com/blog/2026-01-23-crossing-the-single-process-boundary-understanding-pubsub-in-distributed-systems
-[9] System Design: The Pub-Sub Abstraction https://www.educative.io/courses/grokking-the-system-design-interview/system-design-the-pub-sub-abstraction
-[10] architecture design: In Pub Sub, how are publishing and subscription ... https://softwareengineering.stackexchange.com/questions/450782/architecture-design-in-pub-sub-how-are-publishing-and-subscription-servers-con
-[11] Design a Pub/Sub System: The Complete Guide (2026) https://www.systemdesignhandbook.com/guides/design-a-pub-sub-system/
-[12] The Many Faces of Publish/Subscribe http://systems.cs.columbia.edu/ds2-class/papers/eugster-pubsub.pdf
-[13] Opting for a distributed Pub/Sub system VS in-process ... https://www.reddit.com/r/golang/comments/iv2zgc/opting_for_a_distributed_pubsub_system_vs/
-[14] Publisher Subscriber Pattern | Pub Sub | System Design https://www.youtube.com/watch?v=algmP8MGeL4
+1. [Pub/Sub Architecture](https://www.geeksforgeeks.org/system-design/what-is-pub-sub/)
+2. [Publish-Subscribe (Pub/Sub) - System Design](https://algomaster.io/learn/system-design/pub-sub)
+3. [Publish-subscribe (Pub/Sub) - GetStream.io](https://getstream.io/glossary/publish-subscribe/)
+4. [Publish–subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+5. [What is Pub/Sub? The Publish/Subscribe model explained](https://ably.com/topic/pub-sub)
+6. [What is Pub/Sub Messaging?](https://aws.amazon.com/what-is/pub-sub-messaging/)
+7. [The publish-subscribe pattern: Everything you need to ...](https://www.contentful.com/blog/publish-subscribe-pattern/)
+8. [Understanding Pub/Sub in Distributed Systems by Austin ...](https://cleancoders.com/blog/2026-01-23-crossing-the-single-process-boundary-understanding-pubsub-in-distributed-systems)
+9. [System Design: The Pub-Sub Abstraction](https://www.educative.io/courses/grokking-the-system-design-interview/system-design-the-pub-sub-abstraction)
+10. [architecture design: In Pub Sub, how are publishing and subscription ...](https://softwareengineering.stackexchange.com/questions/450782/architecture-design-in-pub-sub-how-are-publishing-and-subscription-servers-con)
+11. [Design a Pub/Sub System: The Complete Guide (2026)](https://www.systemdesignhandbook.com/guides/design-a-pub-sub-system/)
+12. [The Many Faces of Publish/Subscribe](http://systems.cs.columbia.edu/ds2-class/papers/eugster-pubsub.pdf)
+13. [Opting for a distributed Pub/Sub system VS in-process ...](https://www.reddit.com/r/golang/comments/iv2zgc/opting_for_a_distributed_pubsub_system_vs/)
+14. [Publisher Subscriber Pattern | Pub Sub | System Design](https://www.youtube.com/watch?v=algmP8MGeL4)

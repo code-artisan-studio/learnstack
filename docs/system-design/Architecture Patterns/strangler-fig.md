@@ -1,7 +1,7 @@
 ---
 title: Strangler Fig Pattern
 sidebar_label: Strangler Fig
-sidebar_position: 1
+sidebar_position: 14
 ---
 
 The **Strangler Fig pattern** is a gradual modernization strategy: build new functionality around a legacy system, redirect traffic to the new pieces one capability at a time, and retire the legacy system only after it has been fully replaced. It is commonly used to move a monolith toward microservices without a risky “big-bang” rewrite. [docs.aws.amazon](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/strangler-fig.html)

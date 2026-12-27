@@ -1,7 +1,7 @@
 ---
 title: Event Sourcing Architecture
 sidebar_label: Event Sourcing
-sidebar_position: 1
+sidebar_position: 11
 ---
 
 Event sourcing is a data‑storage pattern where **you store every state change as an event and derive the current state by replaying those events**, instead of storing only the latest snapshot.[1][2][3][4][5]
@@ -147,18 +147,18 @@ Is your main interest in using event sourcing **with CQRS**, or in how to decide
 
 ## Sources
 
-[1] Pattern: Event sourcing https://microservices.io/patterns/data/event-sourcing.html
-[2] Event Sourcing vs Event Driven Architecture https://codeopinion.com/event-sourcing-vs-event-driven-architecture/
-[3] Event Sourcing Pattern https://www.geeksforgeeks.org/system-design/event-sourcing-pattern/
-[4] Event-Driven Architecture vs State-Based Systems https://developer.confluent.io/courses/event-sourcing/event-driven-vs-state-based/
-[5] Event Sourcing https://martinfowler.com/eaaDev/EventSourcing.html
-[6] Event-Driven Architecture vs. Event Sourcing: Clarifying the ... https://dev.to/actor-dev/eventing-sourcing-and-event-driven-3lc1
-[7] What is Event Sourcing? : r/softwarearchitecture https://www.reddit.com/r/softwarearchitecture/comments/1ipv71r/what_is_event_sourcing/
-[8] Event Sourcing vs Event-Driven Architecture: Core Contrasts https://estuary.dev/blog/event-driven-vs-event-sourcing/
-[9] The pros and cons of the Event Sourcing architecture pattern https://www.redhat.com/en/blog/pros-and-cons-event-sourcing-architecture-pattern
-[10] Event Sourcing Pattern - Azure Architecture Center https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing
-[11] Event Sourcing vs Event Driven Architecture difference https://stackoverflow.com/questions/71083541/event-sourcing-vs-event-driven-architecture-difference
-[12] Best architectural patterns for event-driven systems https://www.gravitee.io/blog/event-driven-architecture-patterns
-[13] Command Query Responsibility Segregation (CQRS) https://www.confluent.io/learn/cqrs/
-[14] Event Driven Design Vs Event Sourcing | EDD vs ES https://www.youtube.com/watch?v=C471HVRetcQ
-[15] System Design - Event Sourcing https://www.youtube.com/watch?v=JTmgi0vO5Ug
+1. [Pattern: Event sourcing](https://microservices.io/patterns/data/event-sourcing.html)
+2. [Event Sourcing vs Event Driven Architecture](https://codeopinion.com/event-sourcing-vs-event-driven-architecture/)
+3. [Event Sourcing Pattern](https://www.geeksforgeeks.org/system-design/event-sourcing-pattern/)
+4. [Event-Driven Architecture vs State-Based Systems](https://developer.confluent.io/courses/event-sourcing/event-driven-vs-state-based/)
+5. [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html)
+6. [Event-Driven Architecture vs. Event Sourcing: Clarifying the ...](https://dev.to/actor-dev/eventing-sourcing-and-event-driven-3lc1)
+7. [What is Event Sourcing? : r/softwarearchitecture](https://www.reddit.com/r/softwarearchitecture/comments/1ipv71r/what_is_event_sourcing/)
+8. [Event Sourcing vs Event-Driven Architecture: Core Contrasts](https://estuary.dev/blog/event-driven-vs-event-sourcing/)
+9. [The pros and cons of the Event Sourcing architecture pattern](https://www.redhat.com/en/blog/pros-and-cons-event-sourcing-architecture-pattern)
+10. [Event Sourcing Pattern - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing)
+11. [Event Sourcing vs Event Driven Architecture difference](https://stackoverflow.com/questions/71083541/event-sourcing-vs-event-driven-architecture-difference)
+12. [Best architectural patterns for event-driven systems](https://www.gravitee.io/blog/event-driven-architecture-patterns)
+13. [Command Query Responsibility Segregation (CQRS)](https://www.confluent.io/learn/cqrs/)
+14. [Event Driven Design Vs Event Sourcing | EDD vs ES](https://www.youtube.com/watch?v=C471HVRetcQ)
+15. [System Design - Event Sourcing](https://www.youtube.com/watch?v=JTmgi0vO5Ug)

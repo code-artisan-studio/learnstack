@@ -1,7 +1,8 @@
 ---
 title: Blue-Green Deployment
 sidebar_label: Blue-Green Deployment
-sidebar_position: 3
+sidebar_position: 4
+slug: "/system-design/Blue-Green Deployment"
 ---
 
 ### 1. Definition
@@ -228,21 +229,19 @@ Architecturally, I see blue-green as a safety mechanism for production releases.
 - “How would you do this on Kubernetes or Azure?”  
   → Use service selectors, ingress routing, or deployment slots to switch traffic.
 
-Would you like the next topic to be **canary deployment**, **rolling deployment**, or **feature flags**?
-
 ### 13. Sources
 
-[1] What is blue green deployment? https://www.redhat.com/en/topics/devops/what-is-blue-green-deployment
-[2] Introduction - Blue/Green Deployments on AWS https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/introduction.html
-[3] What Is Blue-Green Deployment? https://www.ibm.com/think/topics/blue-green-deployment
-[4] Blue/green Deployments: How They Work, Pros And Cons ... https://octopus.com/devops/software-deployments/blue-green-deployment/
-[5] Blue–green deployment https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment
-[6] Blue-Green Deployments: A Definition and Introductory ... https://launchdarkly.com/blog/blue-green-deployments-a-definition-and-introductory/
-[7] Blue-Green vs. Rolling Deployments: Pros, Cons & ... https://launchdarkly.com/blog/blue-green-deployments-versus-rolling-deployments/
-[8] 9 benefits of Blue/Green deployment strategy https://www.linkedin.com/pulse/9-benefits-bluegreen-deployment-strategy-guilherme-sesterheim
-[9] Blue-Green Deployment Strategy: Seamless and Safe ... https://www.hungrycoders.com/blog/blue-green-deployment-strategy
-[10] Blue-Green Deployments Visualized - by Systems https://systemdr.systemdrd.com/p/issue-124-blue-green-deployments
-[11] When Blue/Green Deployments Are Not Recommended https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/when-bluegreen-deployments-are-not-recommended.html
-[12] Advantages and Disadvantages of Blue-Green ... https://www.featbit.co/articles2025/bluegreen-deployment-pros-cons-2025/
-[13] Blue-Green and Canary Deployments Explained https://www.harness.io/blog/blue-green-canary-deployment-strategies
-[14] Blue-Green Deployment - The System Design Academy https://systemdesignacademy.com/blog/blue-green-deployment
+1. [What is blue green deployment?](https://www.redhat.com/en/topics/devops/what-is-blue-green-deployment)
+2. [Introduction - Blue/Green Deployments on AWS](https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/introduction.html)
+3. [What Is Blue-Green Deployment?](https://www.ibm.com/think/topics/blue-green-deployment)
+4. [Blue/green Deployments: How They Work, Pros And Cons ...](https://octopus.com/devops/software-deployments/blue-green-deployment/)
+5. [Blue–green deployment](https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment)
+6. [Blue-Green Deployments: A Definition and Introductory ...](https://launchdarkly.com/blog/blue-green-deployments-a-definition-and-introductory/)
+7. [Blue-Green vs. Rolling Deployments: Pros, Cons & ...](https://launchdarkly.com/blog/blue-green-deployments-versus-rolling-deployments/)
+8. [9 benefits of Blue/Green deployment strategy](https://www.linkedin.com/pulse/9-benefits-bluegreen-deployment-strategy-guilherme-sesterheim)
+9. [Blue-Green Deployment Strategy: Seamless and Safe ...](https://www.hungrycoders.com/blog/blue-green-deployment-strategy)
+10. [Blue-Green Deployments Visualized - by Systems](https://systemdr.systemdrd.com/p/issue-124-blue-green-deployments)
+11. [When Blue/Green Deployments Are Not Recommended](https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/when-bluegreen-deployments-are-not-recommended.html)
+12. [Advantages and Disadvantages of Blue-Green ...](https://www.featbit.co/articles2025/bluegreen-deployment-pros-cons-2025/)
+13. [Blue-Green and Canary Deployments Explained](https://www.harness.io/blog/blue-green-canary-deployment-strategies)
+14. [Blue-Green Deployment - The System Design Academy](https://systemdesignacademy.com/blog/blue-green-deployment)

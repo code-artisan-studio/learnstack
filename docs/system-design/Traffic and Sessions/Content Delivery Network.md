@@ -1,7 +1,8 @@
 ---
 title: Content Delivery Network
 sidebar_label: Content Delivery Network
-sidebar_position: 3
+sidebar_position: 2
+slug: "/system-design/Content Delivery Network"
 ---
 
 ---
@@ -263,17 +264,15 @@ Architecturally, I use a CDN when I have globally distributed users or traffic s
 - “How would you cache dynamic content safely?”  
   → Only cache safe segments, use short TTLs, vary by headers/user segment, or avoid caching personalized responses.
 
-Would you like the next topic to be **DNS vs CDN**, **edge computing**, or **cache invalidation**?
-
 ### 13. Sources
 
-[1] Designing Content Delivery Network (CDN) in System ... https://www.geeksforgeeks.org/system-design/designing-content-delivery-network-cdn-system-design/
-[2] Content Delivery Network(CDN) in System Design https://www.geeksforgeeks.org/system-design/what-is-content-delivery-networkcdn-in-system-design/
-[3] What is a CDN? | Learning Center https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
-[4] system-design-cdn.md - Content delivery network https://github.com/donnemartin/donnemartin.github.io/blob/master/content/system-design-cdn.md
-[5] Content Delivery Network (CDN) | System Design https://algomaster.io/learn/system-design/content-delivery-network-cdn
-[6] Content Delivery Networks (CDN) Explained | System ... https://www.linkedin.com/pulse/content-delivery-networks-cdn-explained-system-design-akshay-kumar-ued0c
-[7] How CDN Works | System Design https://www.youtube.com/watch?v=bJ9NnLLMQ78
-[8] Design a CDN | System Design Walkthrough https://www.youtube.com/watch?v=5fU9yIivtY8
-[9] Design a CDN System Design: The Complete Guide (2026) https://www.systemdesignhandbook.com/guides/design-a-cdn-system-design/
-[10] Content Delivery Networks (CDN) in System Design https://www.designgurus.io/blog/content-delivery-network-cdn-system-design-basics
+1. [Designing Content Delivery Network (CDN) in System ...](https://www.geeksforgeeks.org/system-design/designing-content-delivery-network-cdn-system-design/)
+2. [Content Delivery Network(CDN) in System Design](https://www.geeksforgeeks.org/system-design/what-is-content-delivery-networkcdn-in-system-design/)
+3. [What is a CDN? | Learning Center](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/)
+4. [system-design-cdn.md - Content delivery network](https://github.com/donnemartin/donnemartin.github.io/blob/master/content/system-design-cdn.md)
+5. [Content Delivery Network (CDN) | System Design](https://algomaster.io/learn/system-design/content-delivery-network-cdn)
+6. [Content Delivery Networks (CDN) Explained | System ...](https://www.linkedin.com/pulse/content-delivery-networks-cdn-explained-system-design-akshay-kumar-ued0c)
+7. [How CDN Works | System Design](https://www.youtube.com/watch?v=bJ9NnLLMQ78)
+8. [Design a CDN | System Design Walkthrough](https://www.youtube.com/watch?v=5fU9yIivtY8)
+9. [Design a CDN System Design: The Complete Guide (2026)](https://www.systemdesignhandbook.com/guides/design-a-cdn-system-design/)
+10. [Content Delivery Networks (CDN) in System Design](https://www.designgurus.io/blog/content-delivery-network-cdn-system-design-basics)

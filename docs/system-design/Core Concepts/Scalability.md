@@ -1,7 +1,8 @@
 ---
 title: Scalability
 sidebar_label: Scalability
-sidebar_position: 3
+sidebar_position: 1
+slug: "/system-design/Scalability"
 ---
 
 ---
@@ -238,21 +239,19 @@ Architecturally, scalability is about designing the system so growth does not fo
 - “When would you choose vertical scaling?”  
   → For simplicity, quick wins, or systems that haven’t yet outgrown one strong machine.
 
-Would you like the next topic to be **availability**, **fault tolerance**, or **horizontal vs vertical scaling**?
-
 ### 13. Sources
 
-[1] Scalability in System Design https://www.geeksforgeeks.org/system-design/what-is-scalability/
-[2] Scalability | System Design https://algomaster.io/learn/system-design/scalability
-[3] Scalability in System Design: The Complete Guide for ... https://www.systemdesignhandbook.com/guides/scalability-in-system-design/
-[4] System Design: What is Scalability? - AlgoMaster Newsletter https://blog.algomaster.io/p/scalability
-[5] System Design Series - Scalability https://dev.to/realsteveig/system-design-series-scalability-1ln8
-[6] Designing for scalability: Principles every engineer should ... https://www.statsig.com/perspectives/designing-for-scalability-principles
-[7] Horizontal and Vertical Scaling | System Design https://www.geeksforgeeks.org/system-design/system-design-horizontal-and-vertical-scaling/
-[8] Horizontal vs. vertical scaling: how they compare & what ... https://www.cloudzero.com/blog/horizontal-vs-vertical-scaling/
-[9] System Design: Vertical vs Horizontal Scaling https://blog.algomaster.io/p/system-design-vertical-vs-horizontal-scaling
-[10] System Design BASICS: Horizontal vs. Vertical Scaling https://www.youtube.com/watch?v=xpDnVSmNFX0
-[11] Vertical Vs Horizontal Scaling: Key Differences You Should ... https://www.youtube.com/watch?v=dvRFHG2-uYs
-[12] Horizontal scaling vs Vertical Scaling in System Design https://dev.to/somadevtoo/horizontal-scaling-vs-vertical-scaling-in-system-design-3n09
-[13] System Design Key Concepts: Scalability https://www.linkedin.com/pulse/system-design-key-concepts-scalability-saeed-anabtawi--1g0pf
-[14] Scalability in System Design: The Complete Guide to ... https://www.designgurus.io/blog/grokking-system-design-scalability
+1. [Scalability in System Design](https://www.geeksforgeeks.org/system-design/what-is-scalability/)
+2. [Scalability | System Design](https://algomaster.io/learn/system-design/scalability)
+3. [Scalability in System Design: The Complete Guide for ...](https://www.systemdesignhandbook.com/guides/scalability-in-system-design/)
+4. [System Design: What is Scalability? - AlgoMaster Newsletter](https://blog.algomaster.io/p/scalability)
+5. [System Design Series - Scalability](https://dev.to/realsteveig/system-design-series-scalability-1ln8)
+6. [Designing for scalability: Principles every engineer should ...](https://www.statsig.com/perspectives/designing-for-scalability-principles)
+7. [Horizontal and Vertical Scaling | System Design](https://www.geeksforgeeks.org/system-design/system-design-horizontal-and-vertical-scaling/)
+8. [Horizontal vs. vertical scaling: how they compare & what ...](https://www.cloudzero.com/blog/horizontal-vs-vertical-scaling/)
+9. [System Design: Vertical vs Horizontal Scaling](https://blog.algomaster.io/p/system-design-vertical-vs-horizontal-scaling)
+10. [System Design BASICS: Horizontal vs. Vertical Scaling](https://www.youtube.com/watch?v=xpDnVSmNFX0)
+11. [Vertical Vs Horizontal Scaling: Key Differences You Should ...](https://www.youtube.com/watch?v=dvRFHG2-uYs)
+12. [Horizontal scaling vs Vertical Scaling in System Design](https://dev.to/somadevtoo/horizontal-scaling-vs-vertical-scaling-in-system-design-3n09)
+13. [System Design Key Concepts: Scalability](https://www.linkedin.com/pulse/system-design-key-concepts-scalability-saeed-anabtawi--1g0pf)
+14. [Scalability in System Design: The Complete Guide to ...](https://www.designgurus.io/blog/grokking-system-design-scalability)

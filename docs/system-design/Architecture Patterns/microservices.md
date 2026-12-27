@@ -1,7 +1,7 @@
 ---
 title: Microservices Software Architecture
 sidebar_label: Microservices
-sidebar_position: 1
+sidebar_position: 8
 ---
 
 Microservices architecture is a style where an application is split into **small, autonomous services**, each focused on a specific business capability and deployable independently.[1][2][3][4][5]
@@ -128,22 +128,20 @@ Avoid it when:
 
 Microservices architecture is an approach where an application is divided into small, autonomous services organized around business capabilities. Each service is independently deployable, often owns its own data, and communicates with other services through APIs or events. This allows teams to scale and deploy parts of the system independently, improve resilience, and work in parallel. The trade-off is increased complexity in networking, data consistency, observability, and operations, so microservices are best for larger systems with mature automation and DevOps practices.[2][3][4][7][1][9]
 
-Would you like the next topic to be **microservices vs monolith** or **how microservices relate to DDD and bounded contexts**?
-
 ## Sources
 
-[1] Microservices Architecture Style - Azure Architecture Center https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices
-[2] What are Microservices? https://aws.amazon.com/microservices/
-[3] 5 Advantages of Microservices [+ Disadvantages] https://www.atlassian.com/microservices/cloud-computing/advantages-of-microservices
-[4] Microservices https://martinfowler.com/articles/microservices.html
-[5] Microservices architecture and its advantages in software ... https://www.interlakemecalux.com/blog/microservices-architecture
-[6] Microservice should be an independent software unit - Up to which level? https://softwareengineering.stackexchange.com/questions/406589/microservice-should-be-an-independent-software-unit-up-to-which-level
-[7] independently deployable https://microservices.io/post/architecture/2022/05/04/microservice-architecture-essentials-deployability.html
-[8] What Are the Benefits of a Microservices Architecture? https://www.akamai.com/blog/cloud/benefits-of-a-microservices-architecture
-[9] Microservices Architecture: Benefits, Challenges & Use https://www.testingxperts.com/blog/microservices-architecture/
-[10] Exploring the Potential Benefits of Microservices Architecture https://softjourn.com/insights/microservices-potential-benefits-and-their-effective-design
-[11] Microservices shouldn't be deployed independently. Change my mind https://www.reddit.com/r/devops/comments/19aq1dz/microservices_shouldnt_be_deployed_independently/
-[12] Should microservices be independent? https://softwareengineering.stackexchange.com/questions/411082/should-microservices-be-independent
-[13] Why do we call Microservices independent when they still rely on other ... https://www.reddit.com/r/devops/comments/ddy1qm/why_do_we_call_microservices_independent_when/
-[14] Microservices: Benefits, Challenges & Best Practices https://frontegg.com/glossary/microservices
-[15] Microservices architecture and design: A complete overview https://vfunction.com/blog/microservices-architecture-guide/
+1. [Microservices Architecture Style - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices)
+2. [What are Microservices?](https://aws.amazon.com/microservices/)
+3. [5 Advantages of Microservices \[+ Disadvantages\]](https://www.atlassian.com/microservices/cloud-computing/advantages-of-microservices)
+4. [Microservices](https://martinfowler.com/articles/microservices.html)
+5. [Microservices architecture and its advantages in software ...](https://www.interlakemecalux.com/blog/microservices-architecture)
+6. [Microservice should be an independent software unit - Up to which level?](https://softwareengineering.stackexchange.com/questions/406589/microservice-should-be-an-independent-software-unit-up-to-which-level)
+7. [independently deployable](https://microservices.io/post/architecture/2022/05/04/microservice-architecture-essentials-deployability.html)
+8. [What Are the Benefits of a Microservices Architecture?](https://www.akamai.com/blog/cloud/benefits-of-a-microservices-architecture)
+9. [Microservices Architecture: Benefits, Challenges & Use](https://www.testingxperts.com/blog/microservices-architecture/)
+10. [Exploring the Potential Benefits of Microservices Architecture](https://softjourn.com/insights/microservices-potential-benefits-and-their-effective-design)
+11. [Microservices shouldn't be deployed independently. Change my mind](https://www.reddit.com/r/devops/comments/19aq1dz/microservices_shouldnt_be_deployed_independently/)
+12. [Should microservices be independent?](https://softwareengineering.stackexchange.com/questions/411082/should-microservices-be-independent)
+13. [Why do we call Microservices independent when they still rely on other ...](https://www.reddit.com/r/devops/comments/ddy1qm/why_do_we_call_microservices_independent_when/)
+14. [Microservices: Benefits, Challenges & Best Practices](https://frontegg.com/glossary/microservices)
+15. [Microservices architecture and design: A complete overview](https://vfunction.com/blog/microservices-architecture-guide/)

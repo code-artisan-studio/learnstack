@@ -1,7 +1,8 @@
 ---
 title: Load Shedding
 sidebar_label: Load Shedding
-sidebar_position: 3
+sidebar_position: 2
+slug: "/system-design/Load Shedding"
 ---
 
 ---
@@ -276,18 +277,16 @@ Architecturally, I use load shedding when I need graceful degradation under over
 - “What metrics tell you to shed?”  
   → Queue depth, CPU, latency, thread pool saturation, and connection pool exhaustion.
 
-Would you like the next topic to be **rate limiting**, **backpressure vs load shedding**, or **circuit breaker**?
-
 ### 13. Sources
 
-[1] Using load shedding to avoid overload https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload
-[2] Understanding Load Shedding https://dev.to/johneliud/understanding-load-shedding-41md
-[3] Load Shedding in Distributed Systems https://blog.sofwancoder.com/load-shedding-in-distributed-systems
-[4] Load Shedding in Distributed Systems https://www.linkedin.com/pulse/load-shedding-distributed-systems-munish-gupta-bco6c
-[5] How do you folks implement load shedding? https://www.reddit.com/r/devops/comments/euu7rw/how_do_you_folks_implement_load_shedding/
-[6] Load Shedding: Five Reasons it Matters for Your Applications https://www.datacenterknowledge.com/energy-power-supply/load-shedding-five-reasons-it-matters-for-your-applications
-[7] What is Prioritized Load Shedding? https://www.geeksforgeeks.org/system-design/what-is-prioritized-load-shedding/
-[8] Intelligent Load Shedding |Optimal Load Preservation https://etap.com/solutions/load-shedding-system
-[9] What is load shedding in electrical distribution? https://community.se.com/t5/Power-Distribution-and-Digital/What-is-load-shedding-in-electrical-distribution/td-p/492532
-[10] Intelligent Load Shedding https://emaconsultancy.com/wp-content/uploads/2017/09/LS_DOC_003.pdf
-[11] Load shedding | Automation & Control Engineering Forum https://control.com/forums/threads/load-shedding.36406/
+1. [Using load shedding to avoid overload](https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload)
+2. [Understanding Load Shedding](https://dev.to/johneliud/understanding-load-shedding-41md)
+3. [Load Shedding in Distributed Systems](https://blog.sofwancoder.com/load-shedding-in-distributed-systems)
+4. [Load Shedding in Distributed Systems](https://www.linkedin.com/pulse/load-shedding-distributed-systems-munish-gupta-bco6c)
+5. [How do you folks implement load shedding?](https://www.reddit.com/r/devops/comments/euu7rw/how_do_you_folks_implement_load_shedding/)
+6. [Load Shedding: Five Reasons it Matters for Your Applications](https://www.datacenterknowledge.com/energy-power-supply/load-shedding-five-reasons-it-matters-for-your-applications)
+7. [What is Prioritized Load Shedding?](https://www.geeksforgeeks.org/system-design/what-is-prioritized-load-shedding/)
+8. [Intelligent Load Shedding |Optimal Load Preservation](https://etap.com/solutions/load-shedding-system)
+9. [What is load shedding in electrical distribution?](https://community.se.com/t5/Power-Distribution-and-Digital/What-is-load-shedding-in-electrical-distribution/td-p/492532)
+10. [Intelligent Load Shedding](https://emaconsultancy.com/wp-content/uploads/2017/09/LS_DOC_003.pdf)
+11. [Load shedding | Automation & Control Engineering Forum](https://control.com/forums/threads/load-shedding.36406/)

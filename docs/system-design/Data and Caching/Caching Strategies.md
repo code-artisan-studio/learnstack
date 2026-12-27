@@ -1,7 +1,8 @@
 ---
 title: Caching Strategies
 sidebar_label: Caching Strategies
-sidebar_position: 3
+sidebar_position: 1
+slug: "/system-design/Caching Strategies"
 ---
 
 ---
@@ -328,20 +329,18 @@ In practice, I choose based on the data’s read/write ratio and freshness requi
 - “How do you handle cache stampede?”  
   → Use locking, request coalescing, stale-while-revalidate, or refresh-ahead.
 
-Would you like the next topic to be **Redis caching**, **cache invalidation**, or **cache stampede**?
-
 ### 13. Sources
 
-[1] Caching patterns - Database Caching Strategies Using Redis https://docs.aws.amazon.com/whitepapers/latest/database-caching-strategies-using-redis/caching-patterns.html
-[2] Caching - System Design Concept https://www.geeksforgeeks.org/system-design/caching-system-design-concept-for-beginners/
-[3] A Hitchhiker's Guide to Caching Patterns https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
-[4] Caching for System Design Interviews https://www.hellointerview.com/learn/system-design/core-concepts/caching
-[5] Cache Aside, Read/Write Through, and Write Behind ... https://www.linkedin.com/pulse/decoding-cache-chronicles-understanding-strategies-aside-gopal-kb9kf
-[6] 9 Caching Strategies for System Design Interviews https://dev.to/somadevtoo/9-caching-strategies-for-system-design-interviews-369g
-[7] Caching Strategies Summary | System Design https://algomaster.io/learn/system-design/caching-strategies
-[8] Write-through, write-around, write-back: cache explained https://www.computerweekly.com/feature/Write-through-write-around-write-back-Cache-explained
-[9] Understanding write-through, write-around and write-back ... https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
-[10] What are write-through and write-behind caching? - Redisson https://redisson.pro/glossary/write-through-and-write-behind-caching.html
-[11] How to Leverage Caches in System Design https://www.linkedin.com/pulse/caching-strategies-101-how-leverage-caches-system-design-qjhac
-[12] 4 Caching Strategies for System Design https://levelop.dev/blog/caching-strategies-system-design-four-patterns-failure-modes
-[13] The System Design Cheat Sheet: Cache https://hackernoon.com/the-system-design-cheat-sheet-cache
+1. [Caching patterns - Database Caching Strategies Using Redis](https://docs.aws.amazon.com/whitepapers/latest/database-caching-strategies-using-redis/caching-patterns.html)
+2. [Caching - System Design Concept](https://www.geeksforgeeks.org/system-design/caching-system-design-concept-for-beginners/)
+3. [A Hitchhiker's Guide to Caching Patterns](https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/)
+4. [Caching for System Design Interviews](https://www.hellointerview.com/learn/system-design/core-concepts/caching)
+5. [Cache Aside, Read/Write Through, and Write Behind ...](https://www.linkedin.com/pulse/decoding-cache-chronicles-understanding-strategies-aside-gopal-kb9kf)
+6. [9 Caching Strategies for System Design Interviews](https://dev.to/somadevtoo/9-caching-strategies-for-system-design-interviews-369g)
+7. [Caching Strategies Summary | System Design](https://algomaster.io/learn/system-design/caching-strategies)
+8. [Write-through, write-around, write-back: cache explained](https://www.computerweekly.com/feature/Write-through-write-around-write-back-Cache-explained)
+9. [Understanding write-through, write-around and write-back ...](https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python)
+10. [What are write-through and write-behind caching? - Redisson](https://redisson.pro/glossary/write-through-and-write-behind-caching.html)
+11. [How to Leverage Caches in System Design](https://www.linkedin.com/pulse/caching-strategies-101-how-leverage-caches-system-design-qjhac)
+12. [4 Caching Strategies for System Design](https://levelop.dev/blog/caching-strategies-system-design-four-patterns-failure-modes)
+13. [The System Design Cheat Sheet: Cache](https://hackernoon.com/the-system-design-cheat-sheet-cache)

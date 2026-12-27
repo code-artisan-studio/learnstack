@@ -1,7 +1,7 @@
 ---
 title: Circuit Breaker software architecture
 sidebar_label: Circuit Breaker
-sidebar_position: 1
+sidebar_position: 13
 ---
 
 The circuit breaker pattern is a **fault-tolerance mechanism** that stops your service from repeatedly calling a broken dependency, fails fast instead of hanging, and lets that dependency recover before you try again.[1][2][3][4][5]
@@ -137,19 +137,17 @@ This prevents the payment service’s issues from crashing the whole ordering wo
 
 A circuit breaker is a resilience pattern that wraps calls to a downstream service, monitors failures, and stops calling the service when it’s likely to keep failing. It has three states: **closed** (calls pass through), **open** (calls are blocked and fail fast), and **half‑open** (a few test calls probe recovery). It’s used in microservices to prevent cascading failures, avoid overloading unhealthy dependencies, and enable graceful fallbacks while services recover.[1][2][3][4][6]
 
-Would you like next a quick contrast with **retry + timeout**, or examples of implementing circuit breakers in a specific stack (e.g., Spring Boot/Resilience4j or Node.js)?
-
 ### Sources
 
-[1] Circuit Breaker Pattern in Microservices https://www.geeksforgeeks.org/system-design/what-is-circuit-breaker-pattern-in-microservices/
-[2] Circuit breaker design pattern https://en.wikipedia.org/wiki/Circuit_breaker_design_pattern
-[3] Circuit Breaker Pattern - Azure Architecture Center https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker
-[4] Circuit breaker pattern - AWS Prescriptive Guidance https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html
-[5] Circuit Breaker https://martinfowler.com/bliki/CircuitBreaker.html
-[6] Circuit Breaker Pattern in Microservices https://www.baeldung.com/cs/microservices-circuit-breaker-pattern
-[7] Microservices: Circuit Breaker pattern for improving resilience https://docs.digibee.com/documentation/resources/use-cases/microservices-circuit-breaker
-[8] Efficient Fault Tolerance with Circuit Breaker Pattern https://aerospike.com/blog/circuit-breaker-pattern/
-[9] Circuit Breaker Pattern in Microservices https://www.youtube.com/watch?v=dJI2saoM5_k
-[10] Resilience Design Patterns: Retry, Fallback, Timeout https://www.codecentric.de/en/knowledge-hub/blog/resilience-design-patterns-retry-fallback-timeout-circuit-breaker
-[11] How to Use Circuit Breakers in Spring Boot Microservices https://www.linkedin.com/posts/diego-fialho_springboot-microservices-resilience4j-activity-7323645473485914112-8ChG
-[12] Circuit Breaker: A Resilience Mechanism for Cloud Native ... https://ieeexplore.ieee.org/document/10426195/
+1. [Circuit Breaker Pattern in Microservices](https://www.geeksforgeeks.org/system-design/what-is-circuit-breaker-pattern-in-microservices/)
+2. [Circuit breaker design pattern](https://en.wikipedia.org/wiki/Circuit_breaker_design_pattern)
+3. [Circuit Breaker Pattern - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker)
+4. [Circuit breaker pattern - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html)
+5. [Circuit Breaker](https://martinfowler.com/bliki/CircuitBreaker.html)
+6. [Circuit Breaker Pattern in Microservices](https://www.baeldung.com/cs/microservices-circuit-breaker-pattern)
+7. [Microservices: Circuit Breaker pattern for improving resilience](https://docs.digibee.com/documentation/resources/use-cases/microservices-circuit-breaker)
+8. [Efficient Fault Tolerance with Circuit Breaker Pattern](https://aerospike.com/blog/circuit-breaker-pattern/)
+9. [Circuit Breaker Pattern in Microservices](https://www.youtube.com/watch?v=dJI2saoM5_k)
+10. [Resilience Design Patterns: Retry, Fallback, Timeout](https://www.codecentric.de/en/knowledge-hub/blog/resilience-design-patterns-retry-fallback-timeout-circuit-breaker)
+11. [How to Use Circuit Breakers in Spring Boot Microservices](https://www.linkedin.com/posts/diego-fialho_springboot-microservices-resilience4j-activity-7323645473485914112-8ChG)
+12. [Circuit Breaker: A Resilience Mechanism for Cloud Native ...](https://ieeexplore.ieee.org/document/10426195/)
