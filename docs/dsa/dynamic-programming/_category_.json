@@ -1,7 +1,4 @@
 {
-  "label": "Dynamic Programming",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Dynamic Programming."
-  }
+  "label": "Recursion, Backtracking and Dynamic Programming",
+  "position": 11
 }

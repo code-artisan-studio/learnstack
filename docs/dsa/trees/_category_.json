@@ -1,7 +1,4 @@
 {
-  "label": "Trees",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Trees."
-  }
+  "label": "Trees, Heaps and Tries",
+  "position": 8
 }

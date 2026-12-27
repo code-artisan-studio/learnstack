@@ -1,7 +1,4 @@
 {
-  "label": "Arrays",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Arrays."
-  }
+  "label": "Arrays and Strings",
+  "position": 2
 }

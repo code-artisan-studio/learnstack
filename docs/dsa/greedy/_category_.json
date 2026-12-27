@@ -1,7 +1,4 @@
 {
   "label": "Greedy Algorithms",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Greedy Algorithms."
-  }
+  "position": 10
 }

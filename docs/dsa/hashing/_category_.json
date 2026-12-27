@@ -1,7 +1,4 @@
 {
   "label": "Hashing",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Hashing."
-  }
+  "position": 3
 }

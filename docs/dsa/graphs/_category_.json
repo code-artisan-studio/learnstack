@@ -1,7 +1,4 @@
 {
   "label": "Graphs",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Graphs."
-  }
+  "position": 9
 }
