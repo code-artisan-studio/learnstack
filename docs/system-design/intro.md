@@ -33,8 +33,8 @@ Security applies to every group. See [Security engineering](../security/intro.md
 | **Metrics and monitoring** | Handling heavy writes, and storing time-based data |
 | **[Security log ingestion and alerting](./Design%20Problems/Security%20Log%20Pipeline.md)** | Streaming, tenant isolation and late events |
 | **[Authorization service](./Design%20Problems/Authorization%20Service.md)** | Very fast reads, caching and revoking access |
-| **Secrets storage and rotation** | Encryption keys, auditing and availability |
-| **AI assistant over company data** | Search, permissions and checking model output |
+| **[Secrets storage and rotation](./Design%20Problems/Secrets%20Storage.md)** | Encryption keys, auditing and availability |
+| **[AI assistant over company data](./Design%20Problems/AI%20Assistant.md)** | Search, permissions and checking model output |
 
 ## How to run a 45-minute round
 
