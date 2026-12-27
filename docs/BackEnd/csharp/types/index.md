@@ -16,8 +16,8 @@ How C# stores, copies and compares data. Many surprising bugs, and many intervie
 | **Strings** | Immutability, `StringBuilder`, comparison rules and interning | Why is joining strings in a loop slow? |
 | **Passing parameters** | `ref`, `out` and `in`, and passing a reference by value | Can a method replace the caller's object? |
 | **Null safety** | Nullable value types, nullable reference types and the null operators | Do nullable reference types prevent null at run time? |
-| **Equality** | `==`, `Equals`, `GetHashCode` and `IEquatable<T>` | Why must equal objects have the same hash code? |
-| **Records** | Value equality, `with` expressions, and `record class` compared with `record struct` | When would you choose a record over a class? |
+| **[Equality](./equality-and-records.md)** | `==`, `Equals`, `GetHashCode` and `IEquatable<T>` | Why must equal objects have the same hash code? |
+| **[Records](./equality-and-records.md)** | Value equality, `with` expressions, and `record class` compared with `record struct` | When would you choose a record over a class? |
 | **Numbers and dates** | `decimal` compared with `double`, overflow, and `DateTimeOffset` | Which type would you use for money, and why? |
 
 ## Advanced topics
