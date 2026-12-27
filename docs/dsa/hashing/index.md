@@ -3,14 +3,37 @@ title: Hashing
 sidebar_position: 1
 ---
 
-## Hashing
-Placeholder notes for Hashing.
+Hash maps are the most common way to trade memory for time. Expect to use one in many questions that are not about hashing.
 
-### Overview
-- Topic: Hashing
-- Audience: interview prep and enterprise algorithm design
-- Purpose: key DSA concept for system design and performance.
+**Before you start:** [Arrays and Strings](../arrays/index.md)
 
-### Notes
-- Add definitions here.
-- Add common patterns and examples here.
+## Core topics
+
+Learn these first. They cover the patterns you are most likely to need in a coding round.
+
+| Topic | What you will learn | Practice questions |
+|---|---|---|
+| **Hash table internals** | Hash functions, buckets, load factor, resizing, average and worst case | Design HashMap; Design HashSet |
+| **Collision handling** | Separate chaining compared with open addressing | Explain how a hash map degrades to linear time |
+| **Frequency counting** | Counting with a map or a fixed-size array | Valid Anagram; Top K Frequent Elements |
+| **Complement lookup** | Finding a matching value in one pass | Two Sum; 4Sum II |
+| **Grouping by key** | Designing a canonical key for equivalent items | Group Anagrams; Valid Sudoku |
+| **Prefix sum with a map** | Counting subarrays, including with negative numbers | Subarray Sum Equals K; Contiguous Array |
+| **Sets for sequences** | Finding runs without sorting | Longest Consecutive Sequence |
+
+## Advanced topics
+
+Move on to these once the core topics feel routine, or when preparing for harder rounds.
+
+| Topic | What you will learn | Practice questions |
+|---|---|---|
+| **Custom keys** | Equality and hash code contracts, and why keys must be immutable | Explain what breaks when a key changes after insertion |
+| **Hashing in data structure design** | Combining a map with an array or a list | Insert Delete GetRandom O(1); LRU Cache |
+| **Rolling hash** | Comparing substrings without rescanning them | Repeated DNA Sequences; Longest Duplicate Substring |
+| **Bloom filters** | Probabilistic membership, and why false negatives do not occur | Explain when a Bloom filter is better than a set |
+
+## You are ready when you can
+
+- State average and worst-case cost, and what causes the worst case
+- Design a key that groups equivalent items
+- Explain when sorting is a better choice than a hash map

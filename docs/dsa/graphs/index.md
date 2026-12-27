@@ -3,14 +3,41 @@ title: Graphs
 sidebar_position: 1
 ---
 
-## Graphs
-Placeholder notes for Graphs.
+Many graph questions are disguised as grids, dependencies or word puzzles. Modeling the nodes and edges is half the work.
 
-### Overview
-- Topic: Graphs
-- Audience: interview prep and enterprise algorithm design
-- Purpose: key DSA concept for system design and performance.
+**Before you start:** [Trees, Heaps and Tries](../trees/index.md), [Hashing](../hashing/index.md)
 
-### Notes
-- Add definitions here.
-- Add common patterns and examples here.
+## Core topics
+
+Learn these first. They cover the patterns you are most likely to need in a coding round.
+
+| Topic | What you will learn | Practice questions |
+|---|---|---|
+| **Graph representation** | Objects and pointers, adjacency list, adjacency matrix and implicit graphs | Clone Graph; Find the Town Judge |
+| **Depth-first search** | Visited state, connected components and flood fill | Number of Islands; Max Area of Island |
+| **Breadth-first search** | Shortest path when every edge costs the same | Word Ladder; Shortest Path in Binary Matrix |
+| **Multi-source BFS** | Starting from many nodes at once | Rotting Oranges; 01 Matrix |
+| **Cycle detection** | Differences between directed and undirected graphs | Course Schedule; Graph Valid Tree |
+| **Topological sort** | Ordering dependencies with Kahn's algorithm or DFS | Course Schedule II; Alien Dictionary |
+| **Union-find** | Path compression and union by rank | Number of Provinces; Redundant Connection; Accounts Merge |
+
+## Advanced topics
+
+Move on to these once the core topics feel routine, or when preparing for harder rounds.
+
+| Topic | What you will learn | Practice questions |
+|---|---|---|
+| **Dijkstra's algorithm** | Shortest paths with non-negative weights | Network Delay Time; Path With Minimum Effort |
+| **Bellman-Ford and Floyd-Warshall** | Negative weights, limited steps and all-pairs paths | Cheapest Flights Within K Stops |
+| **Minimum spanning tree** | Kruskal's and Prim's algorithms | Min Cost to Connect All Points |
+| **Bipartite graphs** | Two-coloring | Is Graph Bipartite?; Possible Bipartition |
+| **Bridges and strongly connected components** | Tarjan's low-link values | Critical Connections in a Network |
+| **State-space search** | Adding keys, steps or direction to the visited state | Open the Lock; Shortest Path in a Grid with Obstacles Elimination |
+| **0-1 BFS and A* search** | Using a deque for weights of 0 and 1, and guiding a search with a heuristic | Minimum Cost to Make at Least One Valid Path in a Grid; Sliding Puzzle |
+| **Eulerian paths** | Using every edge exactly once | Reconstruct Itinerary |
+
+## You are ready when you can
+
+- Turn a word problem into nodes, edges and weights
+- Choose between BFS, Dijkstra and Bellman-Ford based on the edge weights
+- State time and space cost in terms of vertices and edges

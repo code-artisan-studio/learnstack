@@ -76,8 +76,8 @@ export const topics: Topic[] = [
   },
   {
     title: "Data structures and algorithms",
-    description: "Arrays through dynamic programming.",
-    to: "/docs/category/dsa",
+    description: "Interview patterns from arrays and hashing to graphs, dynamic programming and math.",
+    to: "/docs/dsa/intro",
     dirs: ["dsa"],
   },
 ];

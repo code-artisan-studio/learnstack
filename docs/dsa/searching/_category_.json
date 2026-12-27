@@ -1,7 +1,4 @@
 {
   "label": "Searching",
-  "link": {
-    "type": "generated-index",
-    "description": "Notes on Searching."
-  }
+  "position": 7
 }
