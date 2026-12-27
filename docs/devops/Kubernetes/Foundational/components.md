@@ -116,23 +116,23 @@ Is it more helpful for you next to see **a diagram-style mapping of these compon
 
 ## Sources
 
-[1] Cluster Architecture https://kubernetes.io/docs/concepts/architecture/
-[2] Kubernetes Components https://kubernetes.io/docs/concepts/overview/components/
-[3] What is the Kubernetes Control Plane? - ARMO Platform https://www.armosec.io/glossary/kubernetes-control-plane/
-[4] Kubernetes - Architecture https://www.geeksforgeeks.org/devops/kubernetes-architecture/
-[5] Components of Kubernetes https://www.sysdig.com/learn-cloud-native/components-of-kubernetes
-[6] Kubernetes Logical Architecture: Control Plane vs Worker ... https://dev.to/jamesli/kubernetes-logical-architecture-control-plane-vs-worker-nodes-why-the-control-plane-runs-kubelet-3nl7
-[7] Kubernetes architecture: a guide to the main components https://www.sparkfabrik.com/en/blog/kubernetes-architecture-guide-to-components/
-[8] Kubernetes Architecture Explained: Control Plane vs Worker ... https://www.youtube.com/watch?v=NfVifspmz9k
-[9] The documentation is misleading that kube-proxy and ... https://github.com/kubernetes/website/issues/47111
-[10] Mastering Kubernetes: Clusters, nodes, and pods explained https://newrelic.com/blog/infrastructure-monitoring/kubernetes-clusters-nodes-and-pods
-[11] Kubernetes Components explained! Pods, Services, Secrets ... https://www.youtube.com/watch?v=Krpb44XR0bk
-[12] Kubernetes: pods, services, deployments, secrets | Padok https://www.theodo.com/blog/basic-components-kubernetes-pods-services-deployments
-[13] What is Deployment, Service, Secret and ConfigMap in ... https://dev.to/sagarjadhv23/what-is-deployment-service-secret-and-configmap-in-kubernetes-1pk5
-[14] Kubernetes Concepts: Pods, Nodes, Deployments, ConfigMaps https://www.youtube.com/watch?v=eAKkRkg8wAA
-[15] Demystifying Kubernetes: Pods, Deployments, and Services https://devopscon.io/blog/demystifying-kubernetes-pods-deployments-and-services/
-[16] Kubernetes architecture explained: enterprise fleet ... https://www.qovery.com/blog/what-is-kubernetes-architecture
-[17] Kubernetes Architecture Explained (With Illustrated ... https://devopscube.com/kubernetes-architecture-explained/
-[18] ConfigMaps and Secrets — How They Actually Work? https://thekubeguy.com/configmaps-and-secrets-how-they-actually-work-81dddde46e6d
-[19] Secrets https://kubernetes.io/docs/concepts/configuration/secret/
-[20] Kubernetes architecture: control plane, data plane, and 11 ... https://www.flexera.com/blog/finops/kubernetes-architecture-11-core-components-explained/
+1. [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+2. [Kubernetes Components](https://kubernetes.io/docs/concepts/overview/components/)
+3. [What is the Kubernetes Control Plane? - ARMO Platform](https://www.armosec.io/glossary/kubernetes-control-plane/)
+4. [Kubernetes - Architecture](https://www.geeksforgeeks.org/devops/kubernetes-architecture/)
+5. [Components of Kubernetes](https://www.sysdig.com/learn-cloud-native/components-of-kubernetes)
+6. [Kubernetes Logical Architecture: Control Plane vs Worker ...](https://dev.to/jamesli/kubernetes-logical-architecture-control-plane-vs-worker-nodes-why-the-control-plane-runs-kubelet-3nl7)
+7. [Kubernetes architecture: a guide to the main components](https://www.sparkfabrik.com/en/blog/kubernetes-architecture-guide-to-components/)
+8. [Kubernetes Architecture Explained: Control Plane vs Worker ...](https://www.youtube.com/watch?v=NfVifspmz9k)
+9. [The documentation is misleading that kube-proxy and ...](https://github.com/kubernetes/website/issues/47111)
+10. [Mastering Kubernetes: Clusters, nodes, and pods explained](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-clusters-nodes-and-pods)
+11. [Kubernetes Components explained! Pods, Services, Secrets ...](https://www.youtube.com/watch?v=Krpb44XR0bk)
+12. [Kubernetes: pods, services, deployments, secrets | Padok](https://www.theodo.com/blog/basic-components-kubernetes-pods-services-deployments)
+13. [What is Deployment, Service, Secret and ConfigMap in ...](https://dev.to/sagarjadhv23/what-is-deployment-service-secret-and-configmap-in-kubernetes-1pk5)
+14. [Kubernetes Concepts: Pods, Nodes, Deployments, ConfigMaps](https://www.youtube.com/watch?v=eAKkRkg8wAA)
+15. [Demystifying Kubernetes: Pods, Deployments, and Services](https://devopscon.io/blog/demystifying-kubernetes-pods-deployments-and-services/)
+16. [Kubernetes architecture explained: enterprise fleet ...](https://www.qovery.com/blog/what-is-kubernetes-architecture)
+17. [Kubernetes Architecture Explained (With Illustrated ...](https://devopscube.com/kubernetes-architecture-explained/)
+18. [ConfigMaps and Secrets — How They Actually Work?](https://thekubeguy.com/configmaps-and-secrets-how-they-actually-work-81dddde46e6d)
+19. [Secrets](https://kubernetes.io/docs/concepts/configuration/secret/)
+20. [Kubernetes architecture: control plane, data plane, and 11 ...](https://www.flexera.com/blog/finops/kubernetes-architecture-11-core-components-explained/)

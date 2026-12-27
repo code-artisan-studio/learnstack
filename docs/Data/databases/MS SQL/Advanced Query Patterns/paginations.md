@@ -357,18 +357,18 @@ var page = await db.Orders
 
 ## Sources
 
-[1] What is the best way to paginate results in SQL Server https://stackoverflow.com/questions/109232/what-is-the-best-way-to-paginate-results-in-sql-server
-[2] SQL Server OFFSET FETCH https://www.sqlservertutorial.net/sql-server-basics/sql-server-offset-fetch/
-[3] SQL Server ROW_NUMBER() Function Explained By ... https://www.sqlservertutorial.net/sql-server-window-functions/sql-server-row_number-function/
-[4] Pagination with OFFSET / FETCH : A better way https://sqlperformance.com/2015/01/t-sql-queries/pagination-with-offset-fetch
-[5] Pagination in SQL Server 2012 and above - SQLWizard https://sqlwizardblog.wordpress.com/2020/04/07/pagination-in-sql-server-2012-and-above/
-[6] Paging and Versioning Using ROW_NUMBER() https://www.sqlservercentral.com/articles/paging-and-versioning-using-row_number
-[7] Pagination Options in SQL Server - Chad Callihan https://callihandata.com/2022/09/27/pagination-options-in-sql-server/
-[8] Considerations For Paging Queries In SQL Server With Batch Mode ... https://erikdarling.com/considerations-for-paging-queries-in-sql-server-with-batch-mode-dont-use-offset-fetch/
-[9] Using OFFSET for Paging - SQLServerCentral https://www.sqlservercentral.com/articles/using-offset-for-paging
-[10] how to use rownumber to write a paging query in SQL https://stackoverflow.com/questions/17391971/how-to-use-rownumber-to-write-a-paging-query-in-sql
-[11] Offset and limit in SQL server? - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/709574/offset-and-limit-in-sql-server
-[12] SQL Server Paging - ROW_NUMBER and Row Count https://www.vbforums.com/showthread.php?527008-SQL-Server-Paging-ROW_NUMBER-and-Row-Count
-[13] OFFSET-FETCH Clause - SQL - GeeksforGeeks https://www.geeksforgeeks.org/sql/sql-offset-fetch-clause/
-[14] Filter Rows by Row Number for Pagination Queries https://alexanderobregon.substack.com/p/filter-rows-by-row-number-for-pagination
-[15] How does paging work with ROW_NUMBER in SQL Server? https://dba.stackexchange.com/questions/32884/how-does-paging-work-with-row-number-in-sql-server
+1. [What is the best way to paginate results in SQL Server](https://stackoverflow.com/questions/109232/what-is-the-best-way-to-paginate-results-in-sql-server)
+2. [SQL Server OFFSET FETCH](https://www.sqlservertutorial.net/sql-server-basics/sql-server-offset-fetch/)
+3. [SQL Server ROW_NUMBER() Function Explained By ...](https://www.sqlservertutorial.net/sql-server-window-functions/sql-server-row_number-function/)
+4. [Pagination with OFFSET / FETCH : A better way](https://sqlperformance.com/2015/01/t-sql-queries/pagination-with-offset-fetch)
+5. [Pagination in SQL Server 2012 and above - SQLWizard](https://sqlwizardblog.wordpress.com/2020/04/07/pagination-in-sql-server-2012-and-above/)
+6. [Paging and Versioning Using ROW_NUMBER()](https://www.sqlservercentral.com/articles/paging-and-versioning-using-row_number)
+7. [Pagination Options in SQL Server - Chad Callihan](https://callihandata.com/2022/09/27/pagination-options-in-sql-server/)
+8. [Considerations For Paging Queries In SQL Server With Batch Mode ...](https://erikdarling.com/considerations-for-paging-queries-in-sql-server-with-batch-mode-dont-use-offset-fetch/)
+9. [Using OFFSET for Paging - SQLServerCentral](https://www.sqlservercentral.com/articles/using-offset-for-paging)
+10. [how to use rownumber to write a paging query in SQL](https://stackoverflow.com/questions/17391971/how-to-use-rownumber-to-write-a-paging-query-in-sql)
+11. [Offset and limit in SQL server? - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/709574/offset-and-limit-in-sql-server)
+12. [SQL Server Paging - ROW_NUMBER and Row Count](https://www.vbforums.com/showthread.php?527008-SQL-Server-Paging-ROW_NUMBER-and-Row-Count)
+13. [OFFSET-FETCH Clause - SQL - GeeksforGeeks](https://www.geeksforgeeks.org/sql/sql-offset-fetch-clause/)
+14. [Filter Rows by Row Number for Pagination Queries](https://alexanderobregon.substack.com/p/filter-rows-by-row-number-for-pagination)
+15. [How does paging work with ROW_NUMBER in SQL Server?](https://dba.stackexchange.com/questions/32884/how-does-paging-work-with-row-number-in-sql-server)

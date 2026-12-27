@@ -262,12 +262,12 @@ Then inspect affected row count. This avoids a read-then-write race without hold
 
 ## Sources
 
-[1] Transaction Isolation Levels - SQL Server - Microsoft Learn https://learn.microsoft.com/en-us/sql/t-sql/language-elements/transaction-isolation-levels?view=sql-server-ver17
-[2] Which SQL Transaction Isolation Level to be used? - Stack Overflow https://stackoverflow.com/questions/66953361/which-sql-transaction-isolation-level-to-be-used
-[3] SET TRANSACTION ISOLATION LEVEL (Transact-SQL) - SQL Server https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql?view=sql-server-ver17
-[4] Isolation Levels in SQL Server - Brent Ozar Unlimited® https://www.brentozar.com/isolation-levels-sql-server/
-[5] Transaction Isolation Levels in DBMS - GeeksforGeeks https://www.geeksforgeeks.org/dbms/transaction-isolation-levels-dbms/
-[6] Isolation Levels in SQL Server - SQLServerCentral https://www.sqlservercentral.com/articles/isolation-levels-in-sql-server
-[7] Everything you always wanted to know about SQL isolation levels ... https://www.cockroachlabs.com/blog/sql-isolation-levels-explained/
-[8] Azure SQL/SQL Server Transaction Isolation Levels summarized! https://www.reddit.com/r/SQLServer/comments/1hkytvc/azure_sqlsql_server_transaction_isolation_levels/
-[9] MSSQL - Understanding Isolation Level By Example (Serializable) https://www.youtube.com/watch?v=ZtPj09tJjnQ
+1. [Transaction Isolation Levels - SQL Server - Microsoft Learn](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/transaction-isolation-levels?view=sql-server-ver17)
+2. [Which SQL Transaction Isolation Level to be used? - Stack Overflow](https://stackoverflow.com/questions/66953361/which-sql-transaction-isolation-level-to-be-used)
+3. [SET TRANSACTION ISOLATION LEVEL (Transact-SQL) - SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql?view=sql-server-ver17)
+4. [Isolation Levels in SQL Server - Brent Ozar Unlimited®](https://www.brentozar.com/isolation-levels-sql-server/)
+5. [Transaction Isolation Levels in DBMS - GeeksforGeeks](https://www.geeksforgeeks.org/dbms/transaction-isolation-levels-dbms/)
+6. [Isolation Levels in SQL Server - SQLServerCentral](https://www.sqlservercentral.com/articles/isolation-levels-in-sql-server)
+7. [Everything you always wanted to know about SQL isolation levels ...](https://www.cockroachlabs.com/blog/sql-isolation-levels-explained/)
+8. [Azure SQL/SQL Server Transaction Isolation Levels summarized!](https://www.reddit.com/r/SQLServer/comments/1hkytvc/azure_sqlsql_server_transaction_isolation_levels/)
+9. [MSSQL - Understanding Isolation Level By Example (Serializable)](https://www.youtube.com/watch?v=ZtPj09tJjnQ)

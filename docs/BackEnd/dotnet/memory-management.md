@@ -283,15 +283,15 @@ Process memory in Task Manager is not the same as “live C# object memory.” I
 
 ## Sources
 
-[1] Memory management and patterns in ASP.NET Core https://learn.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-10.0
-[2] Automatic Resource Management in .NET 7 Core https://www.codemag.com/Article/2401081/Automatic-Resource-Management-in-.NET-7-Core
-[3] Fundamentals of garbage collection - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals
-[4] Garbage Collection and Performance - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/performance
-[5] Command Query Responsibility Segregation (CQRS) https://www.confluent.io/learn/cqrs/
-[6] How To Allocate Contiguous and Fixed Memory in .NET Core https://stackoverflow.com/questions/58566158/how-to-allocate-contiguous-and-fixed-memory-in-net-core
-[7] Effective .NET Memory Management Strategies for Better ... https://www.linkedin.com/posts/trevoirwilliams_dotnet-csharp-memorymanagement-activity-7442903222324895745-wcKa
-[8] Resources (books) on .NET Core Memory Management https://www.reddit.com/r/dotnet/comments/173pbig/resources_books_on_net_core_memory_management/
-[9] Advanced Memory Management Techniques in C# https://tech-on-diapers.hashnode.dev/advanced-memory-management-techniques-in-c
-[10] 🗑️ Garbage Collection in C#: How .NET Manages Memory for You https://www.linkedin.com/posts/akhila-d-b63a5a1ba_csharp-dotnet-garbagecollection-activity-7369220823754182659-0fwk
-[11] .NET Memory Management https://www.c-sharpcorner.com/UploadFile/26b237/net-memory-management/
-[12] Optimizing memory usage with modern .NET features https://www.reddit.com/r/dotnet/comments/1jvspj2/optimizing_memory_usage_with_modern_net_features/
+1. [Memory management and patterns in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-10.0)
+2. [Automatic Resource Management in .NET 7 Core](https://www.codemag.com/Article/2401081/Automatic-Resource-Management-in-.NET-7-Core)
+3. [Fundamentals of garbage collection - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals)
+4. [Garbage Collection and Performance - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/performance)
+5. [Command Query Responsibility Segregation (CQRS)](https://www.confluent.io/learn/cqrs/)
+6. [How To Allocate Contiguous and Fixed Memory in .NET Core](https://stackoverflow.com/questions/58566158/how-to-allocate-contiguous-and-fixed-memory-in-net-core)
+7. [Effective .NET Memory Management Strategies for Better ...](https://www.linkedin.com/posts/trevoirwilliams_dotnet-csharp-memorymanagement-activity-7442903222324895745-wcKa)
+8. [Resources (books) on .NET Core Memory Management](https://www.reddit.com/r/dotnet/comments/173pbig/resources_books_on_net_core_memory_management/)
+9. [Advanced Memory Management Techniques in C#](https://tech-on-diapers.hashnode.dev/advanced-memory-management-techniques-in-c)
+10. [🗑️ Garbage Collection in C#: How .NET Manages Memory for You](https://www.linkedin.com/posts/akhila-d-b63a5a1ba_csharp-dotnet-garbagecollection-activity-7369220823754182659-0fwk)
+11. [.NET Memory Management](https://www.c-sharpcorner.com/UploadFile/26b237/net-memory-management/)
+12. [Optimizing memory usage with modern .NET features](https://www.reddit.com/r/dotnet/comments/1jvspj2/optimizing_memory_usage_with_modern_net_features/)

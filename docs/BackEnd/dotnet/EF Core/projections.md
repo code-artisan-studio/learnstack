@@ -176,10 +176,10 @@ An `Include` tells EF Core to materialize related **entity instances**. A projec
 
 ## Sources
 
-[1] Efficient Querying - EF Core https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying
-[2] 5 EF Core Query Techniques I Use in Every .NET 10 Project https://thecodeman.net/posts/preoptimized-ef-query-techniques-5-steps-to-success
-[3] EF Core projections vs loading full entities - Aporeon https://aporeon.com/drills/ef-core-projections-vs-loading-full-entities
-[4] EF core best practices : r/csharp https://www.reddit.com/r/csharp/comments/se1i9r/ef_core_best_practices/
-[5] Avoid Include() Hell in EF Core – Use Select Projections ... https://www.linkedin.com/posts/islam-raafat_efcore-dotnetdeveloper-cleancode-activity-7348663635981778944-xl4v
-[6] In Entity Framework is it more efficient / preferred to create ... https://stackoverflow.com/questions/32875683/in-entity-framework-is-it-more-efficient-preferred-to-create-projections-rathe
-[7] Building Read Models with EF Core Projections https://blog.elmah.io/building-read-models-with-ef-core-projections/
+1. [Efficient Querying - EF Core](https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying)
+2. [5 EF Core Query Techniques I Use in Every .NET 10 Project](https://thecodeman.net/posts/preoptimized-ef-query-techniques-5-steps-to-success)
+3. [EF Core projections vs loading full entities - Aporeon](https://aporeon.com/drills/ef-core-projections-vs-loading-full-entities)
+4. [EF core best practices : r/csharp](https://www.reddit.com/r/csharp/comments/se1i9r/ef_core_best_practices/)
+5. [Avoid Include() Hell in EF Core – Use Select Projections ...](https://www.linkedin.com/posts/islam-raafat_efcore-dotnetdeveloper-cleancode-activity-7348663635981778944-xl4v)
+6. [In Entity Framework is it more efficient / preferred to create ...](https://stackoverflow.com/questions/32875683/in-entity-framework-is-it-more-efficient-preferred-to-create-projections-rathe)
+7. [Building Read Models with EF Core Projections](https://blog.elmah.io/building-read-models-with-ef-core-projections/)

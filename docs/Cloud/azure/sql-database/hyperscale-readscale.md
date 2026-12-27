@@ -264,14 +264,14 @@ Staleness acceptable?
 
 ## Sources
 
-[1] Azure SQL Database Hyperscale FAQ - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-frequently-asked-questions-faq?view=azuresql
-[2] Hyperscale distributed functions architecture - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-architecture?view=azuresql
-[3] Read Queries on Replicas - Azure SQL Database ... - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/read-scale-out?view=azuresql
-[4] What is the Hyperscale service tier? - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale?view=azuresql
-[5] vCore purchasing model - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-sql-database-vcore?view=azuresql
-[6] Hyperscale secondary replicas - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-replicas?view=azuresql
-[7] Announcing Azure SQL Database Hyperscale public preview https://azure.microsoft.com/en-us/blog/announcing-azure-sql-database-hyperscale-public-preview/
-[8] How can we scale the read operations on our SQL DB instance? https://learn.microsoft.com/en-us/answers/questions/2260692/how-can-we-scale-the-read-operations-on-our-sql-db
-[9] Database performance and scalability with Azure SQL Database ... https://learn.microsoft.com/en-us/shows/data-exposed/database-performance-and-scalability-with-azure-sql-database-hyperscale-elastic-pools-data-exposed
-[10] Azure SQL Database Hyperscale - LinkedIn https://www.linkedin.com/pulse/azure-sql-database-hyperscale-sachin-jain-pqiof
-[11] Azure SQL DB Hyperscale and the Power of Named Replicas https://www.youtube.com/watch?v=FPU_I0S0Akg
+1. [Azure SQL Database Hyperscale FAQ - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-frequently-asked-questions-faq?view=azuresql)
+2. [Hyperscale distributed functions architecture - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-architecture?view=azuresql)
+3. [Read Queries on Replicas - Azure SQL Database ... - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/read-scale-out?view=azuresql)
+4. [What is the Hyperscale service tier? - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale?view=azuresql)
+5. [vCore purchasing model - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-sql-database-vcore?view=azuresql)
+6. [Hyperscale secondary replicas - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-replicas?view=azuresql)
+7. [Announcing Azure SQL Database Hyperscale public preview](https://azure.microsoft.com/en-us/blog/announcing-azure-sql-database-hyperscale-public-preview/)
+8. [How can we scale the read operations on our SQL DB instance?](https://learn.microsoft.com/en-us/answers/questions/2260692/how-can-we-scale-the-read-operations-on-our-sql-db)
+9. [Database performance and scalability with Azure SQL Database ...](https://learn.microsoft.com/en-us/shows/data-exposed/database-performance-and-scalability-with-azure-sql-database-hyperscale-elastic-pools-data-exposed)
+10. [Azure SQL Database Hyperscale - LinkedIn](https://www.linkedin.com/pulse/azure-sql-database-hyperscale-sachin-jain-pqiof)
+11. [Azure SQL DB Hyperscale and the Power of Named Replicas](https://www.youtube.com/watch?v=FPU_I0S0Akg)

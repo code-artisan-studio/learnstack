@@ -534,10 +534,10 @@ allowing a Transformer to build context-aware representations.”
 
 ## Sources
 
-[1] What Are Large Language Models (LLMs)? https://www.ibm.com/think/topics/large-language-models
-[2] LLM Transformer Model Visually Explained https://poloclub.github.io/transformer-explainer/
-[3] Lexicon - Chief Digital and Artificial Intelligence Office https://www.ai.mil/Lexicon/
-[4] The Statistics of Token Selection: Logits, Temperature, and ... https://machinelearningmastery.com/the-statistics-of-token-selection-logits-temperature-and-top-p-walkthrough/
-[5] About topK, topP and temprature - Google AI Studio https://discuss.ai.google.dev/t/about-topk-topp-and-temprature/33094
-[6] Understanding Temperature, Top-k, and Top-p Sampling in ... https://codefinity.com/blog/Understanding-Temperature,-Top-k,-and-Top-p-Sampling-in-Generative-Models
-[7] Sampling in Text Generation.ipynb https://colab.research.google.com/github/kmkarakaya/ML_tutorials/blob/master/Sampling_in_Text_Generation.ipynb
+1. [What Are Large Language Models (LLMs)?](https://www.ibm.com/think/topics/large-language-models)
+2. [LLM Transformer Model Visually Explained](https://poloclub.github.io/transformer-explainer/)
+3. [Lexicon - Chief Digital and Artificial Intelligence Office](https://www.ai.mil/Lexicon/)
+4. [The Statistics of Token Selection: Logits, Temperature, and ...](https://machinelearningmastery.com/the-statistics-of-token-selection-logits-temperature-and-top-p-walkthrough/)
+5. [About topK, topP and temprature - Google AI Studio](https://discuss.ai.google.dev/t/about-topk-topp-and-temprature/33094)
+6. [Understanding Temperature, Top-k, and Top-p Sampling in ...](https://codefinity.com/blog/Understanding-Temperature,-Top-k,-and-Top-p-Sampling-in-Generative-Models)
+7. [Sampling in Text Generation.ipynb](https://colab.research.google.com/github/kmkarakaya/ML_tutorials/blob/master/Sampling_in_Text_Generation.ipynb)

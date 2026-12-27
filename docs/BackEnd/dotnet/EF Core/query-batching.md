@@ -250,17 +250,17 @@ For long-running imports, consider smaller transactions per chunk rather than on
 
 ## Sources
 
-[1] How I Made My EF Core Query 3.42x Faster With Batching https://milanjovanovic.tech/blog/how-i-made-my-efcore-query-faster-with-batching
-[2] What You Need To Know About EF Core Bulk Updates https://milanjovanovic.tech/blog/what-you-need-to-know-about-ef-core-bulk-updates
-[3] Batching Updates and Inserts: Making EF Core Work Smarter, Not ... https://woodruff.dev/batching-updates-and-inserts-making-ef-core-work-smarter-not-harder/
-[4] Bulk Operations in EF Core 10 - Benchmarking Insert, ... https://codewithmukesh.com/blog/bulk-operations-efcore/
-[5] Best Practices for Batch-Processing Application to Avoid Out-of ... https://www.reddit.com/r/dotnet/comments/1gwgxrd/best_practices_for_batchprocessing_application_to/
-[6] Efficient bulk inserts using ef core 8 without libraries ... https://www.reddit.com/r/dotnet/comments/1lb8urf/efficient_bulk_inserts_using_ef_core_8_without/
-[7] Tools & Extensions - EF Core https://learn.microsoft.com/en-us/ef/core/extensions/
-[8] borisdj/EFCore.BulkExtensions https://github.com/borisdj/efcore.bulkextensions
-[9] Bulk Extensions for EF Core | Bulk Insert, Update, Delete, ... https://entityframework-extensions.net/bulk-extensions
-[10] EF Core Bulk Methods with EF Extensions in Entity ... https://entityframework-plus.net/ef-core-bulk-methods
-[11] Entity Framework batching requests that rely on the results of ... https://stackoverflow.com/questions/70440567/entity-framework-batching-requests-that-rely-on-the-results-of-queries-in-the-ba
-[12] Batch split queries · Issue #10878 · dotnet/efcore - GitHub https://github.com/dotnet/efcore/issues/10878
-[13] Batch Queries / Futures - Wolverine https://wolverinefx.io/guide/durability/efcore/batch-queries.html
-[14] Batching Updates & Inserts in EF Core — Make Your .NET Apps ... https://www.youtube.com/watch?v=AtO88JuXPms
+1. [How I Made My EF Core Query 3.42x Faster With Batching](https://milanjovanovic.tech/blog/how-i-made-my-efcore-query-faster-with-batching)
+2. [What You Need To Know About EF Core Bulk Updates](https://milanjovanovic.tech/blog/what-you-need-to-know-about-ef-core-bulk-updates)
+3. [Batching Updates and Inserts: Making EF Core Work Smarter, Not ...](https://woodruff.dev/batching-updates-and-inserts-making-ef-core-work-smarter-not-harder/)
+4. [Bulk Operations in EF Core 10 - Benchmarking Insert, ...](https://codewithmukesh.com/blog/bulk-operations-efcore/)
+5. [Best Practices for Batch-Processing Application to Avoid Out-of ...](https://www.reddit.com/r/dotnet/comments/1gwgxrd/best_practices_for_batchprocessing_application_to/)
+6. [Efficient bulk inserts using ef core 8 without libraries ...](https://www.reddit.com/r/dotnet/comments/1lb8urf/efficient_bulk_inserts_using_ef_core_8_without/)
+7. [Tools & Extensions - EF Core](https://learn.microsoft.com/en-us/ef/core/extensions/)
+8. [borisdj/EFCore.BulkExtensions](https://github.com/borisdj/efcore.bulkextensions)
+9. [Bulk Extensions for EF Core | Bulk Insert, Update, Delete, ...](https://entityframework-extensions.net/bulk-extensions)
+10. [EF Core Bulk Methods with EF Extensions in Entity ...](https://entityframework-plus.net/ef-core-bulk-methods)
+11. [Entity Framework batching requests that rely on the results of ...](https://stackoverflow.com/questions/70440567/entity-framework-batching-requests-that-rely-on-the-results-of-queries-in-the-ba)
+12. [Batch split queries · Issue #10878 · dotnet/efcore - GitHub](https://github.com/dotnet/efcore/issues/10878)
+13. [Batch Queries / Futures - Wolverine](https://wolverinefx.io/guide/durability/efcore/batch-queries.html)
+14. [Batching Updates & Inserts in EF Core — Make Your .NET Apps ...](https://www.youtube.com/watch?v=AtO88JuXPms)

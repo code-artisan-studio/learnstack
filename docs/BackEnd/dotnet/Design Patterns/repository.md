@@ -212,12 +212,12 @@ For tests, do not assume mocking a repository is automatically better. Integrati
 
 ## Sources
 
-[1] Implementing the Repository and Unit of Work Patterns in an ASP ... https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application
-[2] Repository Pattern in .NET 10 - Do You Really Need It? https://codewithmukesh.com/blog/repository-pattern-do-you-really-need-it/
-[3] ASP.NET Core Web API - Repository Pattern - Code Maze https://code-maze.com/net-core-web-development-part4/
-[4] Repository Pattern In ASP.NET Core - C# Corner https://www.c-sharpcorner.com/article/repository-pattern-in-asp-net-core/
-[5] Repository Design Pattern - GeeksforGeeks https://www.geeksforgeeks.org/system-design/repository-design-pattern/
-[6] Can anyone please explain repository pattern and how to implement ... https://www.reddit.com/r/dotnet/comments/15vm6ro/can_anyone_please_explain_repository_pattern_and/
-[7] Repository Pattern in ASP.NET Core - GitHub https://github.com/iammukeshm/RepositoryPattern.WebApi
-[8] EP 21 : Repository Design Pattern in C# https://mwaseemzakir.substack.com/p/ep-21-repository-design-pattern-in
-[9] Repository pattern in asp net core - YouTube https://www.youtube.com/watch?v=qJmEI2LtXIY
+1. [Implementing the Repository and Unit of Work Patterns in an ASP ...](https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
+2. [Repository Pattern in .NET 10 - Do You Really Need It?](https://codewithmukesh.com/blog/repository-pattern-do-you-really-need-it/)
+3. [ASP.NET Core Web API - Repository Pattern - Code Maze](https://code-maze.com/net-core-web-development-part4/)
+4. [Repository Pattern In ASP.NET Core - C# Corner](https://www.c-sharpcorner.com/article/repository-pattern-in-asp-net-core/)
+5. [Repository Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.org/system-design/repository-design-pattern/)
+6. [Can anyone please explain repository pattern and how to implement ...](https://www.reddit.com/r/dotnet/comments/15vm6ro/can_anyone_please_explain_repository_pattern_and/)
+7. [Repository Pattern in ASP.NET Core - GitHub](https://github.com/iammukeshm/RepositoryPattern.WebApi)
+8. [EP 21 : Repository Design Pattern in C#](https://mwaseemzakir.substack.com/p/ep-21-repository-design-pattern-in)
+9. [Repository pattern in asp net core - YouTube](https://www.youtube.com/watch?v=qJmEI2LtXIY)

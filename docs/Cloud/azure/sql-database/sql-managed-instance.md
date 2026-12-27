@@ -214,13 +214,13 @@ Microsoft positions Managed Instance as a migration-friendly platform for custom
 
 ## Sources
 
-[1] What is Azure SQL Managed Instance? - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql
-[2] Azure SQL Managed Instance https://azure.microsoft.com/en-us/products/azure-sql/managed-instance
-[3] Introducing Azure SQL Database Managed Instance - YouTube https://www.youtube.com/watch?v=W8feSZXm2Ec
-[4] Connectivity Architecture - Azure SQL Managed Instance https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-architecture-overview?view=azuresql
-[5] Overview of Azure SQL Managed Instance resource limits https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/resource-limits?view=azuresql
-[6] Azure SQL Database and Azure SQL Managed Instance https://learn.microsoft.com/en-us/answers/questions/1522000/azure-sql-database-and-azure-sql-managed-instance
-[7] Azure SQL Managed Instance Overview (6 of 61) - Microsoft Learn https://learn.microsoft.com/en-us/shows/azure-sql-for-beginners/azure-sql-managed-instance-overview-6-of-61
-[8] What extra one gets by selecting Azure SQL Managed Instance vis-a ... https://stackoverflow.com/questions/64065118/what-extra-one-gets-by-selecting-azure-sql-managed-instance-vis-a-vis-azure-sql
-[9] Security Overview - Azure SQL Database & Azure SQL Managed ... https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql
-[10] Azure SQL Managed Instance new platform features - Microsoft Learn https://learn.microsoft.com/en-us/shows/data-exposed/azure-sql-managed-instance-new-platform-features-data-exposed-pass-summit
+1. [What is Azure SQL Managed Instance? - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)
+2. [Azure SQL Managed Instance](https://azure.microsoft.com/en-us/products/azure-sql/managed-instance)
+3. [Introducing Azure SQL Database Managed Instance - YouTube](https://www.youtube.com/watch?v=W8feSZXm2Ec)
+4. [Connectivity Architecture - Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-architecture-overview?view=azuresql)
+5. [Overview of Azure SQL Managed Instance resource limits](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/resource-limits?view=azuresql)
+6. [Azure SQL Database and Azure SQL Managed Instance](https://learn.microsoft.com/en-us/answers/questions/1522000/azure-sql-database-and-azure-sql-managed-instance)
+7. [Azure SQL Managed Instance Overview (6 of 61) - Microsoft Learn](https://learn.microsoft.com/en-us/shows/azure-sql-for-beginners/azure-sql-managed-instance-overview-6-of-61)
+8. [What extra one gets by selecting Azure SQL Managed Instance vis-a ...](https://stackoverflow.com/questions/64065118/what-extra-one-gets-by-selecting-azure-sql-managed-instance-vis-a-vis-azure-sql)
+9. [Security Overview - Azure SQL Database & Azure SQL Managed ...](https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql)
+10. [Azure SQL Managed Instance new platform features - Microsoft Learn](https://learn.microsoft.com/en-us/shows/data-exposed/azure-sql-managed-instance-new-platform-features-data-exposed-pass-summit)

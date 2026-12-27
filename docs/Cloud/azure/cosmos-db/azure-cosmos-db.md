@@ -311,18 +311,18 @@ For those workloads, Azure SQL, SQL Server, PostgreSQL, a data warehouse, or a s
 
 ## Sources
 
-[1] Azure Cosmos DB documentation - Microsoft Learn https://learn.microsoft.com/en-us/azure/cosmos-db/
-[2] Unified AI Database - Azure Cosmos DB - Microsoft Learn https://learn.microsoft.com/en-us/azure/cosmos-db/overview
-[3] Common Azure Cosmos DB use cases - Microsoft Learn https://learn.microsoft.com/en-us/azure/cosmos-db/use-cases
-[4] Azure Cosmos DB https://azure.microsoft.com/en-us/products/cosmos-db
-[5] A technical overview of Azure Cosmos DB | Microsoft Azure Blog https://azure.microsoft.com/en-us/blog/a-technical-overview-of-azure-cosmos-db/
-[6] When to Use Cosmos DB | Pulumi Blog https://www.pulumi.com/blog/when-to-use-azure-cosmos-db/
-[7] Azure Cosmos DB Key features and Use-Cases - XenonStack https://www.xenonstack.com/insights/azure-cosmos-db
-[8] Azure Cosmos DB documentation https://docs.azure.cn/en-us/cosmos-db/
-[9] Cosmos DB - Wikipedia https://en.wikipedia.org/wiki/Cosmos_DB
-[10] 7 Key Features of Azure Cosmos DB - AArete https://www.aarete.com/insights/7-key-features-of-azure-cosmos-db/
-[11] Azure Cosmos DB Overview - Saigon Technology https://saigontechnology.com/blog/azure-cosmos-db-overview/
-[12] Introduction to Azure Cosmos DB - GeeksforGeeks https://www.geeksforgeeks.org/devops/introduction-to-azure-cosmos-db/
-[13] What is Azure Cosmos DB? - YouTube https://www.youtube.com/watch?v=hBY2YcaIOQM
-[14] When to Use Cosmos DB? Going deep with Azure's distributed ... https://www.reddit.com/r/programming/comments/1gosqpl/when_to_use_cosmos_db_going_deep_with_azures/
-[15] When to use Cosmos DB? - YouTube https://www.youtube.com/watch?v=XcB1Prpx-OE
+1. [Azure Cosmos DB documentation - Microsoft Learn](https://learn.microsoft.com/en-us/azure/cosmos-db/)
+2. [Unified AI Database - Azure Cosmos DB - Microsoft Learn](https://learn.microsoft.com/en-us/azure/cosmos-db/overview)
+3. [Common Azure Cosmos DB use cases - Microsoft Learn](https://learn.microsoft.com/en-us/azure/cosmos-db/use-cases)
+4. [Azure Cosmos DB](https://azure.microsoft.com/en-us/products/cosmos-db)
+5. [A technical overview of Azure Cosmos DB | Microsoft Azure Blog](https://azure.microsoft.com/en-us/blog/a-technical-overview-of-azure-cosmos-db/)
+6. [When to Use Cosmos DB | Pulumi Blog](https://www.pulumi.com/blog/when-to-use-azure-cosmos-db/)
+7. [Azure Cosmos DB Key features and Use-Cases - XenonStack](https://www.xenonstack.com/insights/azure-cosmos-db)
+8. [Azure Cosmos DB documentation](https://docs.azure.cn/en-us/cosmos-db/)
+9. [Cosmos DB - Wikipedia](https://en.wikipedia.org/wiki/Cosmos_DB)
+10. [7 Key Features of Azure Cosmos DB - AArete](https://www.aarete.com/insights/7-key-features-of-azure-cosmos-db/)
+11. [Azure Cosmos DB Overview - Saigon Technology](https://saigontechnology.com/blog/azure-cosmos-db-overview/)
+12. [Introduction to Azure Cosmos DB - GeeksforGeeks](https://www.geeksforgeeks.org/devops/introduction-to-azure-cosmos-db/)
+13. [What is Azure Cosmos DB? - YouTube](https://www.youtube.com/watch?v=hBY2YcaIOQM)
+14. [When to Use Cosmos DB? Going deep with Azure's distributed ...](https://www.reddit.com/r/programming/comments/1gosqpl/when_to_use_cosmos_db_going_deep_with_azures/)
+15. [When to use Cosmos DB? - YouTube](https://www.youtube.com/watch?v=XcB1Prpx-OE)

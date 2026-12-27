@@ -130,11 +130,11 @@ For example, `dotnet build` uses SDK tooling and the compiler; `dotnet MyApp.dll
 
 ## Sources
 
-[1] Common Language Runtime (CLR) overview - .NET https://learn.microsoft.com/en-us/dotnet/standard/clr
-[2] CoreCLR is the runtime for .NET Core. ... https://github.com/dotnet/coreclr
-[3] Common Language Runtime (CLR) in C# https://www.geeksforgeeks.org/c-sharp/common-language-runtime-clr-in-c-sharp/
-[4] Common Language Runtime https://en.wikipedia.org/wiki/Common_Language_Runtime
-[5] Common Language Runtime (CLR) in .NET Explained https://www.avidclan.com/blog/common-language-runtime-clr-dotnet/
-[6] CLR vs Core CLR https://stackoverflow.com/questions/48908739/clr-vs-core-clr
-[7] I need help with understanding clr. : r/dotnet https://www.reddit.com/r/dotnet/comments/pd1fei/i_need_help_with_understanding_clr/
-[8] Understanding the .NET CLR: What Every C# Developer ... https://dev.to/elcatbot/understanding-the-net-clr-what-every-c-developer-should-know-1me8
+1. [Common Language Runtime (CLR) overview - .NET](https://learn.microsoft.com/en-us/dotnet/standard/clr)
+2. [CoreCLR is the runtime for .NET Core. ...](https://github.com/dotnet/coreclr)
+3. [Common Language Runtime (CLR) in C#](https://www.geeksforgeeks.org/c-sharp/common-language-runtime-clr-in-c-sharp/)
+4. [Common Language Runtime](https://en.wikipedia.org/wiki/Common_Language_Runtime)
+5. [Common Language Runtime (CLR) in .NET Explained](https://www.avidclan.com/blog/common-language-runtime-clr-dotnet/)
+6. [CLR vs Core CLR](https://stackoverflow.com/questions/48908739/clr-vs-core-clr)
+7. [I need help with understanding clr. : r/dotnet](https://www.reddit.com/r/dotnet/comments/pd1fei/i_need_help_with_understanding_clr/)
+8. [Understanding the .NET CLR: What Every C# Developer ...](https://dev.to/elcatbot/understanding-the-net-clr-what-every-c-developer-should-know-1me8)

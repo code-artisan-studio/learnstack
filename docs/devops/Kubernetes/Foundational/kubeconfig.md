@@ -131,18 +131,18 @@ Would a short example showing **two clusters and two namespaces, and how you swi
 
 ## Sources
 
-[1] Organizing Cluster Access Using kubeconfig Files https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/
-[2] Complete Guide to Kubeconfig and Kubernetes Contexts https://dev.to/goenning/complete-guide-to-kubeconfig-and-kubernetes-contexts-5h1l
-[3] Authenticate across clusters kubeconfig - Unofficial Kubernetes https://unofficial-kubernetes.readthedocs.io/en/latest/concepts/cluster-administration/authenticate-across-clusters-kubeconfig/
-[4] kubeconfig File Explained: Master Kubernetes Cluster ... https://www.youtube.com/watch?v=JjuZbUPKspM
-[5] Kubectl how to work with different clusters (contexts) at the same time https://stackoverflow.com/questions/72881413/kubectl-how-to-work-with-different-clusters-contexts-at-the-same-time
-[6] Access multiple K8S clusters from a single location https://www.reddit.com/r/kubernetes/comments/1c7t8ra/access_multiple_k8s_clusters_from_a_single/
-[7] How do I manage multiple kubeconfig files in my ~/.kube/ ... https://www.reddit.com/r/kubernetes/comments/1dovs69/how_do_i_manage_multiple_kubeconfig_files_in_my/
-[8] Multi-tenancy https://kubernetes.io/docs/concepts/security/multi-tenancy/
-[9] Kubernetes Namespace Isolation https://www.securview.com/ai-security-essentials/kubernetes-namespace-isolation
-[10] The Importance of Kubernetes Namespace Separation https://kubeops.net/blog/the-importance-of-kubernetes-namespace-separation
-[11] Advanced Kubernetes Namespaces: Isolation Strategies https://rafay.co/ai-and-cloud-native-blog/mastering-kubernetes-namespaces-advanced-isolation-resource-management-and-multi-tenancy-strategies
-[12] Beyond Namespaces: Real Isolation for Kubernetes Security https://edera.dev/stories/beyond-namespaces-real-isolation-for-kubernetes-security
-[13] Kubernetes Namespaces Offer No Isolation, and How You ... https://www.youtube.com/watch?v=lKYmVCArxoI
-[14] Kubernetes namespaces isolation - what it is, what it isn't, life, https://www.synacktiv.com/en/publications/kubernetes-namespaces-isolation-what-it-is-what-it-isnt-life-universe-and-everything
-[15] Use multiple contexts with same user-name in kubectl config https://stackoverflow.com/questions/60655653/use-multiple-contexts-with-same-user-name-in-kubectl-config
+1. [Organizing Cluster Access Using kubeconfig Files](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/)
+2. [Complete Guide to Kubeconfig and Kubernetes Contexts](https://dev.to/goenning/complete-guide-to-kubeconfig-and-kubernetes-contexts-5h1l)
+3. [Authenticate across clusters kubeconfig - Unofficial Kubernetes](https://unofficial-kubernetes.readthedocs.io/en/latest/concepts/cluster-administration/authenticate-across-clusters-kubeconfig/)
+4. [kubeconfig File Explained: Master Kubernetes Cluster ...](https://www.youtube.com/watch?v=JjuZbUPKspM)
+5. [Kubectl how to work with different clusters (contexts) at the same time](https://stackoverflow.com/questions/72881413/kubectl-how-to-work-with-different-clusters-contexts-at-the-same-time)
+6. [Access multiple K8S clusters from a single location](https://www.reddit.com/r/kubernetes/comments/1c7t8ra/access_multiple_k8s_clusters_from_a_single/)
+7. [How do I manage multiple kubeconfig files in my ~/.kube/ ...](https://www.reddit.com/r/kubernetes/comments/1dovs69/how_do_i_manage_multiple_kubeconfig_files_in_my/)
+8. [Multi-tenancy](https://kubernetes.io/docs/concepts/security/multi-tenancy/)
+9. [Kubernetes Namespace Isolation](https://www.securview.com/ai-security-essentials/kubernetes-namespace-isolation)
+10. [The Importance of Kubernetes Namespace Separation](https://kubeops.net/blog/the-importance-of-kubernetes-namespace-separation)
+11. [Advanced Kubernetes Namespaces: Isolation Strategies](https://rafay.co/ai-and-cloud-native-blog/mastering-kubernetes-namespaces-advanced-isolation-resource-management-and-multi-tenancy-strategies)
+12. [Beyond Namespaces: Real Isolation for Kubernetes Security](https://edera.dev/stories/beyond-namespaces-real-isolation-for-kubernetes-security)
+13. [Kubernetes Namespaces Offer No Isolation, and How You ...](https://www.youtube.com/watch?v=lKYmVCArxoI)
+14. [Kubernetes namespaces isolation - what it is, what it isn't, life,](https://www.synacktiv.com/en/publications/kubernetes-namespaces-isolation-what-it-is-what-it-isnt-life-universe-and-everything)
+15. [Use multiple contexts with same user-name in kubectl config](https://stackoverflow.com/questions/60655653/use-multiple-contexts-with-same-user-name-in-kubectl-config)

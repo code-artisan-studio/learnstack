@@ -260,10 +260,10 @@ This uses one atomic SQL `UPDATE` with a predicate. It avoids a read-then-write 
 
 ## Sources
 
-[1] Handling Concurrency Conflicts - EF Core https://learn.microsoft.com/en-us/ef/core/saving/concurrency
-[2] Tutorial: Handle concurrency - ASP.NET MVC with EF Core https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/concurrency?view=aspnetcore-10.0
-[3] Solving Race Conditions With EF Core Optimistic Locking https://milanjovanovic.tech/blog/solving-race-conditions-with-ef-core-optimistic-locking
-[4] Optimistic vs. Pessimistic Concurrency in EF Core (with ... https://dev.to/stevsharp/optimistic-vs-pessimistic-concurrency-in-ef-core-with-table-hints-37jk
-[5] Optimistic vs. Pessimistic Concurrency In .NET: Complete ... https://mehdihadeli.com/blog/optimistic-vs-pessimistic-concurrency
-[6] Managing Concurrency in EF Core: Optimistic vs Pessimistic ... https://noumanbaloch.substack.com/p/managing-concurrency-in-ef-core-optimistic
-[7] entity framework 6 and pessimistic concurrency https://stackoverflow.com/questions/43912368/entity-framework-6-and-pessimistic-concurrency
+1. [Handling Concurrency Conflicts - EF Core](https://learn.microsoft.com/en-us/ef/core/saving/concurrency)
+2. [Tutorial: Handle concurrency - ASP.NET MVC with EF Core](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/concurrency?view=aspnetcore-10.0)
+3. [Solving Race Conditions With EF Core Optimistic Locking](https://milanjovanovic.tech/blog/solving-race-conditions-with-ef-core-optimistic-locking)
+4. [Optimistic vs. Pessimistic Concurrency in EF Core (with ...](https://dev.to/stevsharp/optimistic-vs-pessimistic-concurrency-in-ef-core-with-table-hints-37jk)
+5. [Optimistic vs. Pessimistic Concurrency In .NET: Complete ...](https://mehdihadeli.com/blog/optimistic-vs-pessimistic-concurrency)
+6. [Managing Concurrency in EF Core: Optimistic vs Pessimistic ...](https://noumanbaloch.substack.com/p/managing-concurrency-in-ef-core-optimistic)
+7. [entity framework 6 and pessimistic concurrency](https://stackoverflow.com/questions/43912368/entity-framework-6-and-pessimistic-concurrency)

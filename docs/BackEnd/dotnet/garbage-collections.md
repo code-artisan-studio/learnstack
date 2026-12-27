@@ -180,20 +180,20 @@ A finalizer is a runtime fallback for a type that directly owns unmanaged resour
 
 ## Sources
 
-[1] Fundamentals of garbage collection - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals
-[2] Understanding Garbage Collection (Computer Science) https://aerospike.com/blog/understanding-garbage-collection/
-[3] Garbage Collection Internals in .NET: How Memory ... https://www.c-sharpcorner.com/article/garbage-collection-internals-in-net-how-memory-management-really-works/
-[4] Large object heap (LOH) on Windows - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap
-[5] Understanding .NET Garbage Collection https://www.telerik.com/blogs/understanding-net-garbage-collection
-[6] Garbage collector config settings - .NET - Microsoft Learn https://learn.microsoft.com/en-us/dotnet/core/runtime-config/garbage-collector
-[7] Garbage Collection and Performance - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/performance
-[8] GCSettings.LargeObjectHeapCompactionMode Property https://learn.microsoft.com/en-us/dotnet/api/system.runtime.gcsettings.largeobjectheapcompactionmode?view=net-10.0
-[9] Background garbage collection - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/background-gc
-[10] Workstation vs. server garbage collection (GC) - .NET | Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/workstation-server-gc
-[11] Memory management and patterns in ASP.NET Core | Microsoft Learn https://learn.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-10.0
-[12] Is a garbage collector (.net/java) an issue for real-time ... https://stackoverflow.com/questions/3559878/is-a-garbage-collector-net-java-an-issue-for-real-time-systems
-[13] The Nerdy Magic of .NET Garbage Collection (That You ... https://vslive.com/blogs/news-and-tips/2025/12/the-nerdy-magic-of-net-garbage-collection-that-you-probably-dont-know.aspx
-[14] What is garbage collection in .NET core? https://www.c-metric.com/blog/net-core-garbage-collection/
-[15] Garbage Collection in .NET Explained Generations & ... https://www.youtube.com/watch?v=x8olNsMWT4w
-[16] NET garbage collection - Microsoft Learn https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/
-[17] CLR Inside Out: Large Object Heap Uncovered | Microsoft Learn https://learn.microsoft.com/en-us/archive/msdn-magazine/2008/june/clr-inside-out-large-object-heap-uncovered
+1. [Fundamentals of garbage collection - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals)
+2. [Understanding Garbage Collection (Computer Science)](https://aerospike.com/blog/understanding-garbage-collection/)
+3. [Garbage Collection Internals in .NET: How Memory ...](https://www.c-sharpcorner.com/article/garbage-collection-internals-in-net-how-memory-management-really-works/)
+4. [Large object heap (LOH) on Windows - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap)
+5. [Understanding .NET Garbage Collection](https://www.telerik.com/blogs/understanding-net-garbage-collection)
+6. [Garbage collector config settings - .NET - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/core/runtime-config/garbage-collector)
+7. [Garbage Collection and Performance - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/performance)
+8. [GCSettings.LargeObjectHeapCompactionMode Property](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.gcsettings.largeobjectheapcompactionmode?view=net-10.0)
+9. [Background garbage collection - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/background-gc)
+10. [Workstation vs. server garbage collection (GC) - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/workstation-server-gc)
+11. [Memory management and patterns in ASP.NET Core | Microsoft Learn](https://learn.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-10.0)
+12. [Is a garbage collector (.net/java) an issue for real-time ...](https://stackoverflow.com/questions/3559878/is-a-garbage-collector-net-java-an-issue-for-real-time-systems)
+13. [The Nerdy Magic of .NET Garbage Collection (That You ...](https://vslive.com/blogs/news-and-tips/2025/12/the-nerdy-magic-of-net-garbage-collection-that-you-probably-dont-know.aspx)
+14. [What is garbage collection in .NET core?](https://www.c-metric.com/blog/net-core-garbage-collection/)
+15. [Garbage Collection in .NET Explained Generations & ...](https://www.youtube.com/watch?v=x8olNsMWT4w)
+16. [NET garbage collection - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/)
+17. [CLR Inside Out: Large Object Heap Uncovered | Microsoft Learn](https://learn.microsoft.com/en-us/archive/msdn-magazine/2008/june/clr-inside-out-large-object-heap-uncovered)

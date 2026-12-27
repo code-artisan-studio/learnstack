@@ -303,18 +303,18 @@ The application role can execute the approved procedure without necessarily havi
 
 ## Sources
 
-[1] Function vs. Stored Procedure in SQL Server https://stackoverflow.com/questions/1179758/function-vs-stored-procedure-in-sql-server
-[2] Functions vs stored procedures in SQL Server - SQLShack https://www.sqlshack.com/functions-vs-stored-procedures-sql-server/
-[3] Function vs Procedure https://www.geeksforgeeks.org/computer-science-fundamentals/difference-between-function-and-procedure/
-[4] Difference Between Stored Procedure And Function In SQL Server https://www.c-sharpcorner.com/UploadFile/996353/difference-between-stored-procedure-and-user-defined-functio/
-[5] Difference between Stored Procedure and Function in SQL ... https://www.scholarhat.com/tutorial/sqlserver/difference-between-stored-procedure-and-function-in-sql-server
-[6] Functions vs. Stored Procedures to return result sets https://www.sqlservercentral.com/blogs/sql-server-functions-vs-stored-procedures-to-return-result-sets
-[7] Difference between scalar, table-valued, and aggregate functions in ... https://stackoverflow.com/questions/34754663/difference-between-scalar-table-valued-and-aggregate-functions-in-sql-server
-[8] Please define Table Value Function EXPLAIN LIKE IM 5. - Reddit https://www.reddit.com/r/SQL/comments/157m3fb/please_define_table_value_function_explain_like/
-[9] Joins vs Functions and Performance - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/2338077/joins-vs-functions-and-performance
-[10] sql server - When is it appropriate to use a scalar valued function? https://dba.stackexchange.com/questions/150658/when-is-it-appropriate-to-use-a-scalar-valued-function
-[11] Scalar vs Table-Valued Functions in T-SQL - LinkedIn https://www.linkedin.com/advice/0/what-differences-between-scalar-table-valued
-[12] Stored Procedures and Functions. : r/SQLServer https://www.reddit.com/r/SQLServer/comments/1j4zixa/stored_procedures_and_functions/
-[13] Stored Procedures vs Function - The Real use case | How to decide https://www.youtube.com/watch?v=AaRgQ6zuLHQ
-[14] Table Valued functions Vs Scalar Valued Functions https://www.sqlservercentral.com/forums/topic/table-valued-functions-vs-scalar-valued-functions
-[15] sql server - When to Use Functions over Stored Procedures https://dba.stackexchange.com/questions/231185/when-to-use-functions-over-stored-procedures
+1. [Function vs. Stored Procedure in SQL Server](https://stackoverflow.com/questions/1179758/function-vs-stored-procedure-in-sql-server)
+2. [Functions vs stored procedures in SQL Server - SQLShack](https://www.sqlshack.com/functions-vs-stored-procedures-sql-server/)
+3. [Function vs Procedure](https://www.geeksforgeeks.org/computer-science-fundamentals/difference-between-function-and-procedure/)
+4. [Difference Between Stored Procedure And Function In SQL Server](https://www.c-sharpcorner.com/UploadFile/996353/difference-between-stored-procedure-and-user-defined-functio/)
+5. [Difference between Stored Procedure and Function in SQL ...](https://www.scholarhat.com/tutorial/sqlserver/difference-between-stored-procedure-and-function-in-sql-server)
+6. [Functions vs. Stored Procedures to return result sets](https://www.sqlservercentral.com/blogs/sql-server-functions-vs-stored-procedures-to-return-result-sets)
+7. [Difference between scalar, table-valued, and aggregate functions in ...](https://stackoverflow.com/questions/34754663/difference-between-scalar-table-valued-and-aggregate-functions-in-sql-server)
+8. [Please define Table Value Function EXPLAIN LIKE IM 5. - Reddit](https://www.reddit.com/r/SQL/comments/157m3fb/please_define_table_value_function_explain_like/)
+9. [Joins vs Functions and Performance - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2338077/joins-vs-functions-and-performance)
+10. [sql server - When is it appropriate to use a scalar valued function?](https://dba.stackexchange.com/questions/150658/when-is-it-appropriate-to-use-a-scalar-valued-function)
+11. [Scalar vs Table-Valued Functions in T-SQL - LinkedIn](https://www.linkedin.com/advice/0/what-differences-between-scalar-table-valued)
+12. [Stored Procedures and Functions. : r/SQLServer](https://www.reddit.com/r/SQLServer/comments/1j4zixa/stored_procedures_and_functions/)
+13. [Stored Procedures vs Function - The Real use case | How to decide](https://www.youtube.com/watch?v=AaRgQ6zuLHQ)
+14. [Table Valued functions Vs Scalar Valued Functions](https://www.sqlservercentral.com/forums/topic/table-valued-functions-vs-scalar-valued-functions)
+15. [sql server - When to Use Functions over Stored Procedures](https://dba.stackexchange.com/questions/231185/when-to-use-functions-over-stored-procedures)

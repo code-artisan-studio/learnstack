@@ -172,17 +172,17 @@ Do you want next a **small, realistic kubectl walkthrough** (e.g., deploy nginx,
 
 ## Sources
 
-[1] The Ultimate Kubernetes Cheat Sheet: Essential kubectl ... https://www.splunk.com/en_us/blog/learn/kubernetes-commands-cheat-sheet.html
-[2] kubectl: Essential Commands for Beginners https://institute.sfeir.com/en/kubernetes-training/kubectl-commands-essential-beginners/
-[3] The Complete kubectl Cheat Sheet https://controlplane.com/blog/post/the-complete-kubectl-cheat-sheet
-[4] Kubernetes - Kubectl Commands https://www.geeksforgeeks.org/devops/kubernetes-kubectl-commands/
-[5] Command line tool (kubectl) https://kubernetes.io/docs/reference/kubectl/
-[6] Kubectl Cheat Sheet – 16 Kubernetes Commands & Objects https://spacelift.io/blog/kubernetes-cheat-sheet
-[7] kubectl Basic Commands: Master Your First Kubernetes ... https://www.youtube.com/watch?v=h3OTkmuKS3o
-[8] 4 Kubernetes Kubectl Commands for Every Beginner https://www.youtube.com/watch?v=15AxRXTJyaI
-[9] kubectl.md - bitrise-io/cheat-sheets https://github.com/bitrise-io/cheat-sheets/blob/master/kubectl.md
-[10] The Only Kubectl Cheat Sheet You'll Ever Need https://trilio.io/kubernetes-best-practices/kubectl-cheat-sheet/
-[11] Kubernetes Cheat Sheet https://www.mirantis.com/blog/kubernetes-cheat-sheet/
-[12] kubectl Quick Reference https://kubernetes.io/docs/reference/kubectl/quick-reference/
-[13] I created this printable PDF cheat sheet with kubectl ... https://www.reddit.com/r/kubernetes/comments/15gaows/i_created_this_printable_pdf_cheat_sheet_with/
-[14] Chapter 9: Kubectl Cheat Sheet - Kubernetes Guides https://www.apptio.com/topics/kubernetes/devops-tools/kubectl-cheat-sheet/
+1. [The Ultimate Kubernetes Cheat Sheet: Essential kubectl ...](https://www.splunk.com/en_us/blog/learn/kubernetes-commands-cheat-sheet.html)
+2. [kubectl: Essential Commands for Beginners](https://institute.sfeir.com/en/kubernetes-training/kubectl-commands-essential-beginners/)
+3. [The Complete kubectl Cheat Sheet](https://controlplane.com/blog/post/the-complete-kubectl-cheat-sheet)
+4. [Kubernetes - Kubectl Commands](https://www.geeksforgeeks.org/devops/kubernetes-kubectl-commands/)
+5. [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+6. [Kubectl Cheat Sheet – 16 Kubernetes Commands & Objects](https://spacelift.io/blog/kubernetes-cheat-sheet)
+7. [kubectl Basic Commands: Master Your First Kubernetes ...](https://www.youtube.com/watch?v=h3OTkmuKS3o)
+8. [4 Kubernetes Kubectl Commands for Every Beginner](https://www.youtube.com/watch?v=15AxRXTJyaI)
+9. [kubectl.md - bitrise-io/cheat-sheets](https://github.com/bitrise-io/cheat-sheets/blob/master/kubectl.md)
+10. [The Only Kubectl Cheat Sheet You'll Ever Need](https://trilio.io/kubernetes-best-practices/kubectl-cheat-sheet/)
+11. [Kubernetes Cheat Sheet](https://www.mirantis.com/blog/kubernetes-cheat-sheet/)
+12. [kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
+13. [I created this printable PDF cheat sheet with kubectl ...](https://www.reddit.com/r/kubernetes/comments/15gaows/i_created_this_printable_pdf_cheat_sheet_with/)
+14. [Chapter 9: Kubectl Cheat Sheet - Kubernetes Guides](https://www.apptio.com/topics/kubernetes/devops-tools/kubectl-cheat-sheet/)

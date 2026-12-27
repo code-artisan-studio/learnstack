@@ -180,18 +180,18 @@ Explicit loading is useful when you have already loaded one tracked entity, and 
 
 ## Sources
 
-[1] Loading Related Data - EF Core - Microsoft Learn https://learn.microsoft.com/en-us/ef/core/querying/related-data/
-[2] Eager, Lazy and Explicit Loading with Entity Framework Core https://blog.jetbrains.com/dotnet/2023/09/21/eager-lazy-and-explicit-loading-with-entity-framework-core/
-[3] Eager Loading vs Lazy Loading: Performance Trade-Offs https://dotnetz2h.com/chapter_12_advanced_data_access_and_database_engineering/series_01_ef_core_performance_and_optimization/eager_lazy_loading
-[4] Lazy vs Eager Loading — What's Silently Killing Performance? https://learnixo.io/blog/dotnet-efcore-loading-strategies
-[5] EF Core Loading Strategies: N+1 to Performance | .NET From ... https://dotnetz2h.com/chapter_12_advanced_data_access_and_database_engineering/series_02_advanced_ef_core_modeling/loading_strategies_ef_core
-[6] Eager , Lazy and explicit loading in EF6 - Stack Overflow https://stackoverflow.com/questions/34627865/eager-lazy-and-explicit-loading-in-ef6
-[7] How to Choose the Right Loading Strategy in EF Core? - C# Corner https://www.c-sharpcorner.com/article/how-to-choose-the-right-loading-strategy-in-ef-core/
-[8] Eager vs. Lazy vs. Explicit Loading in Entity Framework Core ... https://www.linkedin.com/pulse/eager-vs-lazy-explicit-loading-entity-framework-core-right-elgammal-vvhwe
-[9] EF Core: When to use explicit loading over eager loading? - Reddit https://www.reddit.com/r/dotnet/comments/axdb2h/ef_core_when_to_use_explicit_loading_over_eager/
-[10] How to Choose the Right Loading Strategy in EF Core? https://blog.stackademic.com/how-to-choose-the-right-loading-strategy-in-ef-core-6896d477ca9b
-[11] Eager, Explicit & Lazy Loading in EF Core - YouTube https://www.youtube.com/watch?v=LSL3Bgf_nno&vl=en
-[12] Understanding Lazy Loading, Eager Loading, and Explicit Loading ... https://corree.hashnode.dev/understanding-lazy-loading-eager-loading-and-explicit-loading-in-entity-framework-core
-[13] EF Core Loading Strategies: Enterprise Decision Guide https://codingdroplets.com/ef-core-loading-strategies-aspnet-core-enterprise-decision-guide
-[14] Eager Loading, Lazy Loading And Explicit Loading In Entity ... https://www.c-sharpcorner.com/article/eager-loading-lazy-loading-and-explicit-loading-in-entity-framework/
-[15] EF Core - Lazy Loading, Eager Loading, and Explicit Loading https://www.youtube.com/shorts/UAWKFv4IxgQ
+1. [Loading Related Data - EF Core - Microsoft Learn](https://learn.microsoft.com/en-us/ef/core/querying/related-data/)
+2. [Eager, Lazy and Explicit Loading with Entity Framework Core](https://blog.jetbrains.com/dotnet/2023/09/21/eager-lazy-and-explicit-loading-with-entity-framework-core/)
+3. [Eager Loading vs Lazy Loading: Performance Trade-Offs](https://dotnetz2h.com/chapter_12_advanced_data_access_and_database_engineering/series_01_ef_core_performance_and_optimization/eager_lazy_loading)
+4. [Lazy vs Eager Loading — What's Silently Killing Performance?](https://learnixo.io/blog/dotnet-efcore-loading-strategies)
+5. [EF Core Loading Strategies: N+1 to Performance | .NET From ...](https://dotnetz2h.com/chapter_12_advanced_data_access_and_database_engineering/series_02_advanced_ef_core_modeling/loading_strategies_ef_core)
+6. [Eager , Lazy and explicit loading in EF6 - Stack Overflow](https://stackoverflow.com/questions/34627865/eager-lazy-and-explicit-loading-in-ef6)
+7. [How to Choose the Right Loading Strategy in EF Core? - C# Corner](https://www.c-sharpcorner.com/article/how-to-choose-the-right-loading-strategy-in-ef-core/)
+8. [Eager vs. Lazy vs. Explicit Loading in Entity Framework Core ...](https://www.linkedin.com/pulse/eager-vs-lazy-explicit-loading-entity-framework-core-right-elgammal-vvhwe)
+9. [EF Core: When to use explicit loading over eager loading? - Reddit](https://www.reddit.com/r/dotnet/comments/axdb2h/ef_core_when_to_use_explicit_loading_over_eager/)
+10. [How to Choose the Right Loading Strategy in EF Core?](https://blog.stackademic.com/how-to-choose-the-right-loading-strategy-in-ef-core-6896d477ca9b)
+11. [Eager, Explicit & Lazy Loading in EF Core - YouTube](https://www.youtube.com/watch?v=LSL3Bgf_nno&vl=en)
+12. [Understanding Lazy Loading, Eager Loading, and Explicit Loading ...](https://corree.hashnode.dev/understanding-lazy-loading-eager-loading-and-explicit-loading-in-entity-framework-core)
+13. [EF Core Loading Strategies: Enterprise Decision Guide](https://codingdroplets.com/ef-core-loading-strategies-aspnet-core-enterprise-decision-guide)
+14. [Eager Loading, Lazy Loading And Explicit Loading In Entity ...](https://www.c-sharpcorner.com/article/eager-loading-lazy-loading-and-explicit-loading-in-entity-framework/)
+15. [EF Core - Lazy Loading, Eager Loading, and Explicit Loading](https://www.youtube.com/shorts/UAWKFv4IxgQ)

@@ -223,18 +223,18 @@ Disks and other attached resources can still incur charges after deallocation.
 
 ## Sources
 
-[1] Overview of virtual machines in Azure https://learn.microsoft.com/en-us/azure/virtual-machines/overview
-[2] Azure Virtual Machines https://azure.microsoft.com/en-us/products/virtual-machines
-[3] Sizes for virtual machines in Azure https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview
-[4] Best practices for high availability with Azure VMs and ... https://learn.microsoft.com/en-us/azure/virtual-machines/disks-high-availability
-[5] Azure availability zones – High Availability at Scale https://azure.microsoft.com/en-us/explore/global-infrastructure/availability-zones
-[6] Availability sets overview - Azure Virtual Machines https://docs.azure.cn/en-us/virtual-machines/availability-set-overview
-[7] Create a Windows virtual machine in the Azure portal https://learn.microsoft.com/en-us/azure/virtual-machines/windows/quick-create-portal
-[8] Learn Live @ Ignite - Create a Windows virtual machine in Azure https://learn.microsoft.com/en-us/shows/learn-live/learn-live--ignite-create-a-windows-virtual-machine-in-azure
-[9] Introduction to Azure virtual machines - Training https://learn.microsoft.com/en-us/training/modules/intro-to-azure-virtual-machines/
-[10] High Availability in Azure VM - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/1444880/high-availability-in-azure-vm
-[11] Azure VMs high-availability setup for data disk or storage https://stackoverflow.com/questions/18011609/azure-vms-high-availability-setup-for-data-disk-or-storage
-[12] Virtual machines in Azure https://learn.microsoft.com/en-us/azure/virtual-machines/
-[13] Managing network access for managed disks - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/2028479/managing-network-access-for-managed-disks
-[14] High Availability Options for SQL Server on Azure VMs https://us.sios.com/blog/high-availability-sql-server-on-azure/
-[15] Introduction to Microsoft Azure Virtual Machines https://www.linkedin.com/pulse/introduction-microsoft-azure-virtual-machines-bran-livinston--innbc
+1. [Overview of virtual machines in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
+2. [Azure Virtual Machines](https://azure.microsoft.com/en-us/products/virtual-machines)
+3. [Sizes for virtual machines in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview)
+4. [Best practices for high availability with Azure VMs and ...](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-high-availability)
+5. [Azure availability zones – High Availability at Scale](https://azure.microsoft.com/en-us/explore/global-infrastructure/availability-zones)
+6. [Availability sets overview - Azure Virtual Machines](https://docs.azure.cn/en-us/virtual-machines/availability-set-overview)
+7. [Create a Windows virtual machine in the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/quick-create-portal)
+8. [Learn Live @ Ignite - Create a Windows virtual machine in Azure](https://learn.microsoft.com/en-us/shows/learn-live/learn-live--ignite-create-a-windows-virtual-machine-in-azure)
+9. [Introduction to Azure virtual machines - Training](https://learn.microsoft.com/en-us/training/modules/intro-to-azure-virtual-machines/)
+10. [High Availability in Azure VM - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/1444880/high-availability-in-azure-vm)
+11. [Azure VMs high-availability setup for data disk or storage](https://stackoverflow.com/questions/18011609/azure-vms-high-availability-setup-for-data-disk-or-storage)
+12. [Virtual machines in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/)
+13. [Managing network access for managed disks - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2028479/managing-network-access-for-managed-disks)
+14. [High Availability Options for SQL Server on Azure VMs](https://us.sios.com/blog/high-availability-sql-server-on-azure/)
+15. [Introduction to Microsoft Azure Virtual Machines](https://www.linkedin.com/pulse/introduction-microsoft-azure-virtual-machines-bran-livinston--innbc)

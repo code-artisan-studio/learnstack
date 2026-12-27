@@ -177,11 +177,11 @@ Likewise, Database-First does not mean EF Core is only read-only; you can query 
 
 ## Sources
 
-[1] Code First Approach vs. Database First in Entity Framework - Built In https://builtin.com/articles/code-first-vs-database-first-approach
-[2] Code First vs Database First in Entity Framework: Real-World Example https://www.linkedin.com/posts/utkranti-patil_code-first-vs-database-first-in-entity-activity-7373612164114386944-EZDg
-[3] Code First to an Existing Database - EF6 - Microsoft Learn https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/workflows/existing-database
-[4] Entity Framework Code First v/s Database First Approach - C# Corner https://www.c-sharpcorner.com/blogs/entity-framework-code-first-vs-database-first-approach
-[5] Code-first vs Model/Database-first - entity framework - Stack Overflow https://stackoverflow.com/questions/5446316/code-first-vs-model-database-first
-[6] Code First vs. Database First in Entity Framework Core - YouTube https://www.youtube.com/watch?v=M2ab1UjLJOs
-[7] What approach do you use for creating database? Code first or DB ... https://www.reddit.com/r/dotnet/comments/1oevheq/what_approach_do_you_use_for_creating_database/
-[8] Code First vs. DB First in Entity Framework — A Beginner's Story https://blog.stackademic.com/code-first-vs-db-first-in-entity-framework-a-beginners-story-70a5cc09cb82
+1. [Code First Approach vs. Database First in Entity Framework - Built In](https://builtin.com/articles/code-first-vs-database-first-approach)
+2. [Code First vs Database First in Entity Framework: Real-World Example](https://www.linkedin.com/posts/utkranti-patil_code-first-vs-database-first-in-entity-activity-7373612164114386944-EZDg)
+3. [Code First to an Existing Database - EF6 - Microsoft Learn](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/workflows/existing-database)
+4. [Entity Framework Code First v/s Database First Approach - C# Corner](https://www.c-sharpcorner.com/blogs/entity-framework-code-first-vs-database-first-approach)
+5. [Code-first vs Model/Database-first - entity framework - Stack Overflow](https://stackoverflow.com/questions/5446316/code-first-vs-model-database-first)
+6. [Code First vs. Database First in Entity Framework Core - YouTube](https://www.youtube.com/watch?v=M2ab1UjLJOs)
+7. [What approach do you use for creating database? Code first or DB ...](https://www.reddit.com/r/dotnet/comments/1oevheq/what_approach_do_you_use_for_creating_database/)
+8. [Code First vs. DB First in Entity Framework — A Beginner's Story](https://blog.stackademic.com/code-first-vs-db-first-in-entity-framework-a-beginners-story-70a5cc09cb82)

@@ -490,11 +490,11 @@ For high-impact uses, evaluate with representative test cases, red-team scenario
 
 ## Sources
 
-[1] Overfitting | Machine Learning - Google for Developers https://developers.google.com/machine-learning/crash-course/overfitting/overfitting
-[2] Dividing the original dataset | Machine Learning https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets
-[3] Supervised vs. Unsupervised Learning: What's the Difference? - IBM https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning
-[4] Types of Machine Learning | IBM https://www.ibm.com/think/topics/machine-learning-types
-[5] The Differences Between Training, Validation & Test Datasets https://kili-technology.com/blog/training-validation-and-test-sets-how-to-split-machine-learning-data
-[6] What is the Difference Between Test and Validation Datasets? https://www.machinelearningmastery.com/difference-test-validation-datasets/
-[7] A Commentary on Google's Machine Learning Crash Course https://faun.pub/a-commentary-on-googles-machine-learning-crash-course-1ac7e2baf058
-[8] Is this considered as overfitting? : r/learnmachinelearning - Reddit https://www.reddit.com/r/learnmachinelearning/comments/1axgmrn/is_this_considered_as_overfitting/
+1. [Overfitting | Machine Learning - Google for Developers](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting)
+2. [Dividing the original dataset | Machine Learning](https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets)
+3. [Supervised vs. Unsupervised Learning: What's the Difference? - IBM](https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning)
+4. [Types of Machine Learning | IBM](https://www.ibm.com/think/topics/machine-learning-types)
+5. [The Differences Between Training, Validation & Test Datasets](https://kili-technology.com/blog/training-validation-and-test-sets-how-to-split-machine-learning-data)
+6. [What is the Difference Between Test and Validation Datasets?](https://www.machinelearningmastery.com/difference-test-validation-datasets/)
+7. [A Commentary on Google's Machine Learning Crash Course](https://faun.pub/a-commentary-on-googles-machine-learning-crash-course-1ac7e2baf058)
+8. [Is this considered as overfitting? : r/learnmachinelearning - Reddit](https://www.reddit.com/r/learnmachinelearning/comments/1axgmrn/is_this_considered_as_overfitting/)
