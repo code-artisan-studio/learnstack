@@ -13,14 +13,14 @@ Learn these first. They cover the patterns you are most likely to need in a codi
 
 | Topic | What you will learn | Practice questions |
 |---|---|---|
-| **Array and string fundamentals** | Memory layout, dynamic array resizing, string immutability, in-place edits | Rotate Array; Move Zeroes |
-| **Two pointers** | Moving pointers inward or in the same direction, and handling duplicates | 3Sum; Container With Most Water |
-| **Sliding window** | Fixed and variable windows, and when shrinking the window is valid | Longest Substring Without Repeating Characters; Minimum Window Substring |
-| **Prefix sums** | Range sums in constant time, and prefix/suffix products | Range Sum Query - Immutable; Product of Array Except Self |
-| **Kadane's algorithm** | Best subarray ending at each index, and the variants built on it | Maximum Subarray; Maximum Product Subarray |
-| **Matrix traversal** | Spiral order, in-place rotation, row-major access and cache locality | Spiral Matrix; Rotate Image; Set Matrix Zeroes |
-| **Palindromes and string parsing** | Expanding around a center, and handling signs, spaces and overflow | Longest Palindromic Substring; String to Integer (atoi) |
-| **Encoding and decoding strings** | Length prefixes, delimiters and escaping | Encode and Decode Strings; String Compression |
+| **[Array and string fundamentals](./fundamentals.md)** | Memory layout, dynamic array resizing, string immutability, in-place edits | Rotate Array; Move Zeroes |
+| **[Two pointers](./two-pointers.md)** | Moving pointers inward or in the same direction, and handling duplicates | 3Sum; Container With Most Water |
+| **[Sliding window](./sliding-window.md)** | Fixed and variable windows, and when shrinking the window is valid | Longest Substring Without Repeating Characters; Minimum Window Substring |
+| **[Prefix sums](./prefix-sums.md)** | Range sums in constant time, and prefix/suffix products | Range Sum Query - Immutable; Product of Array Except Self |
+| **[Kadane's algorithm](./kadanes-algorithm.md)** | Best subarray ending at each index, and the variants built on it | Maximum Subarray; Maximum Product Subarray |
+| **[Matrix traversal](./matrix-traversal.md)** | Spiral order, in-place rotation, row-major access and cache locality | Spiral Matrix; Rotate Image; Set Matrix Zeroes |
+| **[Palindromes and string parsing](./palindromes-and-parsing.md)** | Expanding around a center, and handling signs, spaces and overflow | Longest Palindromic Substring; String to Integer (atoi) |
+| **[Encoding and decoding strings](./encoding-and-decoding.md)** | Length prefixes, delimiters and escaping | Encode and Decode Strings; String Compression |
 
 ## Advanced topics
 
