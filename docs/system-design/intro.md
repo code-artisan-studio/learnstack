@@ -25,14 +25,14 @@ Security applies to every group. See [Security engineering](../security/intro.md
 
 | Problem | Main skill |
 |---|---|
-| **URL shortener** | The full method on a small problem |
-| **Distributed rate limiter** | Shared counters, accuracy and failure behavior |
-| **Notification system** | Queues, retries and avoiding duplicates |
+| **[URL shortener](./Design%20Problems/URL%20Shortener.md)** | The full method on a small problem |
+| **[Distributed rate limiter](./Design%20Problems/Distributed%20Rate%20Limiter.md)** | Shared counters, accuracy and failure behavior |
+| **[Notification system](./Design%20Problems/Notification%20System.md)** | Queues, retries and avoiding duplicates |
 | **News feed** | Preparing results on write compared with on read |
 | **Chat service** | Live connections, ordering and delivery status |
 | **Metrics and monitoring** | Handling heavy writes, and storing time-based data |
-| **Security log ingestion and alerting** | Streaming, tenant isolation and late events |
-| **Authorization service** | Very fast reads, caching and revoking access |
+| **[Security log ingestion and alerting](./Design%20Problems/Security%20Log%20Pipeline.md)** | Streaming, tenant isolation and late events |
+| **[Authorization service](./Design%20Problems/Authorization%20Service.md)** | Very fast reads, caching and revoking access |
 | **Secrets storage and rotation** | Encryption keys, auditing and availability |
 | **AI assistant over company data** | Search, permissions and checking model output |
 

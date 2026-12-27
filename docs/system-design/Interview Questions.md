@@ -1,7 +1,7 @@
 ---
 title: System Design Interview Questions
 sidebar_label: Interview Questions
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 Use these to test yourself after reading a section. Answer aloud in about two minutes: define it, explain the trade-off, then say when you would use it.
