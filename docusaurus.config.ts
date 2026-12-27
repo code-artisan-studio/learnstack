@@ -20,7 +20,7 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: "https://learnstack.vercel.app", // update once custom domain is live
+  url: "https://learn-dev-stack.vercel.app", // update once custom domain is live
   // Set the /<baseUrl>/ pathname under which your site is served
   baseUrl: "/",
 
