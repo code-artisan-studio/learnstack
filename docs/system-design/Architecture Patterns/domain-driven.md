@@ -1,7 +1,7 @@
 ---
 title: Domain Driven Architecture
 sidebar_label: Domain Driven
-sidebar_position: 1
+sidebar_position: 7
 ---
 
 Domain‑driven design (DDD) is a way of structuring software so that **the business domain and its rules are the primary driver of your architecture**, rather than databases, frameworks, or technical layers.[1][2][3][4]
@@ -135,18 +135,18 @@ Is your main interest in **strategic DDD** (bounded contexts, subdomains) or **t
 
 ## Sources
 
-[1] Understanding Domain-Driven Design: A Practical ... https://sensiolabs.com/blog/2024/understanding-domain-driven-design
-[2] Is anyone using DDD? : r/softwarearchitecture https://www.reddit.com/r/softwarearchitecture/comments/feaxil/is_anyone_using_ddd/
-[3] Domain-driven design https://en.wikipedia.org/wiki/Domain-driven_design
-[4] Tactical Software Architecture: Domain-driven design https://www.aoe.com/en/services/academy/training/domain-driven-design
-[5] Activity/Technique: Strategic Domain-Driven Design (DDD) https://socadk.github.io/design-practice-repository/activities/DPR-StrategicDDD.html
-[6] Bounded Contexts https://software-architecture-guild.com/guide/architecture/domains/bounded-contexts/
-[7] Strategic Domain-Driven Design: The Missing Link in ... https://javapro.io/2025/11/18/strategic-domain-driven-design-the-missing-link-in-modern-java-projects/
-[8] Strategic vs. Tactical Domain-Driven Design (DDD) https://www.linkedin.com/pulse/strategic-vs-tactical-domain-driven-design-ddd-vintageglobal-lisbe
-[9] Tactical Design in DDD https://deviq.com/domain-driven-design/tactical-design/
-[10] DDD Bounded Contexts & Subdomains https://www.youtube.com/watch?v=NvBsEnDgA4o
-[11] Use Tactical DDD to Design Microservices - Azure https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-domain-driven-design
-[12] Bounded Contexts: Behavior Over Data Structures - Part II https://ricofritzsche.me/ddd-modularization-concepts-aggregates-part-ii/
-[13] DDD Part 2: Tactical Domain-Driven Design https://vaadin.com/blog/ddd-part-2-tactical-domain-driven-design
-[14] DDD: How many aggregates should have a single bounded context? https://stackoverflow.com/questions/58484184/ddd-how-many-aggregates-should-have-a-single-bounded-context
-[15] DDD aggregates https://www.reddit.com/r/softwarearchitecture/comments/1rct33q/ddd_aggregates/
+1. [Understanding Domain-Driven Design: A Practical ...](https://sensiolabs.com/blog/2024/understanding-domain-driven-design)
+2. [Is anyone using DDD? : r/softwarearchitecture](https://www.reddit.com/r/softwarearchitecture/comments/feaxil/is_anyone_using_ddd/)
+3. [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)
+4. [Tactical Software Architecture: Domain-driven design](https://www.aoe.com/en/services/academy/training/domain-driven-design)
+5. [Activity/Technique: Strategic Domain-Driven Design (DDD)](https://socadk.github.io/design-practice-repository/activities/DPR-StrategicDDD.html)
+6. [Bounded Contexts](https://software-architecture-guild.com/guide/architecture/domains/bounded-contexts/)
+7. [Strategic Domain-Driven Design: The Missing Link in ...](https://javapro.io/2025/11/18/strategic-domain-driven-design-the-missing-link-in-modern-java-projects/)
+8. [Strategic vs. Tactical Domain-Driven Design (DDD)](https://www.linkedin.com/pulse/strategic-vs-tactical-domain-driven-design-ddd-vintageglobal-lisbe)
+9. [Tactical Design in DDD](https://deviq.com/domain-driven-design/tactical-design/)
+10. [DDD Bounded Contexts & Subdomains](https://www.youtube.com/watch?v=NvBsEnDgA4o)
+11. [Use Tactical DDD to Design Microservices - Azure](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-domain-driven-design)
+12. [Bounded Contexts: Behavior Over Data Structures - Part II](https://ricofritzsche.me/ddd-modularization-concepts-aggregates-part-ii/)
+13. [DDD Part 2: Tactical Domain-Driven Design](https://vaadin.com/blog/ddd-part-2-tactical-domain-driven-design)
+14. [DDD: How many aggregates should have a single bounded context?](https://stackoverflow.com/questions/58484184/ddd-how-many-aggregates-should-have-a-single-bounded-context)
+15. [DDD aggregates](https://www.reddit.com/r/softwarearchitecture/comments/1rct33q/ddd_aggregates/)

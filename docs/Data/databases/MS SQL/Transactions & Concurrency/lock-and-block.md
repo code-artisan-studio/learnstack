@@ -291,19 +291,19 @@ Check affected-row count. This avoids a separate read followed by a write and of
 
 ## Sources
 
-[1] Transaction Locking and Row Versioning Guide - SQL Server https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide?view=sql-server-ver17
-[2] SQL SERVER - Locking, Blocking, and Deadlocking: Differences ... https://blog.sqlauthority.com/2023/06/22/sql-server-locking-blocking-and-deadlocking-differences-similarities-and-best-practices/
-[3] Troubleshoot SQL Server Blocking and Identify Root Causes https://www.solarwinds.com/sql-sentry/use-cases/sql-server-blocking
-[4] sql server - What is blocking and how does it happen? https://dba.stackexchange.com/questions/4760/what-is-blocking-and-how-does-it-happen
-[5] Types of Locks in SQL Server https://www.baeldung.com/sql/ms-sql-locks
-[6] All about locking in SQL Server https://www.sqlshack.com/locking-sql-server/
-[7] SET TRANSACTION ISOLATION LEVEL (Transact-SQL) - SQL Server https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql?view=sql-server-ver17
-[8] A Basic Overview of Locks in SQL Server - Coeo https://www.coeo.com/2025/01/a-basic-overview-of-locks-in-sql-server/
-[9] SQL Server locks explained https://stackoverflow.com/questions/100789/sql-server-locks-explained
-[10] Blocking in SQL Server - GeeksforGeeks https://www.geeksforgeeks.org/sql/blocking-in-sql-server/
-[11] Locking and Blocking in SQL Server - Brent Ozar Unlimited® https://www.brentozar.com/sql/locking-and-blocking-in-sql-server/
-[12] How to check blocking queries in SQL Server - Stack Overflow https://stackoverflow.com/questions/41078457/how-to-check-blocking-queries-in-sql-server
-[13] SQL Server Blocking Explained: How to Fix Blocking - YouTube https://www.youtube.com/watch?v=bva6RAjpa6U
-[14] What are the different locking modes present in SQL | SQL ... https://www.youtube.com/watch?v=9lmPOTv-pDc
-[15] SQL- Lock Table https://www.geeksforgeeks.org/sql/sql-lock-table/
-[16] Massive Blocking – SQLServerCentral Forums https://www.sqlservercentral.com/forums/topic/massive-blocking
+1. [Transaction Locking and Row Versioning Guide - SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide?view=sql-server-ver17)
+2. [SQL SERVER - Locking, Blocking, and Deadlocking: Differences ...](https://blog.sqlauthority.com/2023/06/22/sql-server-locking-blocking-and-deadlocking-differences-similarities-and-best-practices/)
+3. [Troubleshoot SQL Server Blocking and Identify Root Causes](https://www.solarwinds.com/sql-sentry/use-cases/sql-server-blocking)
+4. [sql server - What is blocking and how does it happen?](https://dba.stackexchange.com/questions/4760/what-is-blocking-and-how-does-it-happen)
+5. [Types of Locks in SQL Server](https://www.baeldung.com/sql/ms-sql-locks)
+6. [All about locking in SQL Server](https://www.sqlshack.com/locking-sql-server/)
+7. [SET TRANSACTION ISOLATION LEVEL (Transact-SQL) - SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql?view=sql-server-ver17)
+8. [A Basic Overview of Locks in SQL Server - Coeo](https://www.coeo.com/2025/01/a-basic-overview-of-locks-in-sql-server/)
+9. [SQL Server locks explained](https://stackoverflow.com/questions/100789/sql-server-locks-explained)
+10. [Blocking in SQL Server - GeeksforGeeks](https://www.geeksforgeeks.org/sql/blocking-in-sql-server/)
+11. [Locking and Blocking in SQL Server - Brent Ozar Unlimited®](https://www.brentozar.com/sql/locking-and-blocking-in-sql-server/)
+12. [How to check blocking queries in SQL Server - Stack Overflow](https://stackoverflow.com/questions/41078457/how-to-check-blocking-queries-in-sql-server)
+13. [SQL Server Blocking Explained: How to Fix Blocking - YouTube](https://www.youtube.com/watch?v=bva6RAjpa6U)
+14. [What are the different locking modes present in SQL | SQL ...](https://www.youtube.com/watch?v=9lmPOTv-pDc)
+15. [SQL- Lock Table](https://www.geeksforgeeks.org/sql/sql-lock-table/)
+16. [Massive Blocking – SQLServerCentral Forums](https://www.sqlservercentral.com/forums/topic/massive-blocking)

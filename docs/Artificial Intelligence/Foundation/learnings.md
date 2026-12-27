@@ -435,10 +435,10 @@ Semi-supervised learning is a related fifth category: it uses a small labeled da
 
 ## Sources
 
-[1] What Is Supervised Learning? | IBM https://www.ibm.com/think/topics/supervised-learning
-[2] Supervised vs. Unsupervised Learning: What's the Difference? - IBM https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning
-[3] What Is Self-Supervised Learning? - IBM https://www.ibm.com/think/topics/self-supervised-learning
-[4] Types of Machine Learning | IBM https://www.ibm.com/think/topics/machine-learning-types
-[5] NVIDIA Blog: Supervised Vs. Unsupervised Learning https://blogs.nvidia.com/blog/supervised-unsupervised-learning/
-[6] Machine learning 101: The types of ML explained - Data Science Dojo https://datasciencedojo.com/blog/machine-learning-101/
-[7] Machine Learning Types: Supervised, Unsupervised, Semi ... https://www.linkedin.com/posts/buddhadeb-bhattacharya-005768299_types-of-machine-learning-explained-supervised-activity-7419366538090246144-v5IG
+1. [What Is Supervised Learning? | IBM](https://www.ibm.com/think/topics/supervised-learning)
+2. [Supervised vs. Unsupervised Learning: What's the Difference? - IBM](https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning)
+3. [What Is Self-Supervised Learning? - IBM](https://www.ibm.com/think/topics/self-supervised-learning)
+4. [Types of Machine Learning | IBM](https://www.ibm.com/think/topics/machine-learning-types)
+5. [NVIDIA Blog: Supervised Vs. Unsupervised Learning](https://blogs.nvidia.com/blog/supervised-unsupervised-learning/)
+6. [Machine learning 101: The types of ML explained - Data Science Dojo](https://datasciencedojo.com/blog/machine-learning-101/)
+7. [Machine Learning Types: Supervised, Unsupervised, Semi ...](https://www.linkedin.com/posts/buddhadeb-bhattacharya-005768299_types-of-machine-learning-explained-supervised-activity-7419366538090246144-v5IG)

@@ -90,10 +90,11 @@ Choose a queue when the message is a single task that should be processed once b
 > Azure Service Bus Topics and Subscriptions provide durable pub/sub messaging. A publisher sends a message to a topic, and Service Bus creates an independent copy in every subscription whose rules match the message. A subscription behaves like a virtual queue, so each consumer processes its own copy independently. Topics are ideal for event fan-out, while queues are better for distributing a task to one worker.[1][2]
 
 Sources
-[1] Azure Service Bus Queues, Topics, and Subscriptions https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions
-[2] Introduction to Azure Service Bus Messaging - Microsoft Learn https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview
-[3] Azure Service Bus Topics Quickstart With .NET - Microsoft Learn https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dotnet-how-to-use-topics-subscriptions
-[4] Azure Service Bus Topics Explained - Stephen W Thomas https://www.stephenwthomas.com/azure-integration-thoughts/azure-service-bus-topics/
-[5] Azure Service Bus | Queue | Topics-Subscription | Hands-on https://k21academy.com/azure-cloud/azure-service-bus/
-[6] Azure Service Bus Queue vs Topic EXPLAINED - YouTube https://www.youtube.com/watch?v=NwTABr5kyvc
-[7] Azure Service Bus 11 - Topics and Subscriptions - YouTube https://www.youtube.com/watch?v=nKkf0Z1iq10
+
+1. [Azure Service Bus Queues, Topics, and Subscriptions](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions)
+2. [Introduction to Azure Service Bus Messaging - Microsoft Learn](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)
+3. [Azure Service Bus Topics Quickstart With .NET - Microsoft Learn](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dotnet-how-to-use-topics-subscriptions)
+4. [Azure Service Bus Topics Explained - Stephen W Thomas](https://www.stephenwthomas.com/azure-integration-thoughts/azure-service-bus-topics/)
+5. [Azure Service Bus | Queue | Topics-Subscription | Hands-on](https://k21academy.com/azure-cloud/azure-service-bus/)
+6. [Azure Service Bus Queue vs Topic EXPLAINED - YouTube](https://www.youtube.com/watch?v=NwTABr5kyvc)
+7. [Azure Service Bus 11 - Topics and Subscriptions - YouTube](https://www.youtube.com/watch?v=nKkf0Z1iq10)

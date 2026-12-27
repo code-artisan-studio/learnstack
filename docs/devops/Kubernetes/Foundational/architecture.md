@@ -133,19 +133,19 @@ Would you like a breakdown next of **how Services and Ingress fit into the archi
 
 ## Sources
 
-[1] Kubernetes Components https://kubernetes.io/docs/concepts/overview/components/
-[2] Introduction to Kubernetes architecture https://www.redhat.com/en/topics/containers/kubernetes-architecture
-[3] Cluster Architecture https://kubernetes.io/docs/concepts/architecture/
-[4] Kubernetes - Architecture https://www.geeksforgeeks.org/devops/kubernetes-architecture/
-[5] Kubernetes architecture: a guide to the main components https://www.sparkfabrik.com/en/blog/kubernetes-architecture-guide-to-components/
-[6] What is the Kubernetes Control Plane? - ARMO Platform https://www.armosec.io/glossary/kubernetes-control-plane/
-[7] Mastering Kubernetes: Clusters, nodes, and pods explained https://newrelic.com/blog/infrastructure-monitoring/kubernetes-clusters-nodes-and-pods
-[8] Kubernetes Architecture Breakdown https://blog.gigamon.com/2021/05/04/kubernetes-architecture-breakdown/
-[9] Kubernetes Architecture Explained: Control Plane vs Worker ... https://www.youtube.com/watch?v=NfVifspmz9k
-[10] Containers in Kubernetes: Concepts, Benefits & Best Practices https://www.aquasec.com/cloud-native-academy/kubernetes-101/managing-containers-in-kubernetes/
-[11] Kubernetes architecture explained: enterprise fleet ... https://www.qovery.com/blog/what-is-kubernetes-architecture
-[12] Kubernetes Components explained! Pods, Services, Secrets ... https://www.youtube.com/watch?v=Krpb44XR0bk
-[13] Demystifying Kubernetes: Pods, Deployments, and Services https://devopscon.io/blog/demystifying-kubernetes-pods-deployments-and-services/
-[14] Kubernetes Architecture Explained (With Illustrated ... https://devopscube.com/kubernetes-architecture-explained/
-[15] Kubernetes Control Plane: What It Is & How It Works https://spacelift.io/blog/kubernetes-control-plane
-[16] Kubernetes architecture: control plane, data plane, and 11 ... https://www.flexera.com/blog/finops/kubernetes-architecture-11-core-components-explained/
+1. [Kubernetes Components](https://kubernetes.io/docs/concepts/overview/components/)
+2. [Introduction to Kubernetes architecture](https://www.redhat.com/en/topics/containers/kubernetes-architecture)
+3. [Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
+4. [Kubernetes - Architecture](https://www.geeksforgeeks.org/devops/kubernetes-architecture/)
+5. [Kubernetes architecture: a guide to the main components](https://www.sparkfabrik.com/en/blog/kubernetes-architecture-guide-to-components/)
+6. [What is the Kubernetes Control Plane? - ARMO Platform](https://www.armosec.io/glossary/kubernetes-control-plane/)
+7. [Mastering Kubernetes: Clusters, nodes, and pods explained](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-clusters-nodes-and-pods)
+8. [Kubernetes Architecture Breakdown](https://blog.gigamon.com/2021/05/04/kubernetes-architecture-breakdown/)
+9. [Kubernetes Architecture Explained: Control Plane vs Worker ...](https://www.youtube.com/watch?v=NfVifspmz9k)
+10. [Containers in Kubernetes: Concepts, Benefits & Best Practices](https://www.aquasec.com/cloud-native-academy/kubernetes-101/managing-containers-in-kubernetes/)
+11. [Kubernetes architecture explained: enterprise fleet ...](https://www.qovery.com/blog/what-is-kubernetes-architecture)
+12. [Kubernetes Components explained! Pods, Services, Secrets ...](https://www.youtube.com/watch?v=Krpb44XR0bk)
+13. [Demystifying Kubernetes: Pods, Deployments, and Services](https://devopscon.io/blog/demystifying-kubernetes-pods-deployments-and-services/)
+14. [Kubernetes Architecture Explained (With Illustrated ...](https://devopscube.com/kubernetes-architecture-explained/)
+15. [Kubernetes Control Plane: What It Is & How It Works](https://spacelift.io/blog/kubernetes-control-plane)
+16. [Kubernetes architecture: control plane, data plane, and 11 ...](https://www.flexera.com/blog/finops/kubernetes-architecture-11-core-components-explained/)

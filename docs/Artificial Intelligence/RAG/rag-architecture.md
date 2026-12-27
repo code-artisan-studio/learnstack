@@ -87,18 +87,18 @@ If you want, I can sketch a concrete .NET + Azure AI Search + Azure OpenAI refer
 
 ## Sources
 
-[1] RAG Architecture https://www.geeksforgeeks.org/nlp/rag-architecture/
-[2] RAG Architecture Explained: A Comprehensive Guide [2026] https://orq.ai/blog/rag-architecture
-[3] RAG Architecture Explained: How Retrieval-Augmented ... https://bigdataboutique.com/blog/rag-architecture-explained-how-retrieval-augmented-generation-works
-[4] What is Retrieval Augmented Generation (RAG)? https://www.databricks.com/blog/what-is-retrieval-augmented-generation
-[5] Enhancing knowledge base interactions with RAG ... https://logic2020.com/insight/enhancing-knowledge-base-interactions-with-rag-architecture/
-[6] Retrieval-Augmented Generation (RAG) https://www.pinecone.io/learn/retrieval-augmented-generation/
-[7] How RAG architecture improves knowledge base interactions https://utilityanalytics.com/how-rag-architecture-improves-knowledge-base-interactions/
-[8] Introduction to LLM RAG - Retrieval Augmented ... https://weaviate.io/blog/introduction-to-rag
-[9] Design and Develop a RAG Solution on Azure https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide
-[10] Introduction To Undertsanding RAG(Retrieval-Augmented ... https://www.youtube.com/watch?v=fZM3oX4xEyg
-[11] RAG Architecture: Components, Timing & Design Patterns https://mbrenndoerfer.com/writing/rag-architecture-retriever-generator-design-patterns
-[12] What is RAG (Retrieval Augmented Generation)? https://www.ibm.com/think/topics/retrieval-augmented-generation
-[13] A practical guide to Retrieval-Augmented Generation (RAG) https://www.k2view.com/what-is-retrieval-augmented-generation
-[14] What is Retrieval-Augmented Generation (RAG)? https://www.nvidia.com/en-us/glossary/retrieval-augmented-generation/
-[15] RAG Architecture: 4 Key Components & Example ... https://cloudian.com/guides/ai-infrastructure/rag-architecture-4-key-components-example-implementation-2026/
+1. [RAG Architecture](https://www.geeksforgeeks.org/nlp/rag-architecture/)
+2. [RAG Architecture Explained: A Comprehensive Guide \[2026\]](https://orq.ai/blog/rag-architecture)
+3. [RAG Architecture Explained: How Retrieval-Augmented ...](https://bigdataboutique.com/blog/rag-architecture-explained-how-retrieval-augmented-generation-works)
+4. [What is Retrieval Augmented Generation (RAG)?](https://www.databricks.com/blog/what-is-retrieval-augmented-generation)
+5. [Enhancing knowledge base interactions with RAG ...](https://logic2020.com/insight/enhancing-knowledge-base-interactions-with-rag-architecture/)
+6. [Retrieval-Augmented Generation (RAG)](https://www.pinecone.io/learn/retrieval-augmented-generation/)
+7. [How RAG architecture improves knowledge base interactions](https://utilityanalytics.com/how-rag-architecture-improves-knowledge-base-interactions/)
+8. [Introduction to LLM RAG - Retrieval Augmented ...](https://weaviate.io/blog/introduction-to-rag)
+9. [Design and Develop a RAG Solution on Azure](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide)
+10. [Introduction To Undertsanding RAG(Retrieval-Augmented ...](https://www.youtube.com/watch?v=fZM3oX4xEyg)
+11. [RAG Architecture: Components, Timing & Design Patterns](https://mbrenndoerfer.com/writing/rag-architecture-retriever-generator-design-patterns)
+12. [What is RAG (Retrieval Augmented Generation)?](https://www.ibm.com/think/topics/retrieval-augmented-generation)
+13. [A practical guide to Retrieval-Augmented Generation (RAG)](https://www.k2view.com/what-is-retrieval-augmented-generation)
+14. [What is Retrieval-Augmented Generation (RAG)?](https://www.nvidia.com/en-us/glossary/retrieval-augmented-generation/)
+15. [RAG Architecture: 4 Key Components & Example ...](https://cloudian.com/guides/ai-infrastructure/rag-architecture-4-key-components-example-implementation-2026/)

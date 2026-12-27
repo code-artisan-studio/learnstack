@@ -130,15 +130,15 @@ Are you more interested in **how Kubernetes decides which node pulls and runs a 
 
 ## Sources
 
-[1] Images https://kubernetes.io/docs/concepts/containers/images/
-[2] Docker Image vs Container - Difference Between ... https://aws.amazon.com/compare/the-difference-between-docker-images-and-containers/
-[3] What is a container image? https://www.ibm.com/think/topics/container-images
-[4] What is a Container Image? - ARMO Platform https://www.armosec.io/glossary/container-image/
-[5] What's the difference between Kubernetes and Docker? https://www.sysdig.com/learn-cloud-native/whats-the-difference-between-kubernetes-and-docker
-[6] Containers in Kubernetes: Concepts, Benefits & Best Practices https://www.aquasec.com/cloud-native-academy/kubernetes-101/managing-containers-in-kubernetes/
-[7] Kubernetes vs Docker - Difference Between Container ... https://aws.amazon.com/compare/the-difference-between-kubernetes-and-docker/
-[8] Docker image vs container: What are the differences? https://circleci.com/blog/docker-image-vs-container/
-[9] What is Kubernetes? https://www.redhat.com/en/topics/containers/what-is-kubernetes
-[10] Difference between Docker Image and Container https://www.geeksforgeeks.org/devops/difference-between-docker-image-and-container/
-[11] What is the difference between running docker image and ... https://www.reddit.com/r/kubernetes/comments/g2xdaj/what_is_the_difference_between_running_docker/
-[12] What is Container Image & why it is essential for Kubernetes ... https://www.youtube.com/watch?v=ylGBcsaozWo
+1. [Images](https://kubernetes.io/docs/concepts/containers/images/)
+2. [Docker Image vs Container - Difference Between ...](https://aws.amazon.com/compare/the-difference-between-docker-images-and-containers/)
+3. [What is a container image?](https://www.ibm.com/think/topics/container-images)
+4. [What is a Container Image? - ARMO Platform](https://www.armosec.io/glossary/container-image/)
+5. [What's the difference between Kubernetes and Docker?](https://www.sysdig.com/learn-cloud-native/whats-the-difference-between-kubernetes-and-docker)
+6. [Containers in Kubernetes: Concepts, Benefits & Best Practices](https://www.aquasec.com/cloud-native-academy/kubernetes-101/managing-containers-in-kubernetes/)
+7. [Kubernetes vs Docker - Difference Between Container ...](https://aws.amazon.com/compare/the-difference-between-kubernetes-and-docker/)
+8. [Docker image vs container: What are the differences?](https://circleci.com/blog/docker-image-vs-container/)
+9. [What is Kubernetes?](https://www.redhat.com/en/topics/containers/what-is-kubernetes)
+10. [Difference between Docker Image and Container](https://www.geeksforgeeks.org/devops/difference-between-docker-image-and-container/)
+11. [What is the difference between running docker image and ...](https://www.reddit.com/r/kubernetes/comments/g2xdaj/what_is_the_difference_between_running_docker/)
+12. [What is Container Image & why it is essential for Kubernetes ...](https://www.youtube.com/watch?v=ylGBcsaozWo)

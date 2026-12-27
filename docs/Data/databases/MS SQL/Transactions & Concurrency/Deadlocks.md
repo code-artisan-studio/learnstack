@@ -265,18 +265,18 @@ Keep bounded retry with jitter for transient residual deadlocks
 
 ## Sources
 
-[1] Deadlocks Guide - SQL Server - Microsoft Learn https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-deadlocks-guide?view=sql-server-ver17
-[2] Analyze and Prevent Deadlocks - Azure SQL Database https://docs.azure.cn/en-us/azure-sql/database/analyze-prevent-deadlocks?view=azuresql
-[3] SQL Server Deadlocks: Causes, Monitoring & Fixes https://www.devart.com/dbforge/sql/studio/sql-server-deadlock.html
-[4] SQL Server Deadlock Monitoring Tool https://www.solarwinds.com/sql-sentry/use-cases/sql-server-deadlock
-[5] Preventing deadlocks in SQL Server https://stackoverflow.com/questions/40585374/preventing-deadlocks-in-sql-server
-[6] Deadlock SQL Server - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/5581008/deadlock-sql-server
-[7] How to Avoid SQL Server Deadlocks: 5 Essential Steps for DBAs https://www.idera.com/blogs/how-to-avoid-sql-server-deadlocks/
-[8] Identifying causes for deadlock and ways to prevent it https://learn.microsoft.com/en-us/answers/questions/1138857/identifying-causes-for-deadlock-and-ways-to-preven
-[9] SQL query to get the deadlocks in SQL SERVER 2008 https://stackoverflow.com/questions/12422986/sql-query-to-get-the-deadlocks-in-sql-server-2008
-[10] SQL Server: Deadlock Analysis and Prevention https://www.pluralsight.com/courses/sqlserver-deadlocks
-[11] The Cause of Every Deadlock in SQL Server - SolarWinds THWACK https://thwack.solarwinds.com/discussion/147994/the-cause-of-every-deadlock-in-sql-server
-[12] Deadlock avoidance techniques in SQLServer https://www.reddit.com/r/SQLServer/comments/1pal5tw/deadlock_avoidance_techniques/
-[13] Are deadlocks common? : r/SQLServer - Reddit https://www.reddit.com/r/SQLServer/comments/1b6qynu/are_deadlocks_common/
-[14] Deadlocks in database : r/SQLServer - Reddit https://www.reddit.com/r/SQLServer/comments/14asz36/deadlocks_in_database/
-[15] What are SQL Server deadlocks and how to monitor them https://www.sqlshack.com/what-are-sql-server-deadlocks-and-how-to-monitor-them/
+1. [Deadlocks Guide - SQL Server - Microsoft Learn](https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-deadlocks-guide?view=sql-server-ver17)
+2. [Analyze and Prevent Deadlocks - Azure SQL Database](https://docs.azure.cn/en-us/azure-sql/database/analyze-prevent-deadlocks?view=azuresql)
+3. [SQL Server Deadlocks: Causes, Monitoring & Fixes](https://www.devart.com/dbforge/sql/studio/sql-server-deadlock.html)
+4. [SQL Server Deadlock Monitoring Tool](https://www.solarwinds.com/sql-sentry/use-cases/sql-server-deadlock)
+5. [Preventing deadlocks in SQL Server](https://stackoverflow.com/questions/40585374/preventing-deadlocks-in-sql-server)
+6. [Deadlock SQL Server - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/5581008/deadlock-sql-server)
+7. [How to Avoid SQL Server Deadlocks: 5 Essential Steps for DBAs](https://www.idera.com/blogs/how-to-avoid-sql-server-deadlocks/)
+8. [Identifying causes for deadlock and ways to prevent it](https://learn.microsoft.com/en-us/answers/questions/1138857/identifying-causes-for-deadlock-and-ways-to-preven)
+9. [SQL query to get the deadlocks in SQL SERVER 2008](https://stackoverflow.com/questions/12422986/sql-query-to-get-the-deadlocks-in-sql-server-2008)
+10. [SQL Server: Deadlock Analysis and Prevention](https://www.pluralsight.com/courses/sqlserver-deadlocks)
+11. [The Cause of Every Deadlock in SQL Server - SolarWinds THWACK](https://thwack.solarwinds.com/discussion/147994/the-cause-of-every-deadlock-in-sql-server)
+12. [Deadlock avoidance techniques in SQLServer](https://www.reddit.com/r/SQLServer/comments/1pal5tw/deadlock_avoidance_techniques/)
+13. [Are deadlocks common? : r/SQLServer - Reddit](https://www.reddit.com/r/SQLServer/comments/1b6qynu/are_deadlocks_common/)
+14. [Deadlocks in database : r/SQLServer - Reddit](https://www.reddit.com/r/SQLServer/comments/14asz36/deadlocks_in_database/)
+15. [What are SQL Server deadlocks and how to monitor them](https://www.sqlshack.com/what-are-sql-server-deadlocks-and-how-to-monitor-them/)

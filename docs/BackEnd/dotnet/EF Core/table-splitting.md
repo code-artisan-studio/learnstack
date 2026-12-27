@@ -285,10 +285,10 @@ EF Core guidance generally favors **TPH** for many cases because it avoids joins
 
 ## Sources
 
-[1] Advanced table mapping - EF Core https://learn.microsoft.com/en-us/ef/core/modeling/table-splitting
-[2] Inheritance Strategies in Entity Framework Core 7 https://abp.io/community/articles/inheritance-strategies-in-entity-framework-core-7-hg82tp4h
-[3] EF Core Table Per Type (TPT) — Inheritance Mapping ... https://www.learnentityframeworkcore.com/modeling/inheritance-table-per-type
-[4] How and When to Use TPC Inheritance Mapping in EF Core https://code-maze.com/efcore-how-and-when-to-use-tpc-inheritance-mapping/
-[5] EF inheritance with table splitting https://stackoverflow.com/questions/46206943/ef-inheritance-with-table-splitting
-[6] Support complex properties (JSON, table splitting) with TPT ... https://github.com/dotnet/efcore/issues/28443
-[7] EF Core: Which is better – a single universal table or ... https://www.reddit.com/r/dotnet/comments/1jzvjac/ef_core_which_is_better_a_single_universal_table/
+1. [Advanced table mapping - EF Core](https://learn.microsoft.com/en-us/ef/core/modeling/table-splitting)
+2. [Inheritance Strategies in Entity Framework Core 7](https://abp.io/community/articles/inheritance-strategies-in-entity-framework-core-7-hg82tp4h)
+3. [EF Core Table Per Type (TPT) — Inheritance Mapping ...](https://www.learnentityframeworkcore.com/modeling/inheritance-table-per-type)
+4. [How and When to Use TPC Inheritance Mapping in EF Core](https://code-maze.com/efcore-how-and-when-to-use-tpc-inheritance-mapping/)
+5. [EF inheritance with table splitting](https://stackoverflow.com/questions/46206943/ef-inheritance-with-table-splitting)
+6. [Support complex properties (JSON, table splitting) with TPT ...](https://github.com/dotnet/efcore/issues/28443)
+7. [EF Core: Which is better – a single universal table or ...](https://www.reddit.com/r/dotnet/comments/1jzvjac/ef_core_which_is_better_a_single_universal_table/)

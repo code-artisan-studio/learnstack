@@ -655,12 +655,12 @@ public sealed class CheckoutService(
 
 ## Sources
 
-[1] SOLID Design Principles Explained: Building Better Software ... https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
-[2] SOLID - Wikipedia https://en.wikipedia.org/wiki/SOLID
-[3] SOLID Design Principles: Hands-On Examples - Splunk https://www.splunk.com/en_us/blog/learn/solid-design-principle.html
-[4] Applying SOLID Principles in C++ | CodeSignal Learn https://codesignal.com/learn/courses/applying-clean-code-principles-in-cpp/lessons/applying-solid-principles-in-cpp
-[5] SOLID Design Principles: The Single Responsibility Explained https://stackify.com/solid-design-principles/
-[6] SOLID Design Principles: Improve Object-Oriented Code in Python https://realpython.com/solid-principles-python/
-[7] A comprehensive guide to understanding the SOLID principles https://engineering.deptagency.com/guide-solid-principles
-[8] S.O.L.I.D design principles for everyone : r/learnprogramming - Reddit https://www.reddit.com/r/learnprogramming/comments/cr3m01/solid_design_principles_for_everyone/
-[9] SOLID Principles Explained in 5 Minutes | Clean Code ... - YouTube https://www.youtube.com/watch?v=WBPxN2C_PNg
+1. [SOLID Design Principles Explained: Building Better Software ...](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
+2. [SOLID - Wikipedia](https://en.wikipedia.org/wiki/SOLID)
+3. [SOLID Design Principles: Hands-On Examples - Splunk](https://www.splunk.com/en_us/blog/learn/solid-design-principle.html)
+4. [Applying SOLID Principles in C++ | CodeSignal Learn](https://codesignal.com/learn/courses/applying-clean-code-principles-in-cpp/lessons/applying-solid-principles-in-cpp)
+5. [SOLID Design Principles: The Single Responsibility Explained](https://stackify.com/solid-design-principles/)
+6. [SOLID Design Principles: Improve Object-Oriented Code in Python](https://realpython.com/solid-principles-python/)
+7. [A comprehensive guide to understanding the SOLID principles](https://engineering.deptagency.com/guide-solid-principles)
+8. [S.O.L.I.D design principles for everyone : r/learnprogramming - Reddit](https://www.reddit.com/r/learnprogramming/comments/cr3m01/solid_design_principles_for_everyone/)
+9. [SOLID Principles Explained in 5 Minutes | Clean Code ... - YouTube](https://www.youtube.com/watch?v=WBPxN2C_PNg)

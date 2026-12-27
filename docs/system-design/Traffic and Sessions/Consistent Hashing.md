@@ -1,7 +1,8 @@
 ---
 title: Consistent Hashing
 sidebar_label: Consistent Hashing
-sidebar_position: 3
+sidebar_position: 4
+slug: "/system-design/Consistent Hashing"
 ---
 
 ---
@@ -234,20 +235,18 @@ Architecturally, I use consistent hashing when I care about minimizing churn and
 - “Where would you use it in a microservices system?”  
   → Cache sharding, session routing, tenant partitioning, queue partitioning, or sticky routing.
 
-Would you like the next topic to be **sharding**, **load balancers**, or **partitioning strategy**?
-
 ### 13. Sources
 
-[1] Consistent Hashing for System Design Interviews https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing
-[2] Consistent hashing - Reducing the Scope of Impact with Cell-Based ... https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/consistent-hashing.html
-[3] Consistent Hashing - System Design https://www.geeksforgeeks.org/system-design/consistent-hashing/
-[4] Consistent hashing https://en.wikipedia.org/wiki/Consistent_hashing
-[5] Design Consistent Hashing https://bytebytego.com/courses/system-design-interview/design-consistent-hashing
-[6] System Design: Consistent Hashing https://dev.to/karanpratapsingh/system-design-consistent-hashing-1dbl
-[7] Consistent Hashing Explained - by Ashish Pratap Singh https://blog.algomaster.io/p/consistent-hashing-explained
-[8] Consistent Hashing | System Design https://algomaster.io/learn/system-design/consistent-hashing
-[9] Consistent Hashing: Easy Explanation for System Design ... https://www.youtube.com/watch?v=vccwdhfqIrI
-[10] Consistent Hashing: Even Load Distribution & Skewed Load Problem https://www.linkedin.com/pulse/consistent-hashing-even-load-distribution-skewed-problem-prateek
-[11] Scalable Load Balancing with Consistent Hashing https://dev.to/_a_m_a_n_pandey/scalable-load-balancing-with-consistent-hashing-d52
-[12] Consistent hashing algorithm https://highscalability.com/consistent-hashing-algorithm/
-[13] Consistent Hashing | System Design https://www.karanpratapsingh.com/courses/system-design/consistent-hashing
+1. [Consistent Hashing for System Design Interviews](https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing)
+2. [Consistent hashing - Reducing the Scope of Impact with Cell-Based ...](https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/consistent-hashing.html)
+3. [Consistent Hashing - System Design](https://www.geeksforgeeks.org/system-design/consistent-hashing/)
+4. [Consistent hashing](https://en.wikipedia.org/wiki/Consistent_hashing)
+5. [Design Consistent Hashing](https://bytebytego.com/courses/system-design-interview/design-consistent-hashing)
+6. [System Design: Consistent Hashing](https://dev.to/karanpratapsingh/system-design-consistent-hashing-1dbl)
+7. [Consistent Hashing Explained - by Ashish Pratap Singh](https://blog.algomaster.io/p/consistent-hashing-explained)
+8. [Consistent Hashing | System Design](https://algomaster.io/learn/system-design/consistent-hashing)
+9. [Consistent Hashing: Easy Explanation for System Design ...](https://www.youtube.com/watch?v=vccwdhfqIrI)
+10. [Consistent Hashing: Even Load Distribution & Skewed Load Problem](https://www.linkedin.com/pulse/consistent-hashing-even-load-distribution-skewed-problem-prateek)
+11. [Scalable Load Balancing with Consistent Hashing](https://dev.to/_a_m_a_n_pandey/scalable-load-balancing-with-consistent-hashing-d52)
+12. [Consistent hashing algorithm](https://highscalability.com/consistent-hashing-algorithm/)
+13. [Consistent Hashing | System Design](https://www.karanpratapsingh.com/courses/system-design/consistent-hashing)

@@ -247,14 +247,14 @@ Elastic Pools are not a universal cost-saving mechanism:
 
 ## Sources
 
-[1] Manage Multiple Databases with Elastic Pools - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-pool-overview?view=azuresql
-[2] What is the Azure SQL Database service? - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql
-[3] Pricing - Azure SQL Database Elastic Pool https://azure.microsoft.com/en-us/pricing/details/azure-sql-database/elastic/
-[4] Manage elastic pools - Azure SQL Database | Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-pool-manage?view=azuresql
-[5] Azure SQL Database elastic pools now generally available https://azure.microsoft.com/en-us/blog/azure-sql-database-elastic-pools-now-generally-available/
-[6] Elastic Jobs Overview - Azure SQL Database | Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql
-[7] Scale Resources - Azure SQL Database & Azure SQL Managed ... https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql
-[8] Hyperscale elastic pools overview - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-elastic-pool-overview?view=azuresql
-[9] Azure Elastic Pool with Azure SQL Databases and MySQL databases https://stackoverflow.com/questions/68316633/azure-elastic-pool-with-azure-sql-databases-and-mysql-databases
-[10] Understanding Elastic Pools in Azure SQL Database ... - Cert Library https://www.certlibrary.com/blog/understanding-the-key-differences-between-elastic-pools-and-elastic-queries-in-azure-sql-database/
-[11] Database performance and scalability with Azure SQL ... - YouTube https://www.youtube.com/watch?v=Zhj_EiUEaFk
+1. [Manage Multiple Databases with Elastic Pools - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-pool-overview?view=azuresql)
+2. [What is the Azure SQL Database service? - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)
+3. [Pricing - Azure SQL Database Elastic Pool](https://azure.microsoft.com/en-us/pricing/details/azure-sql-database/elastic/)
+4. [Manage elastic pools - Azure SQL Database | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-pool-manage?view=azuresql)
+5. [Azure SQL Database elastic pools now generally available](https://azure.microsoft.com/en-us/blog/azure-sql-database-elastic-pools-now-generally-available/)
+6. [Elastic Jobs Overview - Azure SQL Database | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql)
+7. [Scale Resources - Azure SQL Database & Azure SQL Managed ...](https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql)
+8. [Hyperscale elastic pools overview - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-elastic-pool-overview?view=azuresql)
+9. [Azure Elastic Pool with Azure SQL Databases and MySQL databases](https://stackoverflow.com/questions/68316633/azure-elastic-pool-with-azure-sql-databases-and-mysql-databases)
+10. [Understanding Elastic Pools in Azure SQL Database ... - Cert Library](https://www.certlibrary.com/blog/understanding-the-key-differences-between-elastic-pools-and-elastic-queries-in-azure-sql-database/)
+11. [Database performance and scalability with Azure SQL ... - YouTube](https://www.youtube.com/watch?v=Zhj_EiUEaFk)

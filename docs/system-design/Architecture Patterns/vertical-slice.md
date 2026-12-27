@@ -1,7 +1,7 @@
 ---
 title: Vertical Slice Software Architecture
 sidebar_label: Vertical Slice
-sidebar_position: 1
+sidebar_position: 3
 ---
 
 Vertical slice architecture is a way of organizing software by **feature or use case** instead of by technical layer. Each slice contains everything needed to implement one piece of functionality, such as API, business logic, validation, and data access.[1][2][3][4][5][6]
@@ -153,20 +153,18 @@ It may be less compelling for very small apps, or for domains where a classic la
 
 Vertical slice architecture organizes software by **feature or use case** instead of by technical layers. Each slice contains all the code needed for that feature—API, validation, business logic, and data access—so a change is usually localized to one area. The goal is to maximize cohesion within a slice and minimize coupling between slices, which makes the system easier to understand, test, and evolve. It also pairs well with CQRS because commands and queries can be modeled as independent slices.[6][8][3][4][5]
 
-Would you like the next topic to be **vertical slice vs clean architecture** or **vertical slice vs layered architecture**?
-
 ## Sources
 
-[1] Vertical Slice Architecture: The Best Ways to Structure Your Project https://www.reddit.com/r/dotnet/comments/1eo7uhk/vertical_slice_architecture_the_best_ways_to/
-[2] Vertical Slice Architecture https://www.bensampica.com/blog/verticalslice/
-[3] Vertical Slice Architecture | API Template Pack https://www.apitemplatepack.com/docs/introduction/vertical-slice/
-[4] Vertical slice explained for 2026: build better features faster https://monday.com/blog/rnd/vertical-slice/
-[5] Vertical Slice Architecture https://milanjovanovic.tech/blog/vertical-slice-architecture
-[6] Vertical Slice Architecture https://www.jimmybogard.com/vertical-slice-architecture/
-[7] Vertical Slice Architecture Is Easier Than You Think https://milanjovanovic.tech/blog/vertical-slice-architecture-is-easier-than-you-think
-[8] Vertical slice https://en.wikipedia.org/wiki/Vertical_slice
-[9] 7 Reasons Why I Favour Feature Slices https://dev.to/dchowitz/7-reasons-why-i-favour-feature-slices-4kl3
-[10] Vertical slice architecture pros and cons : r/ExperiencedDevs https://www.reddit.com/r/ExperiencedDevs/comments/1m1v5pv/vertical_slice_architecture_pros_and_cons/
-[11] Tired of Layers? Vertical Slice Architecture to the rescue! https://www.youtube.com/watch?v=lsddiYwWaOQ
-[12] My thoughts on Vertical Slices, CQRS, Semantic Diffusion and other fancy ... https://www.architecture-weekly.com/p/my-thoughts-on-vertical-slices-cqrs
-[13] What is the difference between Vertical Slice Architecture and Feature-Based Architecture https://softwareengineering.stackexchange.com/questions/459214/what-is-the-difference-between-vertical-slice-architecture-and-feature-based-arc
+1. [Vertical Slice Architecture: The Best Ways to Structure Your Project](https://www.reddit.com/r/dotnet/comments/1eo7uhk/vertical_slice_architecture_the_best_ways_to/)
+2. [Vertical Slice Architecture](https://www.bensampica.com/blog/verticalslice/)
+3. [Vertical Slice Architecture | API Template Pack](https://www.apitemplatepack.com/docs/introduction/vertical-slice/)
+4. [Vertical slice explained for 2026: build better features faster](https://monday.com/blog/rnd/vertical-slice/)
+5. [Vertical Slice Architecture](https://milanjovanovic.tech/blog/vertical-slice-architecture)
+6. [Vertical Slice Architecture](https://www.jimmybogard.com/vertical-slice-architecture/)
+7. [Vertical Slice Architecture Is Easier Than You Think](https://milanjovanovic.tech/blog/vertical-slice-architecture-is-easier-than-you-think)
+8. [Vertical slice](https://en.wikipedia.org/wiki/Vertical_slice)
+9. [7 Reasons Why I Favour Feature Slices](https://dev.to/dchowitz/7-reasons-why-i-favour-feature-slices-4kl3)
+10. [Vertical slice architecture pros and cons : r/ExperiencedDevs](https://www.reddit.com/r/ExperiencedDevs/comments/1m1v5pv/vertical_slice_architecture_pros_and_cons/)
+11. [Tired of Layers? Vertical Slice Architecture to the rescue!](https://www.youtube.com/watch?v=lsddiYwWaOQ)
+12. [My thoughts on Vertical Slices, CQRS, Semantic Diffusion and other fancy ...](https://www.architecture-weekly.com/p/my-thoughts-on-vertical-slices-cqrs)
+13. [What is the difference between Vertical Slice Architecture and Feature-Based Architecture](https://softwareengineering.stackexchange.com/questions/459214/what-is-the-difference-between-vertical-slice-architecture-and-feature-based-arc)

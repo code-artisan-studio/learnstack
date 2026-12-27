@@ -2,6 +2,7 @@
 title: Service Discovery
 sidebar_label: Service Discovery
 sidebar_position: 3
+slug: "/system-design/Service Discovery"
 ---
 
 ---
@@ -248,20 +249,18 @@ I use service discovery in microservices and containerized systems because it ma
 - “How does Kubernetes do it?”  
   → Through service objects, DNS, and optionally proxies/meshes.
 
-Would you like the next topic to be **service discovery vs load balancing**, **service registry**, or **Kubernetes service discovery**?
-
 ### 13. Sources
 
-[1] What Is Service Discovery? - System Design https://systemdesign.one/what-is-service-discovery/
-[2] Service Discovery in Distributed Systems https://www.geeksforgeeks.org/system-design/service-discovery-in-distributed-systems/
-[3] Service Discovery and Service Registry in Microservices https://www.geeksforgeeks.org/java/service-discovery-and-service-registry-in-microservices/
-[4] Understanding Service Discovery for Microservices ... https://konghq.com/blog/learning-center/service-discovery-in-a-microservices-architecture
-[5] Service Discovery in Microservices https://www.baeldung.com/cs/service-discovery-microservices
-[6] Microservices: Service Discovery Patterns and 3 Ways to ... https://www.solo.io/topics/microservices/microservices-service-discovery
-[7] What is service discovery, and why do you need it? https://stackoverflow.com/questions/37148836/what-is-service-discovery-and-why-do-you-need-it
-[8] Pattern: Server-side service discovery https://microservices.io/patterns/server-side-discovery.html
-[9] What Is Service Discovery in Microservices https://api7.ai/blog/what-is-service-discovery-in-microservices
-[10] YouTube https://www.youtube.com/watch?v=ecuEkmFs5Vk
-[11] Microservice Service Discovery: API Gateway vs ... https://www.gravitee.io/blog/microservices-discovery-api-gateway-vs-service-mesh
-[12] System Design: Service Discovery https://dev.to/karanpratapsingh/system-design-service-discovery-58nn
-[13] Service Discovery | System Design https://algomaster.io/learn/system-design/service-discovery
+1. [What Is Service Discovery? - System Design](https://systemdesign.one/what-is-service-discovery/)
+2. [Service Discovery in Distributed Systems](https://www.geeksforgeeks.org/system-design/service-discovery-in-distributed-systems/)
+3. [Service Discovery and Service Registry in Microservices](https://www.geeksforgeeks.org/java/service-discovery-and-service-registry-in-microservices/)
+4. [Understanding Service Discovery for Microservices ...](https://konghq.com/blog/learning-center/service-discovery-in-a-microservices-architecture)
+5. [Service Discovery in Microservices](https://www.baeldung.com/cs/service-discovery-microservices)
+6. [Microservices: Service Discovery Patterns and 3 Ways to ...](https://www.solo.io/topics/microservices/microservices-service-discovery)
+7. [What is service discovery, and why do you need it?](https://stackoverflow.com/questions/37148836/what-is-service-discovery-and-why-do-you-need-it)
+8. [Pattern: Server-side service discovery](https://microservices.io/patterns/server-side-discovery.html)
+9. [What Is Service Discovery in Microservices](https://api7.ai/blog/what-is-service-discovery-in-microservices)
+10. [YouTube](https://www.youtube.com/watch?v=ecuEkmFs5Vk)
+11. [Microservice Service Discovery: API Gateway vs ...](https://www.gravitee.io/blog/microservices-discovery-api-gateway-vs-service-mesh)
+12. [System Design: Service Discovery](https://dev.to/karanpratapsingh/system-design-service-discovery-58nn)
+13. [Service Discovery | System Design](https://algomaster.io/learn/system-design/service-discovery)

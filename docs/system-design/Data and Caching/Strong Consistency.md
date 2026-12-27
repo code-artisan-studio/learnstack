@@ -2,6 +2,7 @@
 title: Strong Consistency
 sidebar_label: Strong Consistency
 sidebar_position: 3
+slug: "/system-design/Strong Consistency"
 ---
 
 ---
@@ -238,21 +239,19 @@ I use strong consistency for correctness-critical workloads like payments, inven
 - “When would you choose eventual consistency instead?”  
   → For scale, availability, or user experiences that can tolerate temporary staleness.
 
-Would you like the next topic to be **CAP theorem**, **linearizability vs sequential consistency**, or **consistency vs availability trade-offs**?
-
 ### 13. Sources
 
-[1] Implementing strong consistency in distributed database ... https://aerospike.com/blog/implementing-strong-consistency-in-distributed-database-systems/
-[2] Strong Consistency in System Design https://www.geeksforgeeks.org/system-design/strong-consistency-in-system-design/
-[3] Consistency in System Design https://www.geeksforgeeks.org/system-design/consistency-in-system-design/
-[4] What are Consistency Models? Definition & FAQs https://www.scylladb.com/glossary/consistency-models/
-[5] Ensuring Data Consistency in Distributed Systems https://www.pingcap.com/article/ensuring-data-consistency-in-distributed-systems/
-[6] What is Strong Consistency? https://www.dremio.com/wiki/strong-consistency/
-[7] Strong Consistency vs Eventual Consistency https://systemdesignschool.io/blog/eventual-consistency-vs-strong-consistency
-[8] Navigating Consistency in Distributed Systems: Choosing ... https://hazelcast.com/blog/navigating-consistency-in-distributed-systems-choosing-the-right-trade-offs/
-[9] Consistency Patterns - System Design https://systemdesign.one/consistency-patterns/
-[10] Eventual Consistency vs. Strong Eventual Consistency vs. ... https://www.baeldung.com/cs/eventual-consistency-vs-strong-eventual-consistency-vs-strong-consistency
-[11] Data Consistency | Strong Consistency vs. Eventual ... https://www.youtube.com/watch?v=WZqGS-wczaY
-[12] Why Eventual Consistency is Preferred in Distributed ... https://arpitbhayani.me/blogs/eventual-consistency/
-[13] Consistency Guarantees in Distributed Systems ... - Kousik Nath https://codeburst.io/consistency-guarantees-in-distributed-systems-explained-simply-720caa034116
-[14] Is it possible to get strong consistency in a distributed ... https://stackoverflow.com/questions/61116460/is-it-possible-to-get-strong-consistency-in-a-distributed-system
+1. [Implementing strong consistency in distributed database ...](https://aerospike.com/blog/implementing-strong-consistency-in-distributed-database-systems/)
+2. [Strong Consistency in System Design](https://www.geeksforgeeks.org/system-design/strong-consistency-in-system-design/)
+3. [Consistency in System Design](https://www.geeksforgeeks.org/system-design/consistency-in-system-design/)
+4. [What are Consistency Models? Definition & FAQs](https://www.scylladb.com/glossary/consistency-models/)
+5. [Ensuring Data Consistency in Distributed Systems](https://www.pingcap.com/article/ensuring-data-consistency-in-distributed-systems/)
+6. [What is Strong Consistency?](https://www.dremio.com/wiki/strong-consistency/)
+7. [Strong Consistency vs Eventual Consistency](https://systemdesignschool.io/blog/eventual-consistency-vs-strong-consistency)
+8. [Navigating Consistency in Distributed Systems: Choosing ...](https://hazelcast.com/blog/navigating-consistency-in-distributed-systems-choosing-the-right-trade-offs/)
+9. [Consistency Patterns - System Design](https://systemdesign.one/consistency-patterns/)
+10. [Eventual Consistency vs. Strong Eventual Consistency vs. ...](https://www.baeldung.com/cs/eventual-consistency-vs-strong-eventual-consistency-vs-strong-consistency)
+11. [Data Consistency | Strong Consistency vs. Eventual ...](https://www.youtube.com/watch?v=WZqGS-wczaY)
+12. [Why Eventual Consistency is Preferred in Distributed ...](https://arpitbhayani.me/blogs/eventual-consistency/)
+13. [Consistency Guarantees in Distributed Systems ... - Kousik Nath](https://codeburst.io/consistency-guarantees-in-distributed-systems-explained-simply-720caa034116)
+14. [Is it possible to get strong consistency in a distributed ...](https://stackoverflow.com/questions/61116460/is-it-possible-to-get-strong-consistency-in-a-distributed-system)

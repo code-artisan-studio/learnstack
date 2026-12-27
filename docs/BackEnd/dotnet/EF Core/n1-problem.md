@@ -315,13 +315,13 @@ For very large workloads, consider provider-specific bulk operations or a dedica
 
 ## Sources
 
-[1] Select N+1 in next Entity Framework https://stackoverflow.com/questions/5070013/select-n1-in-next-entity-framework
-[2] How to Fix the EF Core N+1 Query Problem https://www.c-sharpcorner.com/article/how-to-fix-the-ef-core-n1-query-problem/
-[3] Entity Framework Core 7: N+1 Queries Problem https://www.thinktecture.com/en/entity-framework-core/entity-framework-core7-n1-queries-problem/
-[4] Eager, Lazy and Explicit Loading with Entity Framework Core https://blog.jetbrains.com/dotnet/2023/09/21/eager-lazy-and-explicit-loading-with-entity-framework-core/
-[5] The N+1 Query Problem in EF Core: Detection, Diagnosis ... https://www.woodruff.dev/the-n1-query-problem-in-ef-core/
-[6] Loading Related Data - EF Core - Microsoft Learn https://learn.microsoft.com/en-us/ef/core/querying/related-data/
-[7] How to fix N+1 queries in EF Core and boost performance https://www.linkedin.com/posts/milan-jovanovic_your-foreach-loop-might-be-killing-your-ef-activity-7362166186458947584-cEOe
-[8] Eager , Lazy and explicit loading in EF6 - Stack Overflow https://stackoverflow.com/questions/34627865/eager-lazy-and-explicit-loading-in-ef6
-[9] Lazy vs Eager Loading — What's Silently Killing Performance? https://learnixo.io/blog/dotnet-efcore-loading-strategies
-[10] N+1 query problem : what it is, why it hurts performance ... https://www.reddit.com/r/programming/comments/1mggpu5/n1_query_problem_what_it_is_why_it_hurts/
+1. [Select N+1 in next Entity Framework](https://stackoverflow.com/questions/5070013/select-n1-in-next-entity-framework)
+2. [How to Fix the EF Core N+1 Query Problem](https://www.c-sharpcorner.com/article/how-to-fix-the-ef-core-n1-query-problem/)
+3. [Entity Framework Core 7: N+1 Queries Problem](https://www.thinktecture.com/en/entity-framework-core/entity-framework-core7-n1-queries-problem/)
+4. [Eager, Lazy and Explicit Loading with Entity Framework Core](https://blog.jetbrains.com/dotnet/2023/09/21/eager-lazy-and-explicit-loading-with-entity-framework-core/)
+5. [The N+1 Query Problem in EF Core: Detection, Diagnosis ...](https://www.woodruff.dev/the-n1-query-problem-in-ef-core/)
+6. [Loading Related Data - EF Core - Microsoft Learn](https://learn.microsoft.com/en-us/ef/core/querying/related-data/)
+7. [How to fix N+1 queries in EF Core and boost performance](https://www.linkedin.com/posts/milan-jovanovic_your-foreach-loop-might-be-killing-your-ef-activity-7362166186458947584-cEOe)
+8. [Eager , Lazy and explicit loading in EF6 - Stack Overflow](https://stackoverflow.com/questions/34627865/eager-lazy-and-explicit-loading-in-ef6)
+9. [Lazy vs Eager Loading — What's Silently Killing Performance?](https://learnixo.io/blog/dotnet-efcore-loading-strategies)
+10. [N+1 query problem : what it is, why it hurts performance ...](https://www.reddit.com/r/programming/comments/1mggpu5/n1_query_problem_what_it_is_why_it_hurts/)

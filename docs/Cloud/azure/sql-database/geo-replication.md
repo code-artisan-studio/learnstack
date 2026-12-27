@@ -274,13 +274,13 @@ Microsoft’s configuration guidance specifically notes that server logins and f
 
 ## Sources
 
-[1] Tutorial: Geo-replication & failover in portal - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-configure-portal?view=azuresql
-[2] Failover Groups Overview & Best Practices - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-sql-db?view=azuresql
-[3] Active Geo-Replication - Azure SQL Database | Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-overview?view=azuresql
-[4] Failover groups or Geo-Replication - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/37772/failover-groups-or-geo-replication
-[5] Azure SQL Database Disaster recovery - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/1661517/azure-sql-database-disaster-recovery
-[6] Configure a Failover Group - Azure SQL Database | Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-configure-sql-db?view=azuresql
-[7] Azure SQL Failover Group cannot add database after geo ... https://learn.microsoft.com/en-us/answers/questions/5668835/azure-sql-failover-group-cannot-add-database-after
-[8] Geo-distributed Auto-failover Groups with Read-scale in Azure SQL ... https://learn.microsoft.com/en-us/shows/azure-sql-for-beginners/demo-geo-distributed-auto-failover-groups-with-read-scale-in-azure-sql-52-of-61
-[9] Geo Replication,Failover Group and DB Copy, DB backup and restore https://learn.microsoft.com/en-us/answers/questions/2153024/geo-replication-failover-group-and-db-copy-db-back
-[10] Geo-replication and Auto-failover Groups in Azure SQL - YouTube https://www.youtube.com/watch?v=oJCwbllnrwY
+1. [Tutorial: Geo-replication & failover in portal - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-configure-portal?view=azuresql)
+2. [Failover Groups Overview & Best Practices - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-sql-db?view=azuresql)
+3. [Active Geo-Replication - Azure SQL Database | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-overview?view=azuresql)
+4. [Failover groups or Geo-Replication - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/37772/failover-groups-or-geo-replication)
+5. [Azure SQL Database Disaster recovery - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/1661517/azure-sql-database-disaster-recovery)
+6. [Configure a Failover Group - Azure SQL Database | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-configure-sql-db?view=azuresql)
+7. [Azure SQL Failover Group cannot add database after geo ...](https://learn.microsoft.com/en-us/answers/questions/5668835/azure-sql-failover-group-cannot-add-database-after)
+8. [Geo-distributed Auto-failover Groups with Read-scale in Azure SQL ...](https://learn.microsoft.com/en-us/shows/azure-sql-for-beginners/demo-geo-distributed-auto-failover-groups-with-read-scale-in-azure-sql-52-of-61)
+9. [Geo Replication,Failover Group and DB Copy, DB backup and restore](https://learn.microsoft.com/en-us/answers/questions/2153024/geo-replication-failover-group-and-db-copy-db-back)
+10. [Geo-replication and Auto-failover Groups in Azure SQL - YouTube](https://www.youtube.com/watch?v=oJCwbllnrwY)

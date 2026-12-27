@@ -139,20 +139,18 @@ It may be less ideal for:
 
 Layered software architecture is a design style that divides an application into horizontal layers such as presentation, business logic, and data access. Each layer has a distinct responsibility and usually only talks to adjacent layers, which creates separation of concerns and makes the system easier to reason about. The presentation layer handles input and output, the business layer contains the rules and workflows, and the data layer handles persistence. It is simple and widely used, but it can become tightly coupled or overly rigid if the layer boundaries are not enforced well.[4][8][1][3][5][6][10]
 
-Would you like the next topic to be **layered vs clean architecture** or **layered vs vertical slice architecture**?
-
 ## Sources
 
-[1] What Is Three-Tier Architecture? https://www.ibm.com/think/topics/three-tier-architecture
-[2] Understanding the Layered Architecture Pattern https://dev.to/yasmine_ddec94f4d4/understanding-the-layered-architecture-pattern-a-comprehensive-guide-1e2j
-[3] Layered Architecture: Building Scalable & Maintainable ... https://bitloops.com/docs/bitloops-language/learning/software-architecture/layered-architecture
-[4] Understanding Layered Software Architecture https://systemdesignschool.io/blog/layered-software-architecture
-[5] Layered Architecture: The Traditional N-Tier Pattern https://bitloops.com/resources/software-architecture/layered-architecture
-[6] Presentation Domain Data Layering https://martinfowler.com/bliki/PresentationDomainDataLayering.html
-[7] Software Architectural Patterns in System Design https://www.geeksforgeeks.org/system-design/design-patterns-architecture/
-[8] What Are the 5 Primary Layers in Software Architecture? https://www.indeed.com/career-advice/career-development/what-are-the-layers-in-software-architecture
-[9] 3 Layer Architecture: Key Benefits and Modern Advantages https://vfunction.com/blog/the-benefits-of-a-three-layered-application-architecture/
-[10] What is layered architecture and when and why should you use layered ... https://www.reddit.com/r/SoftwareEngineering/comments/98b60y/what_is_layered_architecture_and_when_and_why/
-[11] domain driven design - Confusion about layered architecture https://softwareengineering.stackexchange.com/questions/414463/confusion-about-layered-architecture
-[12] 5 essential patterns of software architecture https://www.redhat.com/en/blog/5-essential-patterns-software-architecture
-[13] All Major Software Architecture Patterns Explained in 7 Minutes https://www.reddit.com/r/programming/comments/15w3fjg/all_major_software_architecture_patterns/
+1. [What Is Three-Tier Architecture?](https://www.ibm.com/think/topics/three-tier-architecture)
+2. [Understanding the Layered Architecture Pattern](https://dev.to/yasmine_ddec94f4d4/understanding-the-layered-architecture-pattern-a-comprehensive-guide-1e2j)
+3. [Layered Architecture: Building Scalable & Maintainable ...](https://bitloops.com/docs/bitloops-language/learning/software-architecture/layered-architecture)
+4. [Understanding Layered Software Architecture](https://systemdesignschool.io/blog/layered-software-architecture)
+5. [Layered Architecture: The Traditional N-Tier Pattern](https://bitloops.com/resources/software-architecture/layered-architecture)
+6. [Presentation Domain Data Layering](https://martinfowler.com/bliki/PresentationDomainDataLayering.html)
+7. [Software Architectural Patterns in System Design](https://www.geeksforgeeks.org/system-design/design-patterns-architecture/)
+8. [What Are the 5 Primary Layers in Software Architecture?](https://www.indeed.com/career-advice/career-development/what-are-the-layers-in-software-architecture)
+9. [3 Layer Architecture: Key Benefits and Modern Advantages](https://vfunction.com/blog/the-benefits-of-a-three-layered-application-architecture/)
+10. [What is layered architecture and when and why should you use layered ...](https://www.reddit.com/r/SoftwareEngineering/comments/98b60y/what_is_layered_architecture_and_when_and_why/)
+11. [domain driven design - Confusion about layered architecture](https://softwareengineering.stackexchange.com/questions/414463/confusion-about-layered-architecture)
+12. [5 essential patterns of software architecture](https://www.redhat.com/en/blog/5-essential-patterns-software-architecture)
+13. [All Major Software Architecture Patterns Explained in 7 Minutes](https://www.reddit.com/r/programming/comments/15w3fjg/all_major_software_architecture_patterns/)

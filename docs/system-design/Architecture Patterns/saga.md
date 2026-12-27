@@ -1,7 +1,7 @@
 ---
 title: Saga Software Architecture
 sidebar_label: Saga
-sidebar_position: 1
+sidebar_position: 12
 ---
 
 Saga software architecture is a pattern for managing **distributed transactions** by breaking one large business transaction into a **sequence of smaller local transactions**, each owned by one service. If one step fails, the system runs **compensating transactions** to undo the earlier successful steps instead of using a single global rollback.[1][2][3][4][5][6]
@@ -187,21 +187,19 @@ This keeps the overall workflow consistent without one giant transaction across 
 
 Saga is a pattern for managing distributed transactions by splitting a business process into a sequence of local transactions across multiple services. Each service commits its own work and then triggers the next step, usually through events or commands. If a later step fails, the saga runs compensating transactions to undo earlier work. There are two common implementations: **choreography**, where services react to events with no central controller, and **orchestration**, where a saga orchestrator directs each step. Saga is used when you need business consistency across services without relying on two-phase commit or distributed locking.[5][1][2][3][4][6]
 
-Would you like the next topic to be **saga vs two-phase commit** or **saga choreography vs orchestration**?
-
 ## Sources
 
-[1] Pattern: Saga https://microservices.io/patterns/data/saga.html
-[2] Saga choreography pattern - AWS Prescriptive Guidance https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-choreography.html
-[3] SAGA Design Pattern https://www.geeksforgeeks.org/system-design/saga-design-pattern/
-[4] Saga Design Pattern - Azure Architecture Center https://learn.microsoft.com/en-us/azure/architecture/patterns/saga
-[5] Saga Pattern in Microservices https://www.baeldung.com/cs/saga-pattern-microservices
-[6] Saga Pattern in Distributed Systems https://orkes.io/blog/saga-pattern-in-distributed-systems
-[7] Managing Distributed Transactions with the Saga Pattern https://dev.to/willvelida/the-saga-pattern-3o7p
-[8] Saga Pattern in Microservices: A Mastery Guide https://temporal.io/blog/mastering-saga-patterns-for-distributed-transactions-in-microservices
-[9] Saga Orchestration vs Choreography https://temporal.io/blog/to-choreograph-or-orchestrate-your-saga-that-is-the-question
-[10] The Saga Pattern in Microservices | Orchestration VS ... https://www.youtube.com/watch?v=7xred44h4s0
-[11] Saga Pattern Demystified: Orchestration vs Choreography https://blog.bytebytego.com/p/saga-pattern-demystified-orchestration
-[12] Has anyone implemented the Saga Pattern in a real-world ... https://www.reddit.com/r/softwarearchitecture/comments/1lh7z3b/beginner_question_has_anyone_implemented_the_saga/
-[13] What is Saga Pattern in Distributed Systems? https://www.reddit.com/r/programming/comments/1ivk7x9/what_is_saga_pattern_in_distributed_systems/
-[14] Saga Pattern | Distributed Transactions | Microservices https://www.youtube.com/watch?v=d2z78guUR4g
+1. [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
+2. [Saga choreography pattern - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-choreography.html)
+3. [SAGA Design Pattern](https://www.geeksforgeeks.org/system-design/saga-design-pattern/)
+4. [Saga Design Pattern - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga)
+5. [Saga Pattern in Microservices](https://www.baeldung.com/cs/saga-pattern-microservices)
+6. [Saga Pattern in Distributed Systems](https://orkes.io/blog/saga-pattern-in-distributed-systems)
+7. [Managing Distributed Transactions with the Saga Pattern](https://dev.to/willvelida/the-saga-pattern-3o7p)
+8. [Saga Pattern in Microservices: A Mastery Guide](https://temporal.io/blog/mastering-saga-patterns-for-distributed-transactions-in-microservices)
+9. [Saga Orchestration vs Choreography](https://temporal.io/blog/to-choreograph-or-orchestrate-your-saga-that-is-the-question)
+10. [The Saga Pattern in Microservices | Orchestration VS ...](https://www.youtube.com/watch?v=7xred44h4s0)
+11. [Saga Pattern Demystified: Orchestration vs Choreography](https://blog.bytebytego.com/p/saga-pattern-demystified-orchestration)
+12. [Has anyone implemented the Saga Pattern in a real-world ...](https://www.reddit.com/r/softwarearchitecture/comments/1lh7z3b/beginner_question_has_anyone_implemented_the_saga/)
+13. [What is Saga Pattern in Distributed Systems?](https://www.reddit.com/r/programming/comments/1ivk7x9/what_is_saga_pattern_in_distributed_systems/)
+14. [Saga Pattern | Distributed Transactions | Microservices](https://www.youtube.com/watch?v=d2z78guUR4g)

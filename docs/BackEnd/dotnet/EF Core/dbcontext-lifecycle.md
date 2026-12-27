@@ -188,10 +188,10 @@ Your application should still treat every injected context as short-lived. When 
 
 ## Sources
 
-[1] DbContext Lifetime, Configuration, and Initialization https://learn.microsoft.com/en-us/ef/core/dbcontext-configuration/
-[2] EF Core DbSet https://www.learnentityframeworkcore.com/dbset
-[3] How should I manage DbContext Lifetime in MVC Core? https://stackoverflow.com/questions/46412734/how-should-i-manage-dbcontext-lifetime-in-mvc-core
-[4] Deciphering the DbContext Lifecycle in EF Core https://dev.to/dotsharpfx/the-art-of-state-management-deciphering-the-dbcontext-lifecycle-in-ef-core-35am
-[5] How To Manage EF Core DbContext Lifetime https://antondevtips.com/blog/how-to-manage-ef-core-dbcontext-lifetime
-[6] DbContext Configuration and Lifetime - EF Core Architecture ... https://www.youtube.com/watch?v=NPgFlqXPbK8
-[7] Having problems understanding DbContext and how it works https://www.reddit.com/r/dotnet/comments/1cs1ii9/having_problems_understanding_dbcontext_and_how/
+1. [DbContext Lifetime, Configuration, and Initialization](https://learn.microsoft.com/en-us/ef/core/dbcontext-configuration/)
+2. [EF Core DbSet](https://www.learnentityframeworkcore.com/dbset)
+3. [How should I manage DbContext Lifetime in MVC Core?](https://stackoverflow.com/questions/46412734/how-should-i-manage-dbcontext-lifetime-in-mvc-core)
+4. [Deciphering the DbContext Lifecycle in EF Core](https://dev.to/dotsharpfx/the-art-of-state-management-deciphering-the-dbcontext-lifecycle-in-ef-core-35am)
+5. [How To Manage EF Core DbContext Lifetime](https://antondevtips.com/blog/how-to-manage-ef-core-dbcontext-lifetime)
+6. [DbContext Configuration and Lifetime - EF Core Architecture ...](https://www.youtube.com/watch?v=NPgFlqXPbK8)
+7. [Having problems understanding DbContext and how it works](https://www.reddit.com/r/dotnet/comments/1cs1ii9/having_problems_understanding_dbcontext_and_how/)

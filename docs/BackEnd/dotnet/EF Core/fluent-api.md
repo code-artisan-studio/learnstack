@@ -251,13 +251,13 @@ When you run `Add-Migration`, EF Core compares this model with the prior migrati
 
 ## Sources
 
-[1] Creating and Configuring a Model - EF Core https://learn.microsoft.com/en-us/ef/core/modeling/
-[2] Fluent API in Entity Framework Core https://www.entityframeworktutorial.net/efcore/fluent-api-in-entity-framework-core.aspx
-[3] Fluent API Configuration https://www.learnentityframeworkcore.com/configuration/fluent-api
-[4] EF Core Mapping EntityTypeConfiguration https://stackoverflow.com/questions/26957519/ef-core-mapping-entitytypeconfiguration
-[5] Configuring Entities with Fluent API in EF Core 10 https://codewithmukesh.com/blog/fluent-api-entity-configuration-efcore/
-[6] Data Annotation vs Fluent API : r/dotnet - Reddit https://www.reddit.com/r/dotnet/comments/1ioe0dh/data_annotation_vs_fluent_api/
-[7] What is Entity Framework fluent api? - Stack Overflow https://stackoverflow.com/questions/6332340/what-is-entity-framework-fluent-api
-[8] Fluent API - Configuring and Mapping Properties and Types https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties
-[9] The Fluent API - Entity Framework Core Part 9 - YouTube https://www.youtube.com/watch?v=7M501P-23Jg
-[10] Fluent API with Entity Framework Core with Example https://www.youtube.com/watch?v=OWN9e2FjO4k
+1. [Creating and Configuring a Model - EF Core](https://learn.microsoft.com/en-us/ef/core/modeling/)
+2. [Fluent API in Entity Framework Core](https://www.entityframeworktutorial.net/efcore/fluent-api-in-entity-framework-core.aspx)
+3. [Fluent API Configuration](https://www.learnentityframeworkcore.com/configuration/fluent-api)
+4. [EF Core Mapping EntityTypeConfiguration](https://stackoverflow.com/questions/26957519/ef-core-mapping-entitytypeconfiguration)
+5. [Configuring Entities with Fluent API in EF Core 10](https://codewithmukesh.com/blog/fluent-api-entity-configuration-efcore/)
+6. [Data Annotation vs Fluent API : r/dotnet - Reddit](https://www.reddit.com/r/dotnet/comments/1ioe0dh/data_annotation_vs_fluent_api/)
+7. [What is Entity Framework fluent api? - Stack Overflow](https://stackoverflow.com/questions/6332340/what-is-entity-framework-fluent-api)
+8. [Fluent API - Configuring and Mapping Properties and Types](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties)
+9. [The Fluent API - Entity Framework Core Part 9 - YouTube](https://www.youtube.com/watch?v=7M501P-23Jg)
+10. [Fluent API with Entity Framework Core with Example](https://www.youtube.com/watch?v=OWN9e2FjO4k)

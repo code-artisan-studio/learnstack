@@ -217,12 +217,12 @@ Annotations are concise and convenient for simple applications. Fluent API is us
 
 ## Sources
 
-[1] Mapping attributes (aka Data Annotations) for relationships https://learn.microsoft.com/en-us/ef/core/modeling/relationships/mapping-attributes
-[2] Entity Properties - EF Core https://learn.microsoft.com/en-us/ef/core/modeling/entity-properties
-[3] Data Annotation Attributes in EF 6 and EF Core https://www.entityframeworktutorial.net/code-first/dataannotation-in-code-first.aspx
-[4] Data Annotations Attributes https://www.learnentityframeworkcore.com/configuration/data-annotation-attributes
-[5] Creating and Configuring a Model - EF Core https://learn.microsoft.com/en-us/ef/core/modeling/
-[6] Code First Data Annotations - EF6 https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations
-[7] Fluent API in Entity Framework Core https://www.entityframeworktutorial.net/efcore/fluent-api-in-entity-framework-core.aspx
-[8] Data Annotation vs Fluent API : r/dotnet https://www.reddit.com/r/dotnet/comments/1ioe0dh/data_annotation_vs_fluent_api/
-[9] Entity Framework Core Data Annotation Database ... https://stackoverflow.com/questions/42036291/entity-framework-core-data-annotation-database-generated-values
+1. [Mapping attributes (aka Data Annotations) for relationships](https://learn.microsoft.com/en-us/ef/core/modeling/relationships/mapping-attributes)
+2. [Entity Properties - EF Core](https://learn.microsoft.com/en-us/ef/core/modeling/entity-properties)
+3. [Data Annotation Attributes in EF 6 and EF Core](https://www.entityframeworktutorial.net/code-first/dataannotation-in-code-first.aspx)
+4. [Data Annotations Attributes](https://www.learnentityframeworkcore.com/configuration/data-annotation-attributes)
+5. [Creating and Configuring a Model - EF Core](https://learn.microsoft.com/en-us/ef/core/modeling/)
+6. [Code First Data Annotations - EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)
+7. [Fluent API in Entity Framework Core](https://www.entityframeworktutorial.net/efcore/fluent-api-in-entity-framework-core.aspx)
+8. [Data Annotation vs Fluent API : r/dotnet](https://www.reddit.com/r/dotnet/comments/1ioe0dh/data_annotation_vs_fluent_api/)
+9. [Entity Framework Core Data Annotation Database ...](https://stackoverflow.com/questions/42036291/entity-framework-core-data-annotation-database-generated-values)

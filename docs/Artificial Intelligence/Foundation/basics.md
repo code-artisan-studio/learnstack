@@ -349,13 +349,13 @@ NIST’s Generative AI risk-management profile exists because GenAI introduces d
 
 ## Sources
 
-[1] artificial intelligence - Glossary | CSRC https://csrc.nist.gov/glossary/term/artificial_intelligence
-[2] generative artificial intelligence - Glossary | CSRC https://csrc.nist.gov/glossary/term/generative_artificial_intelligence
-[3] Discover the differences between ai, ml and deep learning https://www.sumologic.com/blog/machine-learning-deep-learning
-[4] [PDF] Artificial Intelligence Risk Management Framework: Generative ... https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
-[5] AI Risk Management Framework - NIST https://www.nist.gov/itl/ai-risk-management-framework
-[6] Artificial intelligence | NIST https://www.nist.gov/artificial-intelligence
-[7] Glossary - AIRC - NIST AI Resource Center https://airc.nist.gov/glossary/
-[8] Latest NIST Guidance Identifies Generative AI Risks and ... https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2024/08/new-nist-guidance-on-generative-ai-risks
-[9] Generative Artificial Intelligence Risk & NIST AI RMF - RSI Security https://blog.rsisecurity.com/generative-artificial-intelligence-nist-ai-rmf/
-[10] CSRC Topics - artificial intelligence https://csrc.nist.rip/Topics/Technologies/artificial-intelligence
+1. [artificial intelligence - Glossary | CSRC](https://csrc.nist.gov/glossary/term/artificial_intelligence)
+2. [generative artificial intelligence - Glossary | CSRC](https://csrc.nist.gov/glossary/term/generative_artificial_intelligence)
+3. [Discover the differences between ai, ml and deep learning](https://www.sumologic.com/blog/machine-learning-deep-learning)
+4. [\[PDF\] Artificial Intelligence Risk Management Framework: Generative ...](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+5. [AI Risk Management Framework - NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+6. [Artificial intelligence | NIST](https://www.nist.gov/artificial-intelligence)
+7. [Glossary - AIRC - NIST AI Resource Center](https://airc.nist.gov/glossary/)
+8. [Latest NIST Guidance Identifies Generative AI Risks and ...](https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2024/08/new-nist-guidance-on-generative-ai-risks)
+9. [Generative Artificial Intelligence Risk & NIST AI RMF - RSI Security](https://blog.rsisecurity.com/generative-artificial-intelligence-nist-ai-rmf/)
+10. [CSRC Topics - artificial intelligence](https://csrc.nist.rip/Topics/Technologies/artificial-intelligence)

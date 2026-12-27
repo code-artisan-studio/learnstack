@@ -2,6 +2,7 @@
 title: Backpressure
 sidebar_label: Backpressure
 sidebar_position: 3
+slug: "/system-design/Backpressure"
 ---
 
 ---
@@ -344,13 +345,13 @@ Architecturally, I treat backpressure as a stability mechanism, not just a perfo
 
 ### Sources
 
-[1] Back Pressure in Distributed Systems https://www.geeksforgeeks.org/computer-networks/back-pressure-in-distributed-systems/
-[2] Effective Backpressure Handling in Distributed Systems https://dev.to/devcorner/effective-backpressure-handling-in-distributed-systems-techniques-implementations-and-workflows-16lm
-[3] Backpressure in Distributed Systems - DZone https://dzone.com/articles/backpressure-in-distributed-systems
-[4] Understanding Backpressure in Distributed Data Systems https://www.linkedin.com/pulse/silent-guardian-understanding-backpressure-data-systems-nwabuisi-baghe
-[5] Backpressure – the resisted flow of data through software https://news.ycombinator.com/item?id=29366275
-[6] Handling Backpressure in Software Systems https://dev.to/lovestaco/handling-backpressure-in-software-systems-23m1
-[7] Backpressure in Software Development simply explained https://www.youtube.com/watch?v=3DTSIlj72Qs
-[8] Balancing Back-Pressure in Distributed Systems https://www.linkedin.com/pulse/balancing-back-pressure-distribute-systems-richard-artoul-con6e
-[9] Flow Control in Distributed Streaming Systems Explained https://www.youtube.com/watch?v=Vwb_rliN_2k
-[10] Understanding BackPressure - Intermediate System Design ... https://www.youtube.com/watch?v=8LfwrZROby4&vl=en
+1. [Back Pressure in Distributed Systems](https://www.geeksforgeeks.org/computer-networks/back-pressure-in-distributed-systems/)
+2. [Effective Backpressure Handling in Distributed Systems](https://dev.to/devcorner/effective-backpressure-handling-in-distributed-systems-techniques-implementations-and-workflows-16lm)
+3. [Backpressure in Distributed Systems - DZone](https://dzone.com/articles/backpressure-in-distributed-systems)
+4. [Understanding Backpressure in Distributed Data Systems](https://www.linkedin.com/pulse/silent-guardian-understanding-backpressure-data-systems-nwabuisi-baghe)
+5. [Backpressure – the resisted flow of data through software](https://news.ycombinator.com/item?id=29366275)
+6. [Handling Backpressure in Software Systems](https://dev.to/lovestaco/handling-backpressure-in-software-systems-23m1)
+7. [Backpressure in Software Development simply explained](https://www.youtube.com/watch?v=3DTSIlj72Qs)
+8. [Balancing Back-Pressure in Distributed Systems](https://www.linkedin.com/pulse/balancing-back-pressure-distribute-systems-richard-artoul-con6e)
+9. [Flow Control in Distributed Streaming Systems Explained](https://www.youtube.com/watch?v=Vwb_rliN_2k)
+10. [Understanding BackPressure - Intermediate System Design ...](https://www.youtube.com/watch?v=8LfwrZROby4&vl=en)

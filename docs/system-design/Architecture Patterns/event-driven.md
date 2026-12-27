@@ -1,7 +1,7 @@
 ---
 title: Event Driven Architecture
 sidebar_label: Event Driven
-sidebar_position: 1
+sidebar_position: 9
 ---
 
 Event‑driven architecture (EDA) is a way of building systems where **components communicate by producing and reacting to events (state changes)**, rather than calling each other directly.[1][2][3][4][5][6][7]
@@ -143,15 +143,15 @@ Are you mainly interested in **how to design the events and topics**, or in **wh
 
 ## Sources
 
-[1] Event-Driven Architecture (EDA): A Complete Introduction https://www.confluent.io/learn/event-driven-architecture/
-[2] Event-Driven Architecture Style - Azure https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven
-[3] Event-Driven Architectural Patterns https://blog.bytebytego.com/p/event-driven-architectural-patterns
-[4] Event-Driven Architecture https://aws.amazon.com/event-driven-architecture/
-[5] What Is Event-Driven Architecture? https://www.ibm.com/think/topics/event-driven-architecture
-[6] Event-Driven Architecture(EDA) https://www.geeksforgeeks.org/system-design/event-driven-architecture-system-design/
-[7] Event-driven architecture https://en.wikipedia.org/wiki/Event-driven_architecture
-[8] Best architectural patterns for event-driven systems https://www.gravitee.io/blog/event-driven-architecture-patterns
-[9] A Guide to Event-Driven Architecture Pros and Cons https://solace.com/blog/event-driven-architecture-pros-and-cons/
-[10] How Event Driven Architecture Works (System Design) https://www.youtube.com/watch?v=9E4EXBZnN7U
-[11] Command Query Responsibility Segregation (CQRS) https://www.confluent.io/learn/cqrs/
-[12] Domain-driven design https://en.wikipedia.org/wiki/Domain-driven_design
+1. [Event-Driven Architecture (EDA): A Complete Introduction](https://www.confluent.io/learn/event-driven-architecture/)
+2. [Event-Driven Architecture Style - Azure](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven)
+3. [Event-Driven Architectural Patterns](https://blog.bytebytego.com/p/event-driven-architectural-patterns)
+4. [Event-Driven Architecture](https://aws.amazon.com/event-driven-architecture/)
+5. [What Is Event-Driven Architecture?](https://www.ibm.com/think/topics/event-driven-architecture)
+6. [Event-Driven Architecture(EDA)](https://www.geeksforgeeks.org/system-design/event-driven-architecture-system-design/)
+7. [Event-driven architecture](https://en.wikipedia.org/wiki/Event-driven_architecture)
+8. [Best architectural patterns for event-driven systems](https://www.gravitee.io/blog/event-driven-architecture-patterns)
+9. [A Guide to Event-Driven Architecture Pros and Cons](https://solace.com/blog/event-driven-architecture-pros-and-cons/)
+10. [How Event Driven Architecture Works (System Design)](https://www.youtube.com/watch?v=9E4EXBZnN7U)
+11. [Command Query Responsibility Segregation (CQRS)](https://www.confluent.io/learn/cqrs/)
+12. [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)

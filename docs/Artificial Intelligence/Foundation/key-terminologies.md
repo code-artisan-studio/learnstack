@@ -426,13 +426,13 @@ No. Tokens are tokenizer-defined units, commonly word pieces, punctuation, or wh
 
 ## Sources
 
-[1] Machine Learning Glossary - Google for Developers https://developers.google.com/machine-learning/glossary
-[2] Glossary of Terms | National Telecommunications and Information ... https://www.ntia.gov/issues/artificial-intelligence/ai-accountability-policy-report/glossary-of-terms
-[3] Lexicon - Chief Digital and Artificial Intelligence Office https://www.ai.mil/Lexicon/
-[4] https://en.wikipedia.org/wiki/SOLID
-[5] [PDF] Adversarial Machine Learning: A Taxonomy and Terminology of ... https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf
-[6] [PDF] Adversarial Machine Learning - NIST Technical Series Publications https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf
-[7] The Language of Trustworthy AI: An In-Depth Glossary of Terms - NIST https://www.nist.gov/publications/language-trustworthy-ai-depth-glossary-terms
-[8] Understanding Tokens and Parameters in Model Training: A Deep ... https://www.functionize.com/blog/understanding-tokens-and-parameters-in-model-training
-[9] AI Glossary: The definitive guide to essential terms in artificial ... https://www.entefy.com/blog/ai-glossary-the-definitive-guide-to-essential-terms-in-artificial-intelligence/
-[10] AI Glossary 2026: Essential Terms & Definitions Guide | TJS https://techjacksolutions.com/ai-glossary/
+1. [Machine Learning Glossary - Google for Developers](https://developers.google.com/machine-learning/glossary)
+2. [Glossary of Terms | National Telecommunications and Information ...](https://www.ntia.gov/issues/artificial-intelligence/ai-accountability-policy-report/glossary-of-terms)
+3. [Lexicon - Chief Digital and Artificial Intelligence Office](https://www.ai.mil/Lexicon/)
+4. [https://en.wikipedia.org/wiki/SOLID](https://en.wikipedia.org/wiki/SOLID)
+5. [\[PDF\] Adversarial Machine Learning: A Taxonomy and Terminology of ...](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf)
+6. [\[PDF\] Adversarial Machine Learning - NIST Technical Series Publications](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf)
+7. [The Language of Trustworthy AI: An In-Depth Glossary of Terms - NIST](https://www.nist.gov/publications/language-trustworthy-ai-depth-glossary-terms)
+8. [Understanding Tokens and Parameters in Model Training: A Deep ...](https://www.functionize.com/blog/understanding-tokens-and-parameters-in-model-training)
+9. [AI Glossary: The definitive guide to essential terms in artificial ...](https://www.entefy.com/blog/ai-glossary-the-definitive-guide-to-essential-terms-in-artificial-intelligence/)
+10. [AI Glossary 2026: Essential Terms & Definitions Guide | TJS](https://techjacksolutions.com/ai-glossary/)

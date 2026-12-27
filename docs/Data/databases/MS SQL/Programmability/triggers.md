@@ -293,17 +293,17 @@ For integration events, prefer the **transactional outbox pattern**: write an ou
 
 ## Sources
 
-[1] CREATE TRIGGER (Transact-SQL) - SQL Server https://learn.microsoft.com/en-us/sql/t-sql/statements/create-trigger-transact-sql?view=sql-server-ver17
-[2] DML Triggers - SQL Server https://learn.microsoft.com/en-us/sql/relational-databases/triggers/dml-triggers?view=sql-server-ver17
-[3] DDL Triggers - SQL Server https://learn.microsoft.com/en-us/sql/relational-databases/triggers/ddl-triggers?view=sql-server-ver17
-[4] Type of Triggers in SQL Server https://www.mssqltips.com/tutorial/type-of-triggers-in-sql-server/
-[5] Difference Between Insert / After Insert, Update / After ... https://www.sqlservercentral.com/forums/topic/difference-between-insert-after-insert-update-after-update-etc-triggers
-[6] Understanding SQL Triggers - DevOps.dev https://blog.devops.dev/understanding-sql-triggers-36e62492ce09
-[7] Circuit Breaker Pattern in Microservices https://www.geeksforgeeks.org/system-design/what-is-circuit-breaker-pattern-in-microservices/
-[8] Need to list all triggers in SQL Server database with table name and ... https://stackoverflow.com/questions/4305691/need-to-list-all-triggers-in-sql-server-database-with-table-name-and-tables-sch
-[9] Different Types of Triggers In SQL Server https://www.scholarhat.com/tutorial/sqlserver/different-types-of-sql-server-triggers
-[10] Triggers in SQL Server https://www.sqlshack.com/triggers-in-sql-server/
-[11] What are the types of Triggers in the SQL server? https://www.mindstick.com/forum/157530/what-are-the-types-of-triggers-in-the-sql-server
-[12] What is a trigger in SQL Server and how to use it? https://www.mindstick.com/forum/158353/what-is-a-trigger-in-sql-server-and-how-to-use-it
-[13] SQL | Triggers https://www.geeksforgeeks.org/dbms/sql-triggers/
-[14] SQL TRIGGERS Explained For Beginners And HOW TO Use ... https://www.youtube.com/watch?v=fp9u1vgrjpk
+1. [CREATE TRIGGER (Transact-SQL) - SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-trigger-transact-sql?view=sql-server-ver17)
+2. [DML Triggers - SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/triggers/dml-triggers?view=sql-server-ver17)
+3. [DDL Triggers - SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/triggers/ddl-triggers?view=sql-server-ver17)
+4. [Type of Triggers in SQL Server](https://www.mssqltips.com/tutorial/type-of-triggers-in-sql-server/)
+5. [Difference Between Insert / After Insert, Update / After ...](https://www.sqlservercentral.com/forums/topic/difference-between-insert-after-insert-update-after-update-etc-triggers)
+6. [Understanding SQL Triggers - DevOps.dev](https://blog.devops.dev/understanding-sql-triggers-36e62492ce09)
+7. [Circuit Breaker Pattern in Microservices](https://www.geeksforgeeks.org/system-design/what-is-circuit-breaker-pattern-in-microservices/)
+8. [Need to list all triggers in SQL Server database with table name and ...](https://stackoverflow.com/questions/4305691/need-to-list-all-triggers-in-sql-server-database-with-table-name-and-tables-sch)
+9. [Different Types of Triggers In SQL Server](https://www.scholarhat.com/tutorial/sqlserver/different-types-of-sql-server-triggers)
+10. [Triggers in SQL Server](https://www.sqlshack.com/triggers-in-sql-server/)
+11. [What are the types of Triggers in the SQL server?](https://www.mindstick.com/forum/157530/what-are-the-types-of-triggers-in-the-sql-server)
+12. [What is a trigger in SQL Server and how to use it?](https://www.mindstick.com/forum/158353/what-is-a-trigger-in-sql-server-and-how-to-use-it)
+13. [SQL | Triggers](https://www.geeksforgeeks.org/dbms/sql-triggers/)
+14. [SQL TRIGGERS Explained For Beginners And HOW TO Use ...](https://www.youtube.com/watch?v=fp9u1vgrjpk)

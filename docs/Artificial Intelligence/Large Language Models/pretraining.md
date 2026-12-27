@@ -391,11 +391,11 @@ No. Human preferences are incomplete and variable; reward models can be wrong; t
 
 ## Sources
 
-[1] What Is Reinforcement Learning From Human Feedback (RLHF)? https://www.ibm.com/think/topics/rlhf
-[2] What is RLHF? - Reinforcement Learning from Human Feedback ... https://aws.amazon.com/what-is/reinforcement-learning-from-human-feedback/
-[3] Helpful, harmless, honest? Sociotechnical limits of AI alignment and ... https://pmc.ncbi.nlm.nih.gov/articles/PMC12137480/
-[4] What is Reinforcement Learning from Human Feedback (RLHF)? https://www.techtarget.com/whatis/definition/reinforcement-learning-from-human-feedback-RLHF
-[5] What is RLHF? Reinforcement learning from human feedback for AI ... https://wandb.ai/site/articles/what-is-rlhf/
-[6] Reinforcement Learning with Human Feedback (RLHF ... - Lightly AI https://www.lightly.ai/blog/rlhf-reinforcement-learning-from-human-feedback
-[7] The Role of Human Feedback and Fine-Tuning in Generative AI ... https://www.anolytics.ai/blog/impact-of-fine-tuning-and-rlhf/
-[8] Reinforcement learning with human feedback (RLHF) for LLMs https://www.superannotate.com/blog/rlhf-for-llm
+1. [What Is Reinforcement Learning From Human Feedback (RLHF)?](https://www.ibm.com/think/topics/rlhf)
+2. [What is RLHF? - Reinforcement Learning from Human Feedback ...](https://aws.amazon.com/what-is/reinforcement-learning-from-human-feedback/)
+3. [Helpful, harmless, honest? Sociotechnical limits of AI alignment and ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC12137480/)
+4. [What is Reinforcement Learning from Human Feedback (RLHF)?](https://www.techtarget.com/whatis/definition/reinforcement-learning-from-human-feedback-RLHF)
+5. [What is RLHF? Reinforcement learning from human feedback for AI ...](https://wandb.ai/site/articles/what-is-rlhf/)
+6. [Reinforcement Learning with Human Feedback (RLHF ... - Lightly AI](https://www.lightly.ai/blog/rlhf-reinforcement-learning-from-human-feedback)
+7. [The Role of Human Feedback and Fine-Tuning in Generative AI ...](https://www.anolytics.ai/blog/impact-of-fine-tuning-and-rlhf/)
+8. [Reinforcement learning with human feedback (RLHF) for LLMs](https://www.superannotate.com/blog/rlhf-for-llm)

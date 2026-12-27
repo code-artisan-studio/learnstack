@@ -1,7 +1,7 @@
 ---
 title: Hexagonal Software Architecture
 sidebar_label: Hexagonal
-sidebar_position: 1
+sidebar_position: 5
 ---
 
 Hexagonal architecture, also called **Ports and Adapters**, is a software architecture style that isolates the business core from the outside world so your domain logic does not depend on web frameworks, databases, or other infrastructure.[1][2][3][4][5]
@@ -156,16 +156,14 @@ Architecturally, hexagonal design is a trade: a bit more upfront ceremony for a 
 
 Hexagonal architecture, or Ports and Adapters, is a style that isolates the application’s core business logic from external technologies like databases, UI frameworks, and message brokers. The application is exposed through ports, which are interfaces, and those ports are implemented by adapters that talk to the outside world. Incoming adapters call the core use cases, while outgoing adapters satisfy the core’s needs like persistence or external APIs. The dependency rule is inward only, so the core never depends on infrastructure details. This makes the system easier to test, evolve, and adapt to new technologies.[1][2][3][4][5]
 
-Would you like the next topic to be **hexagonal vs clean architecture** or **hexagonal vs layered architecture**?
-
 ## Sources
 
-[1] Hexagonal architecture (software) https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
-[2] Hexagonal architecture pattern - AWS Prescriptive Guidance https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html
-[3] Hexagonal Architecture - System Design https://www.geeksforgeeks.org/system-design/hexagonal-architecture-system-design/
-[4] Ports and Adapters (Hexagonal Architecture) https://dev.to/rafaeljcamara/ports-and-adapters-hexagonal-architecture-547c
-[5] A Color Coded Guide to Ports and Adapters https://8thlight.com/insights/a-color-coded-guide-to-ports-and-adapters
-[6] Hexagonal architecture/Ports and adapters: Communication between ... https://stackoverflow.com/questions/77516174/hexagonal-architecture-ports-and-adapters-communication-between-adapters
-[7] The HEXAGONAL Architecture Explained | Ports and Adapters ... https://www.youtube.com/watch?v=92eWCQrcsvQ
-[8] A very simple question about Hexagonal/Clear architecture https://www.reddit.com/r/softwarearchitecture/comments/1brqh4t/a_very_simple_question_about_hexagonalclear/
-[9] I finally understood Hexagonal Architecture after mapping ... https://www.reddit.com/r/softwarearchitecture/comments/1pb9zge/i_finally_understood_hexagonal_architecture_after/
+1. [Hexagonal architecture (software)](https://en.wikipedia.org/wiki/Hexagonal_architecture_%28software%29)
+2. [Hexagonal architecture pattern - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html)
+3. [Hexagonal Architecture - System Design](https://www.geeksforgeeks.org/system-design/hexagonal-architecture-system-design/)
+4. [Ports and Adapters (Hexagonal Architecture)](https://dev.to/rafaeljcamara/ports-and-adapters-hexagonal-architecture-547c)
+5. [A Color Coded Guide to Ports and Adapters](https://8thlight.com/insights/a-color-coded-guide-to-ports-and-adapters)
+6. [Hexagonal architecture/Ports and adapters: Communication between ...](https://stackoverflow.com/questions/77516174/hexagonal-architecture-ports-and-adapters-communication-between-adapters)
+7. [The HEXAGONAL Architecture Explained | Ports and Adapters ...](https://www.youtube.com/watch?v=92eWCQrcsvQ)
+8. [A very simple question about Hexagonal/Clear architecture](https://www.reddit.com/r/softwarearchitecture/comments/1brqh4t/a_very_simple_question_about_hexagonalclear/)
+9. [I finally understood Hexagonal Architecture after mapping ...](https://www.reddit.com/r/softwarearchitecture/comments/1pb9zge/i_finally_understood_hexagonal_architecture_after/)

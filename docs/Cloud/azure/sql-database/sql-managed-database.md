@@ -208,17 +208,17 @@ Need operating-system or full SQL Server control
 
 ## Sources
 
-[1] Compare SQL Database Engine Features - Azure - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql
-[2] Azure SQL Database https://azure.microsoft.com/en-us/products/azure-sql/database
-[3] Azure SQL documentation - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/?view=azuresql
-[4] T-SQL Differences Between SQL Server and Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/transact-sql-tsql-differences-sql-server?view=azuresql
-[5] Scale Resources - Azure SQL Database & Azure SQL Managed ... https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql
-[6] Azure SQL Database vs Managed Instance - Microsoft Q&A https://learn.microsoft.com/en-us/answers/questions/1658918/azure-sql-database-vs-managed-instance
-[7] Azure SQL Managed Instance https://azure.microsoft.com/en-us/products/azure-sql/managed-instance
-[8] What is Azure SQL Managed Instance? - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql
-[9] Connectivity Architecture - Azure SQL Managed Instance https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-architecture-overview?view=azuresql
-[10] Introducing Azure SQL Database Managed Instance - YouTube https://www.youtube.com/watch?v=W8feSZXm2Ec
-[11] Azure SQL Database and Azure SQL Managed Instance https://learn.microsoft.com/en-us/answers/questions/1522000/azure-sql-database-and-azure-sql-managed-instance
-[12] Azure SQL Managed Instance documentation - Microsoft Learn https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/?view=azuresql
-[13] Choosing between Azure SQL, azure SQL Managed instance - Reddit https://www.reddit.com/r/AZURE/comments/wwvqoy/choosing_between_azure_sql_azure_sql_managed/
-[14] Azure SQL Database vs SQL on VM vs Managed Instance - LinkedIn https://www.linkedin.com/posts/markvarnas_azure-sql-database-vs-sql-on-vm-vs-managed-activity-7379138069419012096-Ue5O
+1. [Compare SQL Database Engine Features - Azure - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql)
+2. [Azure SQL Database](https://azure.microsoft.com/en-us/products/azure-sql/database)
+3. [Azure SQL documentation - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/?view=azuresql)
+4. [T-SQL Differences Between SQL Server and Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/transact-sql-tsql-differences-sql-server?view=azuresql)
+5. [Scale Resources - Azure SQL Database & Azure SQL Managed ...](https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql)
+6. [Azure SQL Database vs Managed Instance - Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/1658918/azure-sql-database-vs-managed-instance)
+7. [Azure SQL Managed Instance](https://azure.microsoft.com/en-us/products/azure-sql/managed-instance)
+8. [What is Azure SQL Managed Instance? - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)
+9. [Connectivity Architecture - Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-architecture-overview?view=azuresql)
+10. [Introducing Azure SQL Database Managed Instance - YouTube](https://www.youtube.com/watch?v=W8feSZXm2Ec)
+11. [Azure SQL Database and Azure SQL Managed Instance](https://learn.microsoft.com/en-us/answers/questions/1522000/azure-sql-database-and-azure-sql-managed-instance)
+12. [Azure SQL Managed Instance documentation - Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/?view=azuresql)
+13. [Choosing between Azure SQL, azure SQL Managed instance - Reddit](https://www.reddit.com/r/AZURE/comments/wwvqoy/choosing_between_azure_sql_azure_sql_managed/)
+14. [Azure SQL Database vs SQL on VM vs Managed Instance - LinkedIn](https://www.linkedin.com/posts/markvarnas_azure-sql-database-vs-sql-on-vm-vs-managed-activity-7379138069419012096-Ue5O)

@@ -1,6 +1,6 @@
 ---
 title: Data Structures and Algorithms
-sidebar_label: Overview
+sidebar_label: DSA
 sidebar_position: 1
 ---
 

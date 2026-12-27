@@ -29,8 +29,20 @@ export const topics: Topic[] = [
   {
     title: "System design",
     description: "Architecture patterns, scalability, distributed systems.",
-    to: "/docs/category/system-design",
+    to: "/docs/system-design/intro",
     dirs: ["system-design"],
+  },
+  {
+    title: "Low-level design",
+    description: "Object-oriented design problems, patterns, concurrency, testable code.",
+    to: "/docs/low-level-design/intro",
+    dirs: ["low-level-design"],
+  },
+  {
+    title: "Security engineering",
+    description: "Threat modeling, identity, access control, secrets, AI security.",
+    to: "/docs/security/intro",
+    dirs: ["security"],
   },
   {
     title: "Azure",

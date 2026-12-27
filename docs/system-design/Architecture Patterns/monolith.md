@@ -1,7 +1,7 @@
 ---
 title: Monolith Software Architecture
 sidebar_label: Monolith
-sidebar_position: 1
+sidebar_position: 2
 ---
 
 Monolith software architecture is a style where the whole application is built and deployed as **one unified unit**, usually from a single codebase.[1][2][3][4][5][6][7][8]
@@ -127,17 +127,15 @@ Avoid it when:
 
 A monolithic architecture is a software design where the entire application is built as a single, self-contained unit with one codebase and one deployment. It usually includes the UI, business logic, and data access in the same application, which makes it simple to build and deploy at first. The trade-off is that as the system grows, the monolith can become harder to scale, maintain, and release independently. A well-designed modular monolith can reduce some of those problems while keeping the simplicity of a single deployment.[5][1][3][4][7][8][2]
 
-Would you like the next topic to be **monolith vs microservices** or **modular monolith**?
-
 ## Sources
 
-[1] Monolithic Architecture https://www.geeksforgeeks.org/system-design/monolithic-architecture-system-design/
-[2] Monolithic application https://en.wikipedia.org/wiki/Monolithic_application
-[3] What is Monolithic Architecture? https://www.ibm.com/think/topics/monolithic-architecture
-[4] Monolithic Architecture https://fankhauser.notion.site/Monolithic-Architecture-02bf90ee3feb47f38d672df1e839ac02
-[5] gravity9 System Architecture Guide: Monolithic https://www.gravity9.com/blog/gravity9-system-architecture-guide-monolithic/
-[6] What is a Monolithic Application? Everything You Need to ... https://vfunction.com/blog/what-is-monolithic-application/
-[7] Monolithic vs Microservices - Difference Between Software ... https://aws.amazon.com/compare/the-difference-between-monolithic-and-microservices-architecture/
-[8] Microservices vs. monolithic architecture https://www.atlassian.com/microservices/microservices-architecture/microservices-vs-monolith
-[9] What is Monolithic Architecture? System Design & Example of ... https://www.youtube.com/watch?v=js0sVlMQQMs
-[10] Exploring Monolithic Architecture Types https://www.linkedin.com/posts/sina-riyahi_monolithic-architecture-types-monolithic-activity-7385244078776422400-EPk8
+1. [Monolithic Architecture](https://www.geeksforgeeks.org/system-design/monolithic-architecture-system-design/)
+2. [Monolithic application](https://en.wikipedia.org/wiki/Monolithic_application)
+3. [What is Monolithic Architecture?](https://www.ibm.com/think/topics/monolithic-architecture)
+4. [Monolithic Architecture](https://fankhauser.notion.site/Monolithic-Architecture-02bf90ee3feb47f38d672df1e839ac02)
+5. [gravity9 System Architecture Guide: Monolithic](https://www.gravity9.com/blog/gravity9-system-architecture-guide-monolithic/)
+6. [What is a Monolithic Application? Everything You Need to ...](https://vfunction.com/blog/what-is-monolithic-application/)
+7. [Monolithic vs Microservices - Difference Between Software ...](https://aws.amazon.com/compare/the-difference-between-monolithic-and-microservices-architecture/)
+8. [Microservices vs. monolithic architecture](https://www.atlassian.com/microservices/microservices-architecture/microservices-vs-monolith)
+9. [What is Monolithic Architecture? System Design & Example of ...](https://www.youtube.com/watch?v=js0sVlMQQMs)
+10. [Exploring Monolithic Architecture Types](https://www.linkedin.com/posts/sina-riyahi_monolithic-architecture-types-monolithic-activity-7385244078776422400-EPk8)

@@ -232,12 +232,12 @@ A provisioned vCore database may be a better fit because it supports predictable
 
 ## Sources
 
-[1] vCore purchasing model - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-sql-database-vcore?view=azuresql
-[2] Purchasing Models - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/purchasing-models?view=azuresql
-[3] DTU-Based Purchasing Model - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-dtu?view=azuresql
-[4] DTU and vCore differnces when to use ... https://learn.microsoft.com/en-us/answers/questions/1047748/dtu-and-vcore-differnces-when-to-use-dtu-and-when
-[5] Migrate from DTU to vCore - Azure SQL Database https://learn.microsoft.com/en-us/azure/azure-sql/database/migrate-dtu-to-vcore?view=azuresql
-[6] Azure SQL Database - How to choose the correct specs https://learn.microsoft.com/en-us/answers/questions/1178964/azure-sql-database-how-to-choose-the-correct-specs
-[7] How to Choose Between DTU and vCore Purchasing ... https://oneuptime.com/blog/post/2026-02-16-how-to-choose-between-dtu-and-vcore-purchasing-models-in-azure-sql-database/view
-[8] DTU vs. vCore - What's the Difference? https://pragmaticworks.com/blog/dtu-vs-vcore-whats-the-difference
-[9] Azure SQL using all DTU https://www.reddit.com/r/AZURE/comments/1d0f248/azure_sql_using_all_dtu/
+1. [vCore purchasing model - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-sql-database-vcore?view=azuresql)
+2. [Purchasing Models - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/purchasing-models?view=azuresql)
+3. [DTU-Based Purchasing Model - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-dtu?view=azuresql)
+4. [DTU and vCore differnces when to use ...](https://learn.microsoft.com/en-us/answers/questions/1047748/dtu-and-vcore-differnces-when-to-use-dtu-and-when)
+5. [Migrate from DTU to vCore - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/migrate-dtu-to-vcore?view=azuresql)
+6. [Azure SQL Database - How to choose the correct specs](https://learn.microsoft.com/en-us/answers/questions/1178964/azure-sql-database-how-to-choose-the-correct-specs)
+7. [How to Choose Between DTU and vCore Purchasing ...](https://oneuptime.com/blog/post/2026-02-16-how-to-choose-between-dtu-and-vcore-purchasing-models-in-azure-sql-database/view)
+8. [DTU vs. vCore - What's the Difference?](https://pragmaticworks.com/blog/dtu-vs-vcore-whats-the-difference)
+9. [Azure SQL using all DTU](https://www.reddit.com/r/AZURE/comments/1d0f248/azure_sql_using_all_dtu/)

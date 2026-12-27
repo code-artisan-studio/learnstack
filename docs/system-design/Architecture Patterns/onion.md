@@ -1,7 +1,7 @@
 ---
 title: Onion Software Architecture
 sidebar_label: Onion
-sidebar_position: 1
+sidebar_position: 6
 ---
 
 Onion architecture is a **domain-centered** software architecture that organizes code into concentric layers, with the business domain at the center and technical details pushed to the outside.[1][2][3][4][5]
@@ -147,22 +147,20 @@ The main difference is mostly terminology and emphasis:
 
 Onion architecture is a software architecture pattern that arranges an application in concentric layers around a central domain model. The domain sits at the core, while application services, infrastructure, and presentation layers surround it. All dependencies point inward, so the domain never depends on databases, UI frameworks, or external services. Outer layers implement interfaces defined by inner layers, which is a form of dependency inversion. This makes the system easier to test, maintain, and evolve over time.[6][5][1][2][3][4]
 
-Would you like the next topic to be **onion vs clean architecture** or **onion vs hexagonal architecture**?
-
 ## Sources
 
-[1] What makes Onion Architecture so popular among techies? https://anarsolutions.com/onion-architecture/
-[2] The Onion Architecture : part 1 | Programming with Palermo https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/
-[3] Do you know the layers of the onion architecture? https://www.ssw.com.au/rules/do-you-know-the-layers-of-the-onion-architecture
-[4] Onion Architecture: Going Beyond Layers https://blog.ndepend.com/onion-architecture-layers/
-[5] Onion Architecture: Benefits of Layered and Modular Software ... https://bitloops.com/docs/bitloops-language/learning/software-architecture/onion-architecture
-[6] Exploring DIP's Relationship with Onion Architecture, Hexagonal ... https://andrelucas.io/exploring-dips-relationship-with-onion-architecture-hexagonal-architecture-and-ports-adapters-ef5b3c8fae86
-[7] 🧅 Onion Architecture Explained Quickly https://dev.to/narender_reddy_0fa71a7ec8/onion-architecture-explained-quickly-4ccj
-[8] How to structure a Domain Driven Design in an Onion Architecture? https://softwareengineering.stackexchange.com/questions/352083/how-to-structure-a-domain-driven-design-in-an-onion-architecture
-[9] Onion Architecture in Software Development https://codefinity.com/blog/Onion-Architecture-in-Software-Development
-[10] Layered Architecture != Hexagonale, Onion and Clean Architecture https://www.reddit.com/r/softwarearchitecture/comments/1paq2d7/layered_architecture_hexagonale_onion_and_clean/
-[11] Dependency Inversion + DDD = domain-centric design | Milan Jovanović https://www.linkedin.com/posts/milan-jovanovic_dependency-inversion-ddd-domain-centric-activity-7406959262112866304-SquI
-[12] Domain centric? Why Hexagonal, Onion and Clean architecture are ... https://www.youtube.com/watch?v=co3acmgP2Ng
-[13] Why Should I Use Onion Architecture If I Already Apply Dependency ... https://www.reddit.com/r/csharp/comments/1ok1y1o/why_should_i_use_onion_architecture_if_i_already/
-[14] Onion architecture: Dependency Inversion Principle within the ... https://softwareengineering.stackexchange.com/questions/432210/onion-architecture-dependency-inversion-principle-within-the-service-layer
-[15] Unpeeling the Layers: Mastering Onion Architecture for Robust ... https://www.linkedin.com/pulse/unpeeling-layers-mastering-onion-architecture-robust-software-goyal-jgs8c
+1. [What makes Onion Architecture so popular among techies?](https://anarsolutions.com/onion-architecture/)
+2. [The Onion Architecture : part 1 | Programming with Palermo](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
+3. [Do you know the layers of the onion architecture?](https://www.ssw.com.au/rules/do-you-know-the-layers-of-the-onion-architecture)
+4. [Onion Architecture: Going Beyond Layers](https://blog.ndepend.com/onion-architecture-layers/)
+5. [Onion Architecture: Benefits of Layered and Modular Software ...](https://bitloops.com/docs/bitloops-language/learning/software-architecture/onion-architecture)
+6. [Exploring DIP's Relationship with Onion Architecture, Hexagonal ...](https://andrelucas.io/exploring-dips-relationship-with-onion-architecture-hexagonal-architecture-and-ports-adapters-ef5b3c8fae86)
+7. [🧅 Onion Architecture Explained Quickly](https://dev.to/narender_reddy_0fa71a7ec8/onion-architecture-explained-quickly-4ccj)
+8. [How to structure a Domain Driven Design in an Onion Architecture?](https://softwareengineering.stackexchange.com/questions/352083/how-to-structure-a-domain-driven-design-in-an-onion-architecture)
+9. [Onion Architecture in Software Development](https://codefinity.com/blog/Onion-Architecture-in-Software-Development)
+10. [Layered Architecture != Hexagonale, Onion and Clean Architecture](https://www.reddit.com/r/softwarearchitecture/comments/1paq2d7/layered_architecture_hexagonale_onion_and_clean/)
+11. [Dependency Inversion + DDD = domain-centric design | Milan Jovanović](https://www.linkedin.com/posts/milan-jovanovic_dependency-inversion-ddd-domain-centric-activity-7406959262112866304-SquI)
+12. [Domain centric? Why Hexagonal, Onion and Clean architecture are ...](https://www.youtube.com/watch?v=co3acmgP2Ng)
+13. [Why Should I Use Onion Architecture If I Already Apply Dependency ...](https://www.reddit.com/r/csharp/comments/1ok1y1o/why_should_i_use_onion_architecture_if_i_already/)
+14. [Onion architecture: Dependency Inversion Principle within the ...](https://softwareengineering.stackexchange.com/questions/432210/onion-architecture-dependency-inversion-principle-within-the-service-layer)
+15. [Unpeeling the Layers: Mastering Onion Architecture for Robust ...](https://www.linkedin.com/pulse/unpeeling-layers-mastering-onion-architecture-robust-software-goyal-jgs8c)

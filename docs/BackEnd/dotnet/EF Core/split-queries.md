@@ -238,19 +238,19 @@ Projection makes the response shape explicit and avoids loading columns or entit
 
 ## Sources
 
-[1] Single vs. Split Queries - EF Core | Microsoft Learn https://learn.microsoft.com/en-us/ef/core/querying/single-split-queries
-[2] Use single SQL query instead of split queries · Issue #12098 - GitHub https://github.com/dotnet/efcore/issues/12098
-[3] Entity Framework Core 7 Performance: Cartesian Explosion https://www.thinktecture.com/en/entity-framework-core/ef-core-7-performance-cartesian-explosion/
-[4] Split Queries: Stop the Data Traffic Jam in EF Core https://www.woodruff.dev/split-queries-stop-the-data-traffic-jam-in-ef-core/
-[5] When To Use Single or Split Queries in Entity Framework https://structdevelopment.com/kb/single-or-split-queries-in-ef.html
-[6] Entity Framework and Cartesian Explosion - Code & Sundry https://blog.jonstodle.com/entity-framework-and-cartesian-explosion/
-[7] Entity Framework Core 5 - Query Splitting - Cartesian Explosion ... https://www.reddit.com/r/dotnet/comments/kvqygf/entity_framework_core_5_query_splitting_cartesian/
-[8] Efficient Querying - EF Core https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying
-[9] Cartesian Explosion: How to Avoid It in EF Core - LinkedIn https://www.linkedin.com/posts/elliotone_cartesian-explosion-query-splitting-by-activity-7365412616430624769-whid
-[10] EF Core Single vs. Split Queries - Stack Overflow https://stackoverflow.com/questions/75255056/ef-core-single-vs-split-queries
-[11] Understanding cartesian explosion - sql - Stack Overflow https://stackoverflow.com/questions/71826296/understanding-cartesian-explosion
-[12] How to Avoid Cartesian Explosion while using EF Core - Reddit https://www.reddit.com/r/csharp/comments/u42zj6/how_to_avoid_cartesian_explosion_while_using_ef/
-[13] EF Core Split Queries vs Single Queries – Stop Killing ... - YouTube https://www.youtube.com/watch?v=qSZ-TKC_hLQ
-[14] EF Core Performance: N+1, Cartesian Explosion and How to Fix Both https://www.youtube.com/watch?v=iaZxzDmfTHU&vl=en
-[15] Split Queries with EF Core in .NET - NikolaTech https://nikolatech.net/blogs/ef-core-single-split-query-dotnet
-[16] Slaying the EF Core Cartesian Explosion with AsSplitQuery() https://gordonbeeming.com/blog/2025-07-10/slaying-the-ef-core-cartesian-explosion-with-assplitquery
+1. [Single vs. Split Queries - EF Core | Microsoft Learn](https://learn.microsoft.com/en-us/ef/core/querying/single-split-queries)
+2. [Use single SQL query instead of split queries · Issue #12098 - GitHub](https://github.com/dotnet/efcore/issues/12098)
+3. [Entity Framework Core 7 Performance: Cartesian Explosion](https://www.thinktecture.com/en/entity-framework-core/ef-core-7-performance-cartesian-explosion/)
+4. [Split Queries: Stop the Data Traffic Jam in EF Core](https://www.woodruff.dev/split-queries-stop-the-data-traffic-jam-in-ef-core/)
+5. [When To Use Single or Split Queries in Entity Framework](https://structdevelopment.com/kb/single-or-split-queries-in-ef.html)
+6. [Entity Framework and Cartesian Explosion - Code & Sundry](https://blog.jonstodle.com/entity-framework-and-cartesian-explosion/)
+7. [Entity Framework Core 5 - Query Splitting - Cartesian Explosion ...](https://www.reddit.com/r/dotnet/comments/kvqygf/entity_framework_core_5_query_splitting_cartesian/)
+8. [Efficient Querying - EF Core](https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying)
+9. [Cartesian Explosion: How to Avoid It in EF Core - LinkedIn](https://www.linkedin.com/posts/elliotone_cartesian-explosion-query-splitting-by-activity-7365412616430624769-whid)
+10. [EF Core Single vs. Split Queries - Stack Overflow](https://stackoverflow.com/questions/75255056/ef-core-single-vs-split-queries)
+11. [Understanding cartesian explosion - sql - Stack Overflow](https://stackoverflow.com/questions/71826296/understanding-cartesian-explosion)
+12. [How to Avoid Cartesian Explosion while using EF Core - Reddit](https://www.reddit.com/r/csharp/comments/u42zj6/how_to_avoid_cartesian_explosion_while_using_ef/)
+13. [EF Core Split Queries vs Single Queries – Stop Killing ... - YouTube](https://www.youtube.com/watch?v=qSZ-TKC_hLQ)
+14. [EF Core Performance: N+1, Cartesian Explosion and How to Fix Both](https://www.youtube.com/watch?v=iaZxzDmfTHU&vl=en)
+15. [Split Queries with EF Core in .NET - NikolaTech](https://nikolatech.net/blogs/ef-core-single-split-query-dotnet)
+16. [Slaying the EF Core Cartesian Explosion with AsSplitQuery()](https://gordonbeeming.com/blog/2025-07-10/slaying-the-ef-core-cartesian-explosion-with-assplitquery)
