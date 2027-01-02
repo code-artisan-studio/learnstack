@@ -36,6 +36,15 @@ The problem statements are written in my own words. Follow the link on each page
 | # | Problem | Pattern | Level |
 |---|---|---|---|
 | 56 | [Merge Intervals](./heaps-and-intervals/merge-intervals.md) | Sort, then sweep | Medium |
+| 215 | [Kth Largest Element in an Array](./heaps-and-intervals/kth-largest-element.md) | Min-heap of size k | Medium |
+| 239 | [Sliding Window Maximum](./heaps-and-intervals/sliding-window-maximum.md) | Monotonic deque | Hard |
+| 23 | [Merge k Sorted Lists](./heaps-and-intervals/merge-k-sorted-lists.md) | Min-heap of list fronts | Hard |
+| 560 | [Subarray Sum Equals K](./arrays-and-pointers/subarray-sum-equals-k.md) | Prefix sum and hash map | Medium |
+| 11 | [Container With Most Water](./arrays-and-pointers/container-with-most-water.md) | Two pointers | Medium |
+| 31 | [Next Permutation](./arrays-and-pointers/next-permutation.md) | Pivot, swap, reverse | Medium |
+| 7 | [Reverse Integer](./arrays-and-pointers/reverse-integer.md) | Digits and overflow check | Medium |
+| 20 | [Valid Parentheses](./stacks-and-lists/valid-parentheses.md) | Stack | Easy |
+| 234 | [Palindrome Linked List](./stacks-and-lists/palindrome-linked-list.md) | Slow and fast pointers, reverse | Easy |
 
 ## The solutions
 
