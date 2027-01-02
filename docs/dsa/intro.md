@@ -23,6 +23,7 @@ Each section builds on the ones before it.
 | 9 | [Greedy Algorithms](./greedy/index.md) | Intervals, scheduling, reachability, greedy with a heap |
 | 10 | [Recursion, Backtracking and Dynamic Programming](./dynamic-programming/index.md) | Backtracking, memoization, knapsack, subsequences, grid DP |
 | 11 | [Math, Geometry and Bit Manipulation](./math/index.md) | Number problems, bit manipulation, combinatorics, geometry, randomized algorithms |
+| 12 | [Practice Problems](./practice/index.md) | Interview answers for common questions: brute force, costs, what to say aloud, common mistakes |
 
 ## Complexity analysis
 
