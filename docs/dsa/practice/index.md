@@ -36,6 +36,9 @@ The problem statements are written in my own words. Follow the link on each page
 | # | Problem | Pattern | Level |
 |---|---|---|---|
 | 56 | [Merge Intervals](./heaps-and-intervals/merge-intervals.md) | Sort, then sweep | Medium |
+| 215 | [Kth Largest Element in an Array](./heaps-and-intervals/kth-largest-element.md) | Min-heap of size k | Medium |
+| 239 | [Sliding Window Maximum](./heaps-and-intervals/sliding-window-maximum.md) | Monotonic deque | Hard |
+| 23 | [Merge k Sorted Lists](./heaps-and-intervals/merge-k-sorted-lists.md) | Min-heap of list fronts | Hard |
 
 ## The solutions
 
